@@ -1,5 +1,63 @@
 # Changelog
 
+## [18.2.1](https://github.com/amzxyz/rime-wanxiang/compare/v18.2.0...v18.2.1) (2026-11-23)
+
+
+### 📚 词库更新
+
+* 词库调整 ([8a47886](https://github.com/amzxyz/rime-wanxiang/commit/8a478866de9659a46837844bf86a58b470c6345a))
+
+
+### 🐛 Bug 修复
+
+* **set_input_types:** 优化逻辑 ([64de093](https://github.com/amzxyz/rime-wanxiang/commit/64de09378698e572c9d0987761fedd94f6dda35f))
+* **shijian:** 修复系统本地化不再检测AM字符 ([0b1d00e](https://github.com/amzxyz/rime-wanxiang/commit/0b1d00e898c60dc669b674598ce5a5ec578e6d65))
+* 修复九键一些preedit转换错误 ([54de958](https://github.com/amzxyz/rime-wanxiang/commit/54de9584b584b8965963a16d948923f322f95c69))
+* 删除多余行 ([7b1d1aa](https://github.com/amzxyz/rime-wanxiang/commit/7b1d1aa37578170a2a0c412855990ff02635ee8c))
+
+## [18.2.0](https://github.com/amzxyz/rime-wanxiang/compare/v18.1.14...v18.2.0) (2026-11-22)
+
+
+### ✨ 新特性
+
+* **lookup:** 词组筛选或者首句修改时，支持回退单字筛选，不再完整匹配过滤掉所有单字，这样在需要造词的时候可以逐个选择 ([c6878a1](https://github.com/amzxyz/rime-wanxiang/commit/c6878a1106f66bbdf148b2f54400b4db72ec96d2))
+
+
+### 📚 词库更新
+
+* 词库调整 ([6a50148](https://github.com/amzxyz/rime-wanxiang/commit/6a5014821de9c6792ef94f9d20e6343cdfc02418))
+* 词库调整 ([907edf6](https://github.com/amzxyz/rime-wanxiang/commit/907edf67ce6d1f5c73b9f65ce9a2de55f8d7c82d))
+
+
+### 🐛 Bug 修复
+
+* guard translator disconnect in custom_phrase fini ([386258d](https://github.com/amzxyz/rime-wanxiang/commit/386258dd10de102dced6944353380d22d355d553))
+* pro新增偶数编码输入逐个选字造词时编码非贪婪消耗，意思就是不会把心目中的声母变成前一个字的辅助码用掉了 ([f9756e7](https://github.com/amzxyz/rime-wanxiang/commit/f9756e7cb376451c61ebc20100525f057aa6b096))
+* 修复looup状态下声调造成了回退的问题 ([e52c295](https://github.com/amzxyz/rime-wanxiang/commit/e52c2958464d23fe2675f7c6770d921926b5d245))
+* 修复反差状态会产生英文单字母派生的问题 ([e5bae73](https://github.com/amzxyz/rime-wanxiang/commit/e5bae73d96b85ab207517d9ca6fdabca029a77a6))
+* 反查数据库按权重排序 ([0a137fa](https://github.com/amzxyz/rime-wanxiang/commit/0a137fa979277228ac7580f28b941d604a4be16d))
+* 移除英文方案中复杂的派生未来混合的全部移动到mixed处理 ([f2ebba6](https://github.com/amzxyz/rime-wanxiang/commit/f2ebba669dd5b5a98ef140018e53138e5245a36b))
+
+## [18.1.14](https://github.com/amzxyz/rime-wanxiang/compare/v18.1.13...v18.1.14) (2026-11-18)
+
+
+### 📚 词库更新
+
+* 词库调整 ([e260e61](https://github.com/amzxyz/rime-wanxiang/commit/e260e616242fe900e5eb9e48bc4dd38be65f3c1b))
+* 词库调整 ([3f605f8](https://github.com/amzxyz/rime-wanxiang/commit/3f605f800b0a5cf4acf2d9a965850bd970cba8f4))
+* 词库调整 ([aca3d3c](https://github.com/amzxyz/rime-wanxiang/commit/aca3d3c807609d38f15db2d26495b0aa81a3e2df))
+* 词库调整 ([4e86ebd](https://github.com/amzxyz/rime-wanxiang/commit/4e86ebdba2bfb1c7c76a857b13caf683783bfcbd))
+* 词库调整 ([47f0c48](https://github.com/amzxyz/rime-wanxiang/commit/47f0c48787ce08d6c37526a2612163a946de5668))
+* 词库调整 ([6ab7737](https://github.com/amzxyz/rime-wanxiang/commit/6ab77371f1ba72154e74645965e53a287ce3cb39))
+* 词库调整 ([0322f06](https://github.com/amzxyz/rime-wanxiang/commit/0322f067f172b3a752c40632a9ff54fd95c54595))
+* 词库调整 ([3439d27](https://github.com/amzxyz/rime-wanxiang/commit/3439d2782bb270bcbfead47ccf28fd393f9e04fa))
+
+
+### 🐛 Bug 修复
+
+* **shijian:** 修复中文时段与 AM/PM 混用时的输出 ([ec04f7c](https://github.com/amzxyz/rime-wanxiang/commit/ec04f7c8e9c7718c7de38c7b58fc00c0d2575190))
+* 修复因之前给反查数据库加上声调导致的lookup组件提取辅助码出错的问题 ([fd5a951](https://github.com/amzxyz/rime-wanxiang/commit/fd5a951d0c6e43cc6b96f30b463db129e026003e))
+
 ## [18.1.13](https://github.com/amzxyz/rime-wanxiang/compare/v18.1.12...v18.1.13) (2026-11-14)
 
 
@@ -260,7 +318,7 @@
 
 ### 🐛 Bug 修复
 
-* pro版本增加万象双拼测试，同时优化set_schema ([fa82cb9](https://github.com/amzxyz/rime-wanxiang/commit/fa82cb9fb88b49370dcf72a2d59474a31f0a3255))
+* pro版本增加万象双拼测试，同时优化set_input_types ([fa82cb9](https://github.com/amzxyz/rime-wanxiang/commit/fa82cb9fb88b49370dcf72a2d59474a31f0a3255))
 * 修复整体替换导致的错误 ([64e4277](https://github.com/amzxyz/rime-wanxiang/commit/64e4277dd216ec656b070ed04146d0917fd70a9f))
 * 港繁预设文件分隔符错误 ([afb4d69](https://github.com/amzxyz/rime-wanxiang/commit/afb4d694e711acf4d46505eff3b74b7261109346))
 * 移除中文翻译英文数据 ([4f21216](https://github.com/amzxyz/rime-wanxiang/commit/4f21216a9cc2eea0fc884856467ac3a3a35c6ce8))
@@ -407,7 +465,7 @@
 
 ### 🐛 Bug 修复
 
-* set_schema不再无辜覆盖附属custom文件 ([f1db912](https://github.com/amzxyz/rime-wanxiang/commit/f1db91273a4a946e06734f1f2c708e2a2d4aae30))
+* set_input_types不再无辜覆盖附属custom文件 ([f1db912](https://github.com/amzxyz/rime-wanxiang/commit/f1db91273a4a946e06734f1f2c708e2a2d4aae30))
 
 ## [18.0.4](https://github.com/amzxyz/rime-wanxiang/compare/v18.0.3...v18.0.4) (2026-09-18)
 
@@ -5846,7 +5904,7 @@
 ### 🐛 Bug 修复
 
 * 候选格式化新增非标空格转换为标准空格的能力，先期主要解决OpenCC字符连续所产生的候选 ([8c07306](https://github.com/amzxyz/rime-wanxiang/commit/8c0730637820302c3292b272d9f7290b6cb6b442))
-* 推出过渡性set_schema ([fd9ac58](https://github.com/amzxyz/rime-wanxiang/commit/fd9ac58370c2c95c4878d0f0a3e54266b9c0532d))
+* 推出过渡性set_input_types ([fd9ac58](https://github.com/amzxyz/rime-wanxiang/commit/fd9ac58370c2c95c4878d0f0a3e54266b9c0532d))
 
 ## [13.0.1](https://github.com/amzxyz/rime-wanxiang/compare/v13.0.0...v13.0.1) (2025-09-29)
 
@@ -6798,7 +6856,7 @@
 
 ### ✨ 新特性
 
-* 新增快速初始化插件set_schema.lua ([f557533](https://github.com/amzxyz/rime-wanxiang/commit/f5575330c245d24d64fac5a7553da2717c79ec30))
+* 新增快速初始化插件set_input_types.lua ([f557533](https://github.com/amzxyz/rime-wanxiang/commit/f5575330c245d24d64fac5a7553da2717c79ec30))
 
 
 ### 📚 词库更新
