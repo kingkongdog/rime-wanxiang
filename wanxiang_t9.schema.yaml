@@ -24,6 +24,7 @@ switches:
     states: [中标, 英标]
   - name: full_shape
     states: [半角, 全角]
+    reset: 0
   - name: emoji
     states: [表情关, 表情开]
     reset: 0
