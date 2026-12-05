@@ -3,7 +3,7 @@
 # https://github.com/kingkongdog/imewlconverter
 ---
 name: wangluoliuxing
-version: 2026-12-04 22:57:36
+version: 2026-12-05 22:32:45
 sort: by_weight
 ...
 阿宝	ā bǎo	1
@@ -18,7 +18,6 @@ sort: by_weight
 阿芳	ā fāng	1
 阿飞	ā fēi	1
 阿福	ā fú	1
-阿夫迪亚	ā fū dí yà	1
 阿富汗	ā fù hàn	1
 阿戈尔	ā gē ěr	1
 阿根廷	ā gēn tíng	1
@@ -32,9 +31,8 @@ sort: by_weight
 阿克苏	ā kè sū	1
 阿拉伯	ā lā bó	1
 阿拉斯加	ā lā sī jiā	1
+阿拉维斯	ā lā wéi sī	1
 阿勒泰	ā lè tài	1
-阿勒泰野狼	ā lè tài yě láng	1
-阿勒泰野狼图系	ā lè tài yě láng tú xì	1
 阿狸	ā lí	1
 阿里	ā lǐ	1
 阿里云	ā lǐ yún	1
@@ -46,14 +44,13 @@ sort: by_weight
 阿梅	ā méi	1
 阿嬷	ā mo	1
 阿莫林	ā mò lín	1
-阿木斑岩钼矿	ā mù bān yán mù kuàng	1
-阿穆尔州	ā mù ěr zhōu	1
 阿努比斯	ā nǔ bǐ sī	1
 阿帕次	ā pà cì	1
 阿强	ā qiáng	1
 阿萨拉	ā sà lā	1
 阿森纳	ā sēn nà	1
 阿什拉夫哈基米	ā shén lā fū hā jī mǐ	1
+阿斯莫代	ā sī mò dài	1
 阿司匹林	ā sī pǐ lín	1
 阿婷	ā tíng	1
 阿瓦隆	ā wǎ lóng	1
@@ -94,7 +91,7 @@ sort: by_weight
 安东	ān dōng	1
 安东尼	ān dōng ní	1
 安徽	ān huī	1
-安徽市场监管局	ān huī shì chǎng jiān guǎn jú	1
+安徽江淮汽车集团	ān huī jiāng huái qì chē jí tuán	1
 安魂曲	ān hún qǔ	1
 安吉	ān jí	1
 案件	àn jiàn	1
@@ -102,7 +99,6 @@ sort: by_weight
 暗金	àn jīn	1
 安康	ān kāng	1
 安克充电宝	ān kè chōng diàn bǎo	1
-安克创新	ān kè chuàng xīn	1
 案例	àn lì	1
 安娜	ān nà	1
 安妮	ān nī	1
@@ -111,8 +107,6 @@ sort: by_weight
 安乾镐	ān qián gǎo	1
 安庆	ān qìng	1
 暗区突围	àn qū tū wéi	1
-安全出行守护行动	ān quán chū xíng shǒu hù xíng dòng	1
-安全通用技术要求	ān quán tōng yòng jì shù yào qiú	1
 鞍山	ān shān	1
 安踏	ān tà	1
 安溪	ān xī	1
@@ -129,7 +123,6 @@ sort: by_weight
 奥创	ào chuàng	1
 澳大利亚	ào dà lì yà	1
 奥黛塔	ào dài tǎ	1
-敖德萨	áo dé sà	1
 奥德赛	ào dé sài	1
 奥迪	ào dí	1
 奥地利	ào dì lì	1
@@ -139,12 +132,12 @@ sort: by_weight
 奥拉夫	ào lā fū	1
 奥利	ào lì	1
 奥林匹克	ào lín pǐ kè	1
-奥马哈神谕者	ào mǎ hā shén yù zhě	1
 澳门	ào mén	1
+澳门经科局	ào mén jīng kē jú	1
 敖瑞鹏	áo ruì péng	1
+奥沙利文	ào shā lì wén	1
 奥术	ào shù	1
 奥斯卡	ào sī kǎ	1
-奥斯卡最佳男配角	ào sī kǎ zuì jiā nán pèi jué	1
 奥斯塔	ào sī tǎ	1
 奥特曼	ào tè màn	1
 奥体	ào tǐ	1
@@ -165,10 +158,7 @@ sort: by_weight
 巴尔克拉	bā ěr kè lā	1
 巴菲	bā fēi	1
 巴菲特	bā fēi tè	1
-巴菲特家族	bā fēi tè jiā zú	1
-巴菲特语录	bā fēi tè yǔ lù	1
 巴哥	bā gē	1
-把黑夜点燃	bǎ hēi yè diǎn rán	1
 巴基斯坦	bā jī sī tǎn	1
 巴克什	bā kè shén	1
 巴克十	bā kè shí	1
@@ -191,6 +181,7 @@ sort: by_weight
 巴西队	bā xī duì	1
 八仙	bā xiān	1
 霸业	bà yè	1
+八一飞行表演队	bā yī fēi xíng biǎo yǎn duì	1
 八音	bā yīn	1
 八音窍	bā yīn qiào	1
 鲅鱼	bà yú	1
@@ -205,19 +196,13 @@ sort: by_weight
 白花	bái huā	1
 百花	bǎi huā	1
 百化分	bǎi huà fēn	1
-百混半决赛	bǎi hún bàn jué sài	1
 白敬亭	bái jìng tíng	1
 白磊	bái lěi	1
 百里守约	bǎi lǐ shǒu yuē	1
 白脸	bái liǎn	1
 白露	bái lù	1
 白鹿	bái lù	1
-百米仰泳	bǎi mǐ yǎng yǒng	1
-百米仰泳比赛	bǎi mǐ yǎng yǒng bǐ sài	1
-百米仰泳决赛	bǎi mǐ yǎng yǒng jué sài	1
-百米仰泳赛	bǎi mǐ yǎng yǒng sài	1
-百米自由泳比赛	bǎi mǐ zì yóu yǒng bǐ sài	1
-百米自由泳决赛	bǎi mǐ zì yóu yǒng jué sài	1
+白梦妍	bái mèng yán	1
 白面具	bái miàn jù	1
 白拿	bái ná	1
 白飘仙	bái piāo xiān	1
@@ -233,7 +218,6 @@ sort: by_weight
 白条	bái tiáo	1
 百贴布	bǎi tiē bù	1
 百万撤离	bǎi wàn chè lí	1
-佰维存储股份	bǎi wéi cún chǔ gǔ fèn	1
 白小白	bái xiǎo bái	1
 白小纯	bái xiǎo chún	1
 白血病	bái xuè bìng	1
@@ -252,8 +236,8 @@ sort: by_weight
 败者组	bài zhě zǔ	1
 白昼	bái zhòu	1
 白字	bái zì	1
-百自半决赛	bǎi zì bàn jué sài	1
 办案	bàn àn	1
+版本前瞻	bǎn běn qián zhān	1
 半场	bàn chǎng	1
 半导体	bàn dǎo tǐ	1
 半导体设备	bàn dǎo tǐ shè bèi	1
@@ -285,7 +269,6 @@ sort: by_weight
 邦布	bāng bù	1
 帮抽	bāng chōu	1
 绑关系	bǎng guān xì	1
-帮会联赛	bāng huì lián sài	1
 榜首	bǎng shǒu	1
 绑玉	bǎng yù	1
 报案	bào àn	1
@@ -310,11 +293,12 @@ sort: by_weight
 宝可梦	bǎo kě mèng	1
 爆拉	bào lā	1
 宝来	bǎo lái	1
+宝来轿车	bǎo lái jiào chē	1
+宝来汽车	bǎo lái qì chē	1
 宝蓝	bǎo lán	1
 爆冷	bào lěng	1
 宝莲灯	bǎo lián dēng	1
 爆料	bào liào	1
-保龙科技	bǎo lóng kē jì	1
 宝马	bǎo mǎ	1
 包面	bāo miàn	1
 报名表	bào míng biǎo	1
@@ -323,8 +307,7 @@ sort: by_weight
 保暖	bǎo nuǎn	1
 豹女	bào nǚ	1
 爆破	bào pò	1
-爆破机器狼	bào pò jī qì láng	1
-爆破用机器狼	bào pò yòng jī qì láng	1
+宝钱	bǎo qián	1
 保人	bǎo rén	1
 鲍师傅	bào shī fù	1
 保时捷	bǎo shí jié	1
@@ -366,23 +349,22 @@ sort: by_weight
 北航	běi háng	1
 北化	běi huà	1
 北华	běi huá	1
-北交大党委	běi jiāo dà dǎng wěi	1
 北京	běi jīng	1
+北京城市副中心	běi jīng chéng shì fù zhōng xīn	1
+北京高级法院	běi jīng gāo jí fǎ yuàn	1
+北京高级人民法院	běi jīng gāo jí rén mín fǎ yuàn	1
 北京高院	běi jīng gāo yuàn	1
-北京花园城市	běi jīng huā yuán chéng shì	1
-北京交通大学党委	běi jīng jiāo tōng dà xué dǎng wěi	1
+北京检察院	běi jīng jiǎn chá yuàn	1
 北京两部门	běi jīng liǎng bù mén	1
 北京女排	běi jīng nǚ pái	1
 北京人	běi jīng rén	1
 北京市	běi jīng shì	1
 北京时间	běi jīng shí jiān	1
-北京数学中心	běi jīng shù xué zhōng xīn	1
-北京体育局	běi jīng tǐ yù jú	1
+北京市检察院	běi jīng shì jiǎn chá yuàn	1
 北京西城区法院	běi jīng xī chéng qū fǎ yuàn	1
-北京昕原半导体	běi jīng xīn yuán bàn dǎo tǐ	1
+北京银行	běi jīng yín háng	1
 北美	běi měi	1
 北面	běi miàn	1
-贝内特政党	bèi nèi tè zhèng dǎng	1
 北欧	běi ōu	1
 背屏	bèi píng	1
 北汽	běi qì	1
@@ -394,7 +376,6 @@ sort: by_weight
 北宋	běi sòng	1
 背头	bèi tóu	1
 北纬	běi wěi	1
-北纬科技	běi wěi kē jì	1
 北约	běi yuē	1
 北斋	běi zhāi	1
 北证	běi zhèng	1
@@ -406,7 +387,6 @@ sort: by_weight
 奔跑吧	bēn pǎo ba	1
 奔腾	bēn téng	1
 本溪	běn xī	1
-本溪消防部门	běn xī xiao fáng bù mén	1
 本源	běn yuán	1
 本质	běn zhì	1
 笨重	bèn zhòng	1
@@ -414,6 +394,8 @@ sort: by_weight
 本周五	běn zhōu wǔ	1
 蹦床	bèng chuáng	1
 崩坏	bēng huài	1
+崩坏因缘精灵	bēng huài yīn yuán jīng líng	1
+崩了	bēng le	1
 崩铁	bēng tiě	1
 币安	bì ān	1
 比比拉布	bǐ bǐ lā bù	1
@@ -432,6 +414,7 @@ sort: by_weight
 碧螺春	bì luó chūn	1
 闭幕式	bì mù shì	1
 避难所	bì nán suǒ	1
+币圈	bì quān	1
 比萨	bǐ sà	1
 必胜	bì shèng	1
 笔试	bǐ shì	1
@@ -442,6 +425,7 @@ sort: by_weight
 比亚迪	bǐ yà dí	1
 毕业快乐	bì yè kuài lè	1
 比依股份	bǐ yī gǔ fèn	1
+比依集团	bǐ yī jí tuán	1
 碧游村	bì you cūn	1
 币战	bì zhàn	1
 边伯贤	biān bó xián	1
@@ -489,6 +473,7 @@ sort: by_weight
 病历	bìng lì	1
 病理	bìng lǐ	1
 兵马俑	bīng mǎ yǒng	1
+兵能煤业	bīng néng méi yè	1
 冰女	bīng nǚ	1
 病区	bìng qū	1
 冰神	bīng shén	1
@@ -497,6 +482,7 @@ sort: by_weight
 冰箱贴	bīng xiāng tiē	1
 冰雪大世界	bīng xuě dà shì jiè	1
 冰雪奇缘	bīng xuě qí yuán	1
+冰之女皇	bīng zhī nǚ huáng	1
 冰主	bīng zhǔ	1
 波比	bō bǐ	1
 波波	bō bō	1
@@ -514,9 +500,7 @@ sort: by_weight
 博君一肖	bó jūn yī xiāo	1
 伯克希尔	bó kè xī ěr	1
 波兰	bō lán	1
-博雷顿计划	bó léi dùn jì huá	1
 柏林	bó lín	1
-柏林赫塔	bó lín hè tǎ	1
 博洛尼亚	bó luò ní yà	1
 玻尿酸	bō niào suān	1
 波奇	bō qí	1
@@ -542,6 +526,7 @@ sort: by_weight
 捕获	bǔ huò	1
 不及预期	bù jí yù qī	1
 部件	bù jiàn	1
+不可逾越	bù kě yú yuè	1
 不快乐	bù kuài lè	1
 布拉加	bù lā jiā	1
 布莱顿	bù lái dùn	1
@@ -552,7 +537,6 @@ sort: by_weight
 布蕾脆脆奶芙	bù lěi cuì cuì nǎi fú	1
 布灵	bù líng	1
 布隆	bù lóng	1
-布鲁日	bù lǔ rì	1
 布伦特	bù lún tè	1
 部落	bù luò	1
 布洛芬	bù luò fēn	1
@@ -560,21 +544,19 @@ sort: by_weight
 不妙	bù miào	1
 不怕不怕	bù pà bù pà	1
 不泡茶	bù pào chá	1
+不起诉决定书	bù qǐ sù jué dìng shū	1
 不屈	bù qū	1
 不烧心	bù shāo xīn	1
 补时	bǔ shí	1
 部署	bù shǔ	1
 补水	bǔ shuǐ	1
 不同步	bù tóng bù	1
-不歪池	bù wāi chí	1
 不完全燃烧	bù wán quán rán shāo	1
 不为人知的故事	bù wéi rén zhī de gù shì	1
 不想上学	bù xiǎng shàng xué	1
 步行	bù xíng	1
 步行者	bù xíng zhě	1
-步行者队	bù xíng zhě duì	1
 不朽	bù xiǔ	1
-不夜港	bù yè gǎng	1
 布艺	bù yì	1
 补邮	bǔ yóu	1
 不渝	bù yú	1
@@ -605,7 +587,6 @@ sort: by_weight
 蔡司	cài sī	1
 踩踏	cǎi tà	1
 蔡天凤	cài tiān fèng	1
-财通创新	cái tōng chuàng xīn	1
 踩头	cǎi tóu	1
 蔡文姬	cài wén jī	1
 财务	cái wù	1
@@ -615,14 +596,12 @@ sort: by_weight
 财源滚滚	cái yuán gǔn gǔn	1
 彩云	cǎi yún	1
 财政	cái zhèng	1
+财政部	cái zhèng bù	1
 惨案	cǎn àn	1
 参保	cān bǎo	1
 参会	cān huì	1
-残疾人就业权	cán jí rén jiù yè quán	1
-残疾人权利公约	cán jí rén quán lì gōng yuē	1
 参赛	cān sài	1
 蚕蛹	cán yǒng	1
-残阵	cán zhèn	1
 沧澜	cāng lán	1
 苍龙	cāng lóng	1
 苍穹	cāng qióng	1
@@ -637,9 +616,11 @@ sort: by_weight
 草莓桶	cǎo méi tǒng	1
 操盘	cāo pán	1
 草坪	cǎo píng	1
+曹仁	cáo rén	1
 草神	cǎo shén	1
 草书	cǎo shū	1
 草台班子	cǎo tái bān zǐ	1
+曹植	cáo zhí	1
 侧身	cè shēn	1
 测试资格	cè shì zī gé	1
 曾舜晞	céng shùn xī	1
@@ -661,11 +642,11 @@ sort: by_weight
 产业	chǎn yè	1
 常伴	cháng bàn	1
 常冰玉	cháng bīng yù	1
-常冰玉斯诺克	cháng bīng yù sī nuò kè	1
 长城	cháng chéng	1
 长春	cháng chūn	1
 常德	cháng dé	1
 场地费	chǎng dì fèi	1
+长电科技	cháng diàn kē jì	1
 嫦娥	cháng é	1
 场馆	chǎng guǎn	1
 长恨歌	cháng hèn gē	1
@@ -674,14 +655,14 @@ sort: by_weight
 长会	cháng huì	1
 昌吉	chāng jí	1
 长江	cháng jiāng	1
+长江存储	cháng jiāng cún chǔ	1
 常晋	cháng jìn	1
 肠镜	cháng jìng	1
 长剧	cháng jù	1
-长空之王	cháng kōng zhī wáng	1
 长乐	cháng lè	1
+长鸣玉	cháng míng yù	1
 昌平	chāng píng	1
 长崎	cháng qí	1
-长崎核爆资料馆	cháng qí hé bào zī liào guǎn	1
 长沙	cháng shā	1
 长沙队	cháng shā duì	1
 长沙市	cháng shā shì	1
@@ -701,7 +682,6 @@ sort: by_weight
 长治	cháng zhì	1
 场周	chǎng zhōu	1
 常州	cháng zhōu	1
-常州赛尔克瑞特	cháng zhōu sài ěr kè ruì tè	1
 超导	chāo dǎo	1
 抄底	chāo dǐ	1
 超点	chāo diǎn	1
@@ -723,6 +703,7 @@ sort: by_weight
 车队	chē duì	1
 车夫	chē fū	1
 车轱辘	chē gū lù	1
+车架号	chē jià hào	1
 车企	chē qǐ	1
 车手	chē shǒu	1
 车厢	chē xiāng	1
@@ -736,6 +717,7 @@ sort: by_weight
 陈都灵	chén dū líng	1
 陈都灵工作室	chén dū líng gōng zuò shì	1
 陈冠希	chén guàn xī	1
+晨光生物科技	chén guāng shēng wù kē jì	1
 陈赫	chén hè	1
 陈怀安	chén huái ān	1
 陈杰	chén jié	1
@@ -744,6 +726,7 @@ sort: by_weight
 陈坤	chén kūn	1
 陈粒	chén lì	1
 陈礼根	chén lǐ gēn	1
+陈丽君	chén lì jūn	1
 陈立农	chén lì nóng	1
 陈琳	chén lín	1
 陈璐	chén lù	1
@@ -764,7 +747,6 @@ sort: by_weight
 陈奕恒	chén yì héng	1
 陈奕迅	chén yì xùn	1
 晨宇	chén yǔ	1
-陈玉萌	chén yù méng	1
 陈悦	chén yuè	1
 陈泽	chén zé	1
 陈哲远	chén zhé yuǎn	1
@@ -774,6 +756,8 @@ sort: by_weight
 承德	chéng dé	1
 成都	chéng dū	1
 成都混合团体世界杯	chéng dū hún hé tuán tǐ shì jiè bēi	1
+成都混团	chéng dū hún tuán	1
+成都混团世界杯	chéng dū hún tuán shì jiè bēi	1
 成都蒲江	chéng dū pú jiāng	1
 成都市	chéng dū shì	1
 乘风	chéng fēng	1
@@ -783,8 +767,7 @@ sort: by_weight
 惩戒	chéng jiè	1
 丞磊	chéng lěi	1
 成龙	chéng lóng	1
-城市治理行动	chéng shì zhì lǐ xíng dòng	1
-城市治理政策	chéng shì zhì lǐ zhèng cè	1
+城市副中心	chéng shì fù zhōng xīn	1
 成团	chéng tuán	1
 橙武	chéng wǔ	1
 城乡	chéng xiāng	1
@@ -793,6 +776,7 @@ sort: by_weight
 成毅	chéng yì	1
 城中	chéng zhōng	1
 城主	chéng zhǔ	1
+赤壁赋	chì bì fù	1
 持仓	chí cāng	1
 蚩姹	chī chà	1
 池昌旭	chí chāng xù	1
@@ -801,13 +785,13 @@ sort: by_weight
 吃满了	chī mǎn le	1
 持枪	chí qiāng	1
 赤天化	chì tiān huà	1
+炽天使	chì tiān shǐ	1
 赤兔	chì tù	1
 持械入宋	chí xiè rù sòng	1
 叱咤	chì zhà	1
 池州	chí zhōu	1
 尺子	chǐ zǐ	1
 冲出来	chōng chū lái	1
-崇达	chóng dá	1
 重返未来	chóng fǎn wèi lái	1
 冲高	chōng gāo	1
 重号	chóng hào	1
@@ -816,7 +800,6 @@ sort: by_weight
 重庆	chóng qìng	1
 重庆警方	chóng qìng jǐng fāng	1
 重庆市	chóng qìng shì	1
-重庆祉瑞公司	chóng qìng zhǐ ruì gōng sī	1
 重生	chóng shēng	1
 重塑	chóng sù	1
 重映	chóng yìng	1
@@ -827,7 +810,6 @@ sort: by_weight
 抽齐	chōu qí	1
 抽签	chōu qiān	1
 抽选	chōu xuǎn	1
-仇远	chóu yuǎn	1
 出版编辑	chū bǎn biān jí	1
 处分	chù fēn	1
 楚河	chǔ hé	1
@@ -837,7 +819,6 @@ sort: by_weight
 出口	chū kǒu	1
 楚岚	chǔ lán	1
 出列	chū liè	1
-储能电池板块	chǔ néng diàn chí bǎn kuài	1
 楚钦	chǔ qīn	1
 初赛	chū sài	1
 出生地	chū shēng dì	1
@@ -845,27 +826,25 @@ sort: by_weight
 出题老头	chū tí lǎo tóu	1
 出题人	chū tí rén	1
 楚天龙	chǔ tiān lóng	1
+楚天龙股票	chǔ tiān lóng gǔ piào	1
 除夕	chú xī	1
 出线	chū xiàn	1
 初雪	chū xuě	1
 初遇	chū yù	1
 出招	chū zhāo	1
 川超	chuān chāo	1
+穿短袖了	chuān duǎn xiù le	1
 川考	chuān kǎo	1
 川木	chuān mù	1
 川普	chuān pǔ	1
-传奇一瞬大模型	chuán qí yī shùn dà mó xíng	1
-传奇一瞬影像算法	chuán qí yī shùn yǐng xiàng suàn fǎ	1
 传奇组	chuán qí zǔ	1
 穿山甲	chuān shān jiǎ	1
 传世	chuán shì	1
 传说	chuán shuō	1
-传音传感器	chuán yīn chuán gǎn qì	1
 穿越者	chuān yuè zhě	1
 船长	chuán zhǎng	1
 创新题	chuàng xīn tí	1
 创新药	chuàng xīn yào	1
-创新药股天广实	chuàng xīn yào gǔ tiān guǎng shí	1
 创业板	chuàng yè bǎn	1
 创造	chuàng zào	1
 锤石	chuí shí	1
@@ -879,6 +858,7 @@ sort: by_weight
 春野樱	chūn yě yīng	1
 纯稚	chún zhì	1
 纯种	chún zhǒng	1
+慈爱	cí ài	1
 刺耳	cì ěr	1
 刺骨	cì gǔ	1
 次级	cì jí	1
@@ -895,20 +875,17 @@ sort: by_weight
 从头再来	cóng tóu zài lái	1
 凑单	còu dān	1
 崔崔	cuī cuī	1
-崔东旭夫妇	cuī dōng xù fū fù	1
 崔杋圭	cuī fán guī	1
 崔哥	cuī gē	1
 翠湖	cuì hú	1
 淬炼	cuì liàn	1
 脆皮	cuì pí	1
 脆皮捏捏	cuì pí niē niē	1
-翠染春山	cuì rǎn chūn shān	1
 崔然竣	cuī rán jùn	1
 脆升升	cuì shēng shēng	1
 崔秀彬	cuī xiù bīn	1
 村霸	cūn bà	1
 村超联赛	cūn chāo lián sài	1
-存储dram芯片	cún chǔ xīn piàn	1
 村委会	cūn wěi huì	1
 存心	cún xīn	1
 痤疮	cuó chuāng	1
@@ -920,6 +897,7 @@ sort: by_weight
 大白鲨	dà bái shā	1
 大白兔	dà bái tù	1
 大班	dà bān	1
+大阪樱花	dà bǎn yīng huā	1
 大包菜	dà bāo cài	1
 大保底	dà bǎo dǐ	1
 大堡底	dà bǎo dǐ	1
@@ -937,11 +915,13 @@ sort: by_weight
 大川	dà chuān	1
 大船	dà chuán	1
 达川区	dá chuān qū	1
+达达利亚	dá dá lì yà	1
 大当家	dà dāng jiā	1
 搭电	dā diàn	1
 大电视	dà diàn shì	1
 大跌	dà diē	1
 大都会	dà dū huì	1
+大额存单业务	dà é cún dān yè wù	1
 大耳狗	dà ěr gǒu	1
 大反弹	dà fǎn tán	1
 大飞	dà fēi	1
@@ -971,6 +951,7 @@ sort: by_weight
 大加强	dà jiā qiáng	1
 搭肩	dā jiān	1
 大疆	dà jiāng	1
+大江大河	dà jiāng dà hé	1
 大姐	dà jiě	1
 大结局	dà jié jú	1
 大金镯子	dà jīn zhuó zǐ	1
@@ -1007,6 +988,7 @@ sort: by_weight
 大奇迹日	dà qí jì rì	1
 大庆	dà qìng	1
 打人	dǎ rén	1
+大伞	dà sǎn	1
 大蛇丸	dà shé wán	1
 大胜	dà shèng	1
 大使	dà shǐ	1
@@ -1025,16 +1007,15 @@ sort: by_weight
 大头儿子	dà tóu ér zǐ	1
 大头贴	dà tóu tiē	1
 打团	dǎ tuán	1
+大团长	dà tuán zhǎng	1
 大腕	dà wàn	1
 大湾区	dà wān qū	1
 大王饶命	dà wáng ráo mìng	1
 大卫	dà wèi	1
-大卫巴菲特	dà wèi bā fēi tè	1
 大物	dà wù	1
 大雾	dà wù	1
 大西洋	dà xī yáng	1
 大心脏	dà xīn zāng	1
-大兴西红门地块	dà xìng xī hóng mén dì kuài	1
 大熊猫	dà xióng māo	1
 大熊雨林	dà xióng yǔ lín	1
 大雪	dà xuě	1
@@ -1044,33 +1025,17 @@ sort: by_weight
 大雁塔	dà yàn tǎ	1
 大阳线	dà yáng xiàn	1
 大药房	dà yào fáng	1
-大义灭亲	dà yì miè qīn	1
 大营	dà yíng	1
-大英图书馆	dà yīng tú shū guǎn	1
 大雨	dà yǔ	1
 大月亮	dà yuè liàng	1
-大曾子	dà zēng zǐ	1
 大闸蟹	dà zhá xiè	1
 大战	dà zhàn	1
 大涨	dà zhǎng	1
 大涨了	dà zhǎng le	1
 大招	dà zhāo	1
 大侦探	dà zhēn tàn	1
-大侦探第十一季	dà zhēn tàn dì shí yī jì	1
-大侦探路透	dà zhēn tàn lù tòu	1
-大侦探路透饭	dà zhēn tàn lù tòu fàn	1
-大侦探团队	dà zhēn tàn tuán duì	1
-大侦探直播	dà zhēn tàn zhí bō	1
 大正	dà zhèng	1
 大众	dà zhòng	1
-大众车cc	dà zhòng chē 	1
-大众国产cc轿车	dà zhòng guó chǎn jiào chē	1
-大众cc产线	dà zhòng chǎn xiàn	1
-大众cc国产版	dà zhòng guó chǎn bǎn	1
-大众cc家族	dà zhòng jiā zú	1
-大众cc轿跑	dà zhòng jiào pǎo	1
-大众cc猎装版	dà zhòng liè zhuāng bǎn	1
-大众cc燃油车型	dà zhòng rán yóu chē xíng	1
 大周	dà zhōu	1
 打洲	dǎ zhōu	1
 达州	dá zhōu	1
@@ -1083,6 +1048,7 @@ sort: by_weight
 戴冠	dài guàn	1
 代号鸢	dài hào yuān	1
 代课	dài kè	1
+代扣	dài kòu	1
 贷款	dài kuǎn	1
 呆毛	dāi máo	1
 戴帽子的猫	dài mào zǐ de māo	1
@@ -1091,6 +1057,7 @@ sort: by_weight
 带球	dài qiú	1
 代取	dài qǔ	1
 带土	dài tǔ	1
+戴因	dài yīn	1
 代勇	dài yǒng	1
 代孕	dài yùn	1
 单打	dān dǎ	1
@@ -1102,6 +1069,7 @@ sort: by_weight
 单挂	dān guà	1
 丹恒	dān héng	1
 蛋烘糕	dàn hōng gāo	1
+单节	dān jié	1
 弹壳	dàn ké	1
 丹麦	dān mài	1
 弹幕	dàn mù	1
@@ -1109,13 +1077,13 @@ sort: by_weight
 丹尼	dān ní	1
 单三	dān sān	1
 单杀	dān shā	1
-丹水河	dān shuǐ hé	1
 弹头	dàn tóu	1
 单依纯	dān yī chún	1
 单元楼	dān yuán lóu	1
 蛋仔派对	dàn zǎi pài duì	1
 担责	dān zé	1
 儋州	dān zhōu	1
+淡拽	dàn zhuài	1
 档案	dàng àn	1
 铛铛	dāng dāng	1
 党的二十届五中全会	dǎng de èr shí jiè wǔ zhōng quán huì	1
@@ -1139,11 +1107,11 @@ sort: by_weight
 刀郎	dāo láng	1
 悼念	dào niàn	1
 刀皮	dāo pí	1
-刀片岩	dāo piàn yán	1
 稻妻	dào qī	1
 倒三角	dǎo sān jiǎo	1
 刀塔	dāo tǎ	1
 导图	dǎo tú	1
+岛外	dǎo wài	1
 到校	dào xiào	1
 导游证	dǎo you zhèng	1
 刀鱼	dāo yú	1
@@ -1154,9 +1122,9 @@ sort: by_weight
 德国防部	dé guó fáng bù	1
 德甲	dé jiǎ	1
 德莱文	dé lái wén	1
-德里赫特	dé lǐ hè tè	1
 德玛西亚	dé mǎ xī yà	1
 德明利	dé míng lì	1
+德外交部	dé wài jiāo bù	1
 德文	dé wén	1
 得闲谨制	dé xián jǐn zhì	1
 德训鞋	dé xùn xié	1
@@ -1165,13 +1133,13 @@ sort: by_weight
 德智	dé zhì	1
 德州	dé zhōu	1
 德子	dé zǐ	1
+邓艾	dèng ài	1
 登场	dēng chǎng	1
 邓超	dèng chāo	1
 灯灯	dēng dēng	1
 等掉	děng diào	1
 登顶	dēng dǐng	1
 等风	děng fēng	1
-等风热吻你	děng fēng rè wěn nǐ	1
 登高	dēng gāo	1
 登哥	dēng gē	1
 灯光节	dēng guāng jié	1
@@ -1182,21 +1150,20 @@ sort: by_weight
 邓伦	dèng lún	1
 灯塔	dēng tǎ	1
 等位	děng wèi	1
+邓为	dèng wéi	1
 灯影	dēng yǐng	1
 登月	dēng yuè	1
 邓紫棋	dèng zǐ qí	1
 迪拜	dí bài	1
 低饱和	dī bǎo hé	1
+地补	dì bǔ	1
 地产	dì chǎn	1
 滴滴	dī dī	1
 蒂蒂	dì dì	1
 敌敌畏	dí dí wèi	1
 敌对	dí duì	1
 第二局	dì èr jú	1
-迪迩六号	dí ěr liù hào	1
-迪迩六号卫星	dí ěr liù hào wèi xīng	1
 迪迩十一号	dí ěr shí yī hào	1
-迪迩系列组合体	dí ěr xì liè zǔ hé tǐ	1
 低精力	dī jīng lì	1
 迪卡侬	dí kǎ nóng	1
 低开	dī kāi	1
@@ -1204,9 +1171,7 @@ sort: by_weight
 底裤	dǐ kù	1
 地理老师	dì lǐ lǎo shī	1
 迪丽热巴	dí lì rè bā	1
-狄龙	dí lóng	1
 滴露	dī lù	1
-狄耐克联合投资	dí nài kè lián hé tóu zī	1
 地偶	dì ǒu	1
 地平线	dì píng xiàn	1
 地球	dì qiú	1
@@ -1215,25 +1180,21 @@ sort: by_weight
 第三局	dì sān jú	1
 迪桑特	dí sāng tè	1
 地生	dì shēng	1
+第十六届中国航展	dì shí liù jiè zhōng guó háng zhǎn	1
 迪士尼	dí shì ní	1
 低收入	dī shōu rù	1
 地鼠	dì shǔ	1
 地天	dì tiān	1
-地天板	dì tiān bǎn	1
 地铁	dì tiě	1
 第五人格	dì wǔ rén gé	1
 第一场雪	dì yī chǎng xuě	1
 第一阶段	dì yī jiē duàn	1
 第一课	dì yī kè	1
 第一赛段	dì yī sài duàn	1
-地狱归来	dì yù guī lái	1
-地狱星	dì yù xīng	1
 地震	dì zhèn	1
 地质	dì zhì	1
-低走	dī zǒu	1
 滇池	diān chí	1
 电刀	diàn dāo	1
-电动汽车bolt	diàn dòng qì chē 	1
 点卷	diǎn juǎn	1
 电科	diàn kē	1
 典礼	diǎn lǐ	1
@@ -1241,6 +1202,7 @@ sort: by_weight
 点球	diǎn qiú	1
 点球大战	diǎn qiú dà zhàn	1
 点券	diǎn quàn	1
+电闪雷鸣	diàn shǎn léi míng	1
 点天灯	diǎn tiān dēng	1
 电影票	diàn yǐng piào	1
 电影小镇	diàn yǐng xiǎo zhèn	1
@@ -1248,7 +1210,6 @@ sort: by_weight
 电诈	diàn zhà	1
 电子	diàn zǐ	1
 电子版	diàn zǐ bǎn	1
-电子化学品股	diàn zǐ huà xué pǐn gǔ	1
 貂蝉	diāo chán	1
 掉点	diào diǎn	1
 雕哥	diāo gē	1
@@ -1270,7 +1231,6 @@ sort: by_weight
 顶流	dǐng liú	1
 町田	dīng tián	1
 定投	dìng tóu	1
-鼎芯股份	dǐng xīn gǔ fèn	1
 定义判断	dìng yì pàn duàn	1
 丁禹兮	dīng yǔ xī	1
 丁肇中	dīng zhào zhōng	1
@@ -1281,23 +1241,19 @@ sort: by_weight
 丢子	diū zǐ	1
 东百	dōng bǎi	1
 东北	dōng běi	1
-东北降雪	dōng běi jiàng xuě	1
-东北乱炖	dōng běi luàn dùn	1
 动笔	dòng bǐ	1
+东部战区	dōng bù zhàn qū	1
 懂车帝	dǒng chē dì	1
-动车起步价	dòng chē qǐ bù jià	1
 东城	dōng chéng	1
 冬窗	dōng chuāng	1
 冬促	dōng cù	1
 东东	dōng dōng	1
 东方红	dōng fāng hóng	1
 东风	dōng fēng	1
+东风着陆场	dōng fēng zhuó lù chǎng	1
+冬宫	dōng gōng	1
 东莞	dōng guǎn	1
-东莞算力岛	dōng guǎn suàn lì dǎo	1
-东莞ai基地	dōng guǎn jī dì	1
 东海	dōng hǎi	1
-东海空域	dōng hǎi kōng yù	1
-东海战备巡航点	dōng hǎi zhàn bèi xún háng diǎn	1
 东航	dōng háng	1
 冻河	dòng hé	1
 动画区	dòng huà qū	1
@@ -1312,7 +1268,6 @@ sort: by_weight
 东鹏特饮	dōng péng tè yǐn	1
 东契奇	dōng qì qí	1
 冬日	dōng rì	1
-东山精密股份	dōng shān jīng mì gǔ fèn	1
 董事	dǒng shì	1
 董思成	dǒng sī chéng	1
 冬天	dōng tiān	1
@@ -1320,19 +1275,14 @@ sort: by_weight
 东五环	dōng wǔ huán	1
 东玄	dōng xuán	1
 东映	dōng yìng	1
+冻雨	dòng yǔ	1
 动员	dòng yuán	1
-东战区	dōng zhàn qū	1
 冬至	dōng zhì	1
 豆瓣	dòu bàn	1
 豆包	dòu bāo	1
 豆包飞书	dòu bāo fēi shū	1
-豆包工作	dòu bāo gōng zuò	1
-豆包企业版	dòu bāo qǐ yè bǎn	1
 豆包团队	dòu bāo tuán duì	1
-豆包应用	dòu bāo yìng yòng	1
 豆包ai工具	dòu bāo gōng jù	1
-豆包ai智能体	dòu bāo zhì néng tǐ	1
-豆兵	dòu bīng	1
 斗帝	dòu dì	1
 豆各庄	dòu gè zhuāng	1
 斗门	dòu mén	1
@@ -1341,8 +1291,10 @@ sort: by_weight
 斗圣	dòu shèng	1
 抖音	dǒu yīn	1
 抖音商城	dǒu yīn shāng chéng	1
+抖音生活服务	dǒu yīn shēng huó fú wù	1
 都涨停	dōu zhǎng tíng	1
 都涨停了	dōu zhǎng tíng le	1
+都柏林	dū bó lín	1
 镀层	dù céng	1
 堵车	dǔ chē	1
 杜杜	dù dù	1
@@ -1360,6 +1312,7 @@ sort: by_weight
 毒蛇	dú shé	1
 杜特尔特	dù tè ěr tè	1
 毒王	dú wáng	1
+杜星霖	dù xīng lín	1
 独行侠	dú xíng xiá	1
 渡鸦	dù yā	1
 独牙	dú yá	1
@@ -1371,7 +1324,6 @@ sort: by_weight
 短剧	duǎn jù	1
 端木	duān mù	1
 断手	duàn shǒu	1
-短途高铁商务座	duǎn tú gāo tiě shāng wù zuò	1
 端午	duān wǔ	1
 端午节	duān wǔ jié	1
 段宜恩	duàn yí ēn	1
@@ -1379,6 +1331,8 @@ sort: by_weight
 对赌协议	duì dǔ xié yì	1
 队服	duì fú	1
 对光	duì guāng	1
+兑换码	duì huàn mǎ	1
+兑换券	duì huàn quàn	1
 对决	duì jué	1
 对口型	duì kǒu xíng	1
 对谈	duì tán	1
@@ -1389,11 +1343,10 @@ sort: by_weight
 对弈	duì yì	1
 队长	duì zhǎng	1
 对阵	duì zhèn	1
-对子顶	duì zǐ dǐng	1
-炖大鹅	dùn dà é	1
 敦煌	dūn huáng	1
 炖奶	dùn nǎi	1
 盾山	dùn shān	1
+多杯	duō bēi	1
 朵朵	duǒ duǒ	1
 多氟多	duō fú duō	1
 夺冠	duó guàn	1
@@ -1402,16 +1355,15 @@ sort: by_weight
 多兰	duō lán	1
 朵莉亚	duǒ lì yà	1
 多纳鲁马	duō nà lǔ mǎ	1
-夺权	duó quán	1
 多特	duō tè	1
 多喜一家人	duō xǐ yī jiā rén	1
 多云	duō yún	1
 俄大使	é dà shǐ	1
 鄂尔多斯	è ěr duō sī	1
 厄尔尼诺	è ěr ní nuò	1
-俄方	é fāng	1
 厄斐琉斯	è fěi liú sī	1
 阿胶	ē jiāo	1
+俄紧急情况部	é jǐn jí qíng kuàng bù	1
 俄军	é jūn	1
 饿狼	è láng	1
 饿了么	è le me	1
@@ -1421,17 +1373,14 @@ sort: by_weight
 俄罗斯大使馆	é luó sī dà shǐ guǎn	1
 俄罗斯空天军	é luó sī kōng tiān jūn	1
 俄罗斯联邦储蓄银行	é luó sī lián bāng chǔ xù yín háng	1
-俄罗斯驻德国大使	é luó sī zhù dé guó dà shǐ	1
 峨眉	é méi	1
 峨眉山	é méi shān	1
 恶魔叮	è mó dīng	1
 恶魔狼	è mó láng	1
 恶女	è nǚ	1
 俄乌	é wū	1
-俄乌冲突	é wū chōng tū	1
 鳄鱼	è yú	1
 鄂州	è zhōu	1
-俄驻美使领馆	é zhù měi shǐ lǐng guǎn	1
 恩比德	ēn bǐ dé	1
 蒽对	ēn duì	1
 恩师	ēn shī	1
@@ -1439,7 +1388,6 @@ sort: by_weight
 恩佐	ēn zuǒ	1
 二创	èr chuàng	1
 二搭	èr dā	1
-二搭尖叫之夜	èr dā jiān jiào zhī yè	1
 二等奖	èr děng jiǎng	1
 二号线	èr hào xiàn	1
 二进	èr jìn	1
@@ -1460,13 +1408,15 @@ sort: by_weight
 二游	èr you	1
 法贝德	fǎ bèi dé	1
 发布会	fā bù huì	1
+法大王	fǎ dà wáng	1
 法定	fǎ dìng	1
 法尔	fǎ ěr	1
+法尔伽	fǎ ěr jiā	1
+法尔加	fǎ ěr jiā	1
 法尔孔	fǎ ěr kǒng	1
 法官	fǎ guān	1
 法国	fǎ guó	1
-法国队	fǎ guó duì	1
-法国女乒	fǎ guó nǚ pīng	1
+法荷航集团	fǎ hé háng jí tuán	1
 法环	fǎ huán	1
 发挥	fā huī	1
 法甲	fǎ jiǎ	1
@@ -1480,6 +1430,7 @@ sort: by_weight
 法罗	fǎ luó	1
 砝码	fǎ mǎ	1
 发卖	fā mài	1
+法涅斯	fǎ niè sī	1
 发票	fā piào	1
 发球	fā qiú	1
 罚球	fá qiú	1
@@ -1495,7 +1446,6 @@ sort: by_weight
 法院	fǎ yuàn	1
 法治	fǎ zhì	1
 范冰冰	fàn bīng bīng	1
-凡播必审	fán bō bì shěn	1
 返场	fǎn chǎng	1
 反超	fǎn chāo	1
 凡尘	fán chén	1
@@ -1523,18 +1473,18 @@ sort: by_weight
 翻页	fān yè	1
 返佣	fǎn yōng	1
 樊振东	fán zhèn dōng	1
+反主	fǎn zhǔ	1
 方案	fāng àn	1
 方博	fāng bó	1
-防长	fáng cháng	1
 方程	fāng chéng	1
 方程豹	fāng chéng bào	1
-方程豹混动	fāng chéng bào hún dòng	1
 方程豹品牌	fāng chéng bào pǐn pái	1
 方程豹鲨鱼	fāng chéng bào shā yú	1
 防城港	fáng chéng gǎng	1
 房地产	fáng dì chǎn	1
 防反	fáng fǎn	1
 访华	fǎng huá	1
+访华行程	fǎng huá xíng chéng	1
 方剂	fāng jì	1
 防控	fáng kòng	1
 防空	fáng kōng	1
@@ -1544,12 +1494,13 @@ sort: by_weight
 放量了	fàng liàng le	1
 放气	fàng qì	1
 仿生	fǎng shēng	1
+仿生人	fǎng shēng rén	1
 防守	fáng shǒu	1
 访谈	fǎng tán	1
-防卫力整备计划	fáng wèi lì zhěng bèi jì huá	1
 防卫战	fáng wèi zhàn	1
 房屋	fáng wū	1
 放线	fàng xiàn	1
+方向键	fāng xiàng jiàn	1
 方向盘	fāng xiàng pán	1
 放学	fàng xué	1
 方源	fāng yuán	1
@@ -1561,16 +1512,17 @@ sort: by_weight
 飞刀	fēi dāo	1
 菲菲	fēi fēi	1
 霏霏	fēi fēi	1
+非喝不可	fēi hē bù kě	1
+费宏伟	fèi hóng wěi	1
 肺活量	fèi huó liàng	1
 斐济	fěi jì	1
 飞机	fēi jī	1
 飞科	fēi kē	1
-飞利信	fēi lì xìn	1
 菲林斯	fēi lín sī	1
 菲律宾	fēi lǜ bīn	1
-费米悖论	fèi mǐ bèi lùn	1
 飞牛	fēi niú	1
 非农	fēi nóng	1
+非农数据	fēi nóng shù jù	1
 菲欧妮	fēi ōu nī	1
 飞容	fēi róng	1
 绯色	fēi sè	1
@@ -1606,6 +1558,7 @@ sort: by_weight
 封单	fēng dān	1
 风电	fēng diàn	1
 凤冠	fèng guàn	1
+风好大	fēng hǎo dà	1
 风华	fēng huá	1
 风华高科	fēng huá gāo kē	1
 凤凰传奇	fèng huáng chuán qí	1
@@ -1614,6 +1567,7 @@ sort: by_weight
 风火轮	fēng huǒ lún	1
 冯骥	féng jì	1
 风堇	fēng jǐn	1
+封口费	fēng kǒu fèi	1
 疯狂动物城	fēng kuáng dòng wù chéng	1
 疯狂星期四	fēng kuáng xīng qī sì	1
 风雷	fēng léi	1
@@ -1624,7 +1578,6 @@ sort: by_weight
 封神榜	fēng shén bǎng	1
 风生水起	fēng shēng shuǐ qǐ	1
 丰顺	fēng shùn	1
-疯四	fēng sì	1
 丰台	fēng tái	1
 枫糖	fēng táng	1
 丰田	fēng tián	1
@@ -1632,9 +1585,7 @@ sort: by_weight
 奉先	fèng xiān	1
 奉贤	fèng xián	1
 冯小刚	féng xiǎo gāng	1
-冯小刚导演	féng xiǎo gāng dǎo yǎn	1
 峰学蔚来	fēng xué wèi lái	1
-峰学蔚来助学金	fēng xué wèi lái zhù xué jīn	1
 疯眼	fēng yǎn	1
 锋御	fēng yù	1
 风语筑	fēng yǔ zhù	1
@@ -1646,21 +1597,23 @@ sort: by_weight
 复仇者	fù chóu zhě	1
 复仇者联盟	fù chóu zhě lián méng	1
 复出	fù chū	1
-浮岛敏	fú dǎo mǐn	1
 福鼎	fú dǐng	1
+福鼎市应急管理局	fú dǐng shì yìng jí guǎn lǐ jú	1
+福鼎新闻	fú dǐng xīn wén	1
 赋分	fù fēn	1
 负负	fù fù	1
+弗格	fú gé	1
 弗格森	fú gé sēn	1
 复工	fù gōng	1
 副官	fù guān	1
 扶光	fú guāng	1
-副国级	fù guó jí	1
 伏鹤	fú hè	1
-氟化工	fú huà gōng	1
 复活甲	fù huó jiǎ	1
 复活赛	fù huó sài	1
 福建	fú jiàn	1
+福建科达新能源	fú jiàn kē dá xīn néng yuán	1
 福建省	fú jiàn shěng	1
+福建省财政厅	fú jiàn shěng cái zhèng tīng	1
 福建省委	fú jiàn shěng wěi	1
 福克斯	fú kè sī	1
 弗拉格	fú lā gé	1
@@ -1681,7 +1634,6 @@ sort: by_weight
 夫妻俩	fū qī liā	1
 富强	fù qiáng	1
 福清	fú qīng	1
-傅如乔	fù rú qiáo	1
 釜山	fǔ shān	1
 釜山行	fǔ shān xíng	1
 副省	fù shěng	1
@@ -1690,7 +1642,6 @@ sort: by_weight
 浮士德	fú shì dé	1
 富士康	fù shì kāng	1
 富士山	fù shì shān	1
-富时中国指数系列	fù shí zhōng guó zhǐ shù xì liè	1
 副书记	fù shū jì	1
 副套	fù tào	1
 福特	fú tè	1
@@ -1717,7 +1668,6 @@ sort: by_weight
 概率论	gài lǜ lùn	1
 盖帽	gài mào	1
 改写	gǎi xiě	1
-盖亚	gài yà	1
 盖章	gài zhāng	1
 肝癌	gān ái	1
 干部	gàn bù	1
@@ -1728,42 +1678,34 @@ sort: by_weight
 赶脚	gǎn jiǎo	1
 赣南	gàn nán	1
 甘肃	gān sù	1
-甘肃平山湖	gān sù píng shān hú	1
 甘肃省	gān sù shěng	1
 感言	gǎn yán	1
 干噎	gàn yē	1
 赣榆	gàn yú	1
 赣州	gàn zhōu	1
-甘孜石渠林草局	gān zī shí qú lín cǎo jú	1
 港澳	gǎng ào	1
 港版	gǎng bǎn	1
-岗二	gǎng èr	1
-港风写真	gǎng fēng xiě zhēn	1
-港风照	gǎng fēng zhào	1
 港服	gǎng fú	1
 杠杆	gàng gǎn	1
 港股	gǎng gǔ	1
-港股交易所	gǎng gǔ jiāo yì suǒ	1
 刚果	gāng guǒ	1
 港交所	gǎng jiāo suǒ	1
-岗三	gǎng sān	1
 纲手	gāng shǒu	1
 钢铁侠	gāng tiě xiá	1
 岗位	gǎng wèi	1
 钢牙	gāng yá	1
 冈易	gāng yì	1
-岗一	gǎng yī	1
 高尺	gāo chǐ	1
 高达	gāo dá	1
 高德地图	gāo dé dì tú	1
 高地	gāo dì	1
 高迪	gāo dí	1
-高地股份	gāo dì gǔ fèn	1
 高定	gāo dìng	1
 高尔夫	gāo ěr fū	1
 高峰期	gāo fēng qī	1
 告黑	gào hēi	1
 高街	gāo jiē	1
+高阶驾驶辅助	gāo jiē jià shǐ fǔ zhù	1
 高开	gāo kāi	1
 高开低走	gāo kāi dī zǒu	1
 高龄	gāo líng	1
@@ -1781,6 +1723,7 @@ sort: by_weight
 高市早苗	gāo shì zǎo miáo	1
 高寿	gāo shòu	1
 高数	gāo shù	1
+高铁计价新规	gāo tiě jì jià xīn guī	1
 高校	gāo xiào	1
 高阳	gāo yáng	1
 高邮	gāo yóu	1
@@ -1808,10 +1751,11 @@ sort: by_weight
 歌留多	gē liú duō	1
 哥伦比亚	gē lún bǐ yà	1
 哥伦比娅	gē lún bǐ yà	1
+格洛克	gé luò kè	1
 个人所得税	gè rén suǒ dé shuì	1
 个人信息	gè rén xìn xī	1
+格式塔科技	gé shì tǎ kē jì	1
 歌手	gē shǒu	1
-歌手谢娜	gē shǒu xiè nà	1
 个税	gè shuì	1
 个体	gè tǐ	1
 格瓦	gé wǎ	1
@@ -1824,6 +1768,7 @@ sort: by_weight
 根本做不完	gēn běn zuò bù wán	1
 根基	gēn jī	1
 跟师	gēn shī	1
+跟训	gēn xùn	1
 哽咽	gěng yè	1
 共产主义	gòng chǎn zhǔ yì	1
 工程	gōng chéng	1
@@ -1847,7 +1792,7 @@ sort: by_weight
 共鸣之战	gòng míng zhī zhàn	1
 功能性	gōng néng xìng	1
 公牛	gōng niú	1
-公平竞争审查条例	gōng píng jìng zhēng shěn chá tiáo lì	1
+公牛队	gōng niú duì	1
 共青团	gòng qīng tuán	1
 供热	gòng rè	1
 工商	gōng shāng	1
@@ -1861,7 +1806,6 @@ sort: by_weight
 工务	gōng wù	1
 公务员	gōng wù yuán	1
 恭喜	gōng xǐ	1
-供销大集	gòng xiāo dà jí	1
 工信部	gōng xìn bù	1
 公演	gōng yǎn	1
 共研服	gòng yán fú	1
@@ -1874,7 +1818,7 @@ sort: by_weight
 狗洞	gǒu dòng	1
 勾兑	gōu duì	1
 狗狗	gǒu gǒu	1
-狗龙	gǒu lóng	1
+狗卡	gǒu kǎ	1
 古巴	gǔ bā	1
 古堡	gǔ bǎo	1
 古北水镇	gǔ běi shuǐ zhèn	1
@@ -1895,14 +1839,15 @@ sort: by_weight
 古鲁特	gǔ lǔ tè	1
 姑妈	gū mā	1
 股民	gǔ mín	1
+古茗	gǔ míng	1
 股票	gǔ piào	1
 股神	gǔ shén	1
 股市	gǔ shì	1
 顾时夜	gù shí yè	1
-固态电池国家标准	gù tài diàn chí guó jiā biāo zhǔn	1
 固态锂离子电池	gù tài lǐ lí zǐ diàn chí	1
 骨套	gǔ tào	1
 固体杨枝甘露	gù tǐ yáng zhī gān lù	1
+故土	gù tǔ	1
 故乡	gù xiāng	1
 孤影	gū yǐng	1
 雇佣兵	gù yōng bīng	1
@@ -1921,6 +1866,7 @@ sort: by_weight
 观察室	guān chá shì	1
 官方	guān fāng	1
 关服	guān fú	1
+冠夫姓	guàn fū xìng	1
 观光车	guān guāng chē	1
 关怀	guān huái	1
 官俊臣	guān jùn chén	1
@@ -1948,8 +1894,9 @@ sort: by_weight
 广播站	guǎng bō zhàn	1
 广电总局	guǎng diàn zǒng jú	1
 广东	guǎng dōng	1
-广东江门市委	guǎng dōng jiāng mén shì wěi	1
+广东东方锆业	guǎng dōng dōng fāng gào yè	1
 广东省考	guǎng dōng shěng kǎo	1
+广东职工长护险	guǎng dōng zhí gōng cháng hù xiǎn	1
 光伏	guāng fú	1
 广哥	guǎng gē	1
 光谷	guāng gǔ	1
@@ -1962,8 +1909,7 @@ sort: by_weight
 光栅卡	guāng shān kǎ	1
 光头强	guāng tóu qiáng	1
 广西	guǎng xī	1
-广西博白龙潭镇	guǎng xī bó bái lóng tán zhèn	1
-广西博白县	guǎng xī bó bái xiàn	1
+广西一中	guǎng xī yī zhōng	1
 光迅	guāng xùn	1
 光迅科技	guāng xùn kē jì	1
 光夜	guāng yè	1
@@ -1976,7 +1922,6 @@ sort: by_weight
 广州	guǎng zhōu	1
 广州车展	guǎng zhōu chē zhǎn	1
 广州塔	guǎng zhōu tǎ	1
-广州资产	guǎng zhōu zī chǎn	1
 光追	guāng zhuī	1
 光锥	guāng zhuī	1
 规范	guī fàn	1
@@ -2001,34 +1946,24 @@ sort: by_weight
 鬼新娘	guǐ xīn niáng	1
 归墟	guī xū	1
 贵阳	guì yáng	1
-贵阳市场监管	guì yáng shì chǎng jiān guǎn	1
 贵重	guì zhòng	1
 贵州	guì zhōu	1
 贵州茅台股票	guì zhōu máo tái gǔ piào	1
 贵州省市场监管局	guì zhōu shěng shì chǎng jiān guǎn jú	1
-贵州水城抽蓄电站	guì zhōu shuǐ chéng chōu xù diàn zhàn	1
-贵州水城抽蓄项目	guì zhōu shuǐ chéng chōu xù xiang mù	1
 棍哥	gùn gē	1
 滚球	gǔn qiú	1
 滚雪球	gǔn xuě qiú	1
 国安	guó ān	1
-国安部	guó ān bù	1
+国安局	guó ān jú	1
 果宝特攻	guǒ bǎo tè gōng	1
 国博	guó bó	1
 国补	guó bǔ	1
 国产	guó chǎn	1
-国产车型cc	guó chǎn chē xíng 	1
-国产大众	guó chǎn dà zhòng	1
 国产大众cc车型	guó chǎn dà zhòng chē xíng	1
-国产大众cc轿车	guó chǎn dà zhòng jiào chē	1
-国产芯片	guó chǎn xīn piàn	1
-国产一汽大众cc	guó chǎn yī qì dà zhòng 	1
-国产cc轿车	guó chǎn jiào chē	1
 国瓷	guó cí	1
 国道	guó dào	1
 郭德纲	guō dé gāng	1
 国度	guó dù	1
-国盾量子	guó dùn liàng zǐ	1
 国防	guó fáng	1
 国防部长赫格塞斯	guó fáng bù zhǎng hè gé sāi sī	1
 郭富城	guō fù chéng	1
@@ -2036,24 +1971,19 @@ sort: by_weight
 蝈蝈	guō guō	1
 国航	guó háng	1
 国行	guó háng	1
-国会	guó huì	1
-过火尖叫之夜	guò huǒ jiān jiào zhī yè	1
-国际经济组织	guó jì jīng jì zǔ zhī	1
+国际航空货运	guó jì háng kōng huò yùn	1
 国际篮联世预赛	guó jì lán lián shì yù sài	1
 国际乒联混团世界杯	guó jì pīng lián hún tuán shì jiè bēi	1
 国际刑事法院	guó jì xíng shì fǎ yuàn	1
 国家	guó jiā	1
 国家电网	guó jiā diàn wǎng	1
 国家队	guó jiā duì	1
-国家广电总局	guó jiā guǎng diàn zǒng jú	1
-国家量子后密码学	guó jiā liàng zǐ hòu mì mǎ xué	1
-国家气候中心	guó jiā qì hòu zhōng xīn	1
+国家文物局	guó jiā wén wù jú	1
 国家宪法日	guó jiā xiàn fǎ rì	1
 郭晶晶	guō jīng jīng	1
 国考	guó kǎo	1
 国考申论	guó kǎo shēn lùn	1
 国考题	guó kǎo tí	1
-国科控股	guó kē kòng gǔ	1
 果麦	guǒ mài	1
 国米	guó mǐ	1
 国民党	guó mín dǎng	1
@@ -2061,6 +1991,7 @@ sort: by_weight
 果啤	guǒ pí	1
 国乒	guó pīng	1
 国乒男队	guó pīng nán duì	1
+国乒vs德国	guó pīng dé guó	1
 国旗	guó qí	1
 过气	guò qì	1
 果仁	guǒ rén	1
@@ -2069,12 +2000,12 @@ sort: by_weight
 国少	guó shǎo	1
 郭士强	guō shì qiáng	1
 国泰	guó tài	1
-国台办	guó tái bàn	1
+国泰集团	guó tài jí tuán	1
 国土	guó tǔ	1
 国网	guó wǎng	1
 国王球	guó wáng qiú	1
 国务院	guó wù yuàn	1
-国务院常务会议	guó wù yuàn cháng wù huì yì	1
+国务院安委会	guó wù yuàn ān wěi huì	1
 过线	guò xiàn	1
 郭晓婷	guō xiǎo tíng	1
 国学	guó xué	1
@@ -2083,13 +2014,11 @@ sort: by_weight
 国誉	guó yù	1
 国战	guó zhàn	1
 郭子	guō zǐ	1
-国资化工板块	guó zī huà gōng bǎn kuài	1
 国足	guó zú	1
 哈宝	hā bǎo	1
 哈登	hā dēng	1
 哈尔	hā ěr	1
 哈尔滨	hā ěr bīn	1
-哈尔滨太阳岛	hā ěr bīn tài yáng dǎo	1
 哈佛	hā fó	1
 哈弗茨	hā fú cí	1
 哈夫克	hā fū kè	1
@@ -2099,6 +2028,7 @@ sort: by_weight
 哈兰德	hā lán dé	1
 哈利	hā lì	1
 哈利波特	hā lì bō tè	1
+哈利波特魔法觉醒	hā lì bō tè mó fǎ jué xǐng	1
 哈啰	hā luō	1
 哈洛德	hā luò dé	1
 哈罗德	hā luó dé	1
@@ -2109,14 +2039,18 @@ sort: by_weight
 哈萨克斯坦	hā sà kè sī tǎn	1
 哈苏	hā sū	1
 海安	hǎi ān	1
+海岸贝丘遗址	hǎi àn bèi qiū yí zhǐ	1
 海报	hǎi bào	1
 海豹	hǎi bào	1
 海城	hǎi chéng	1
+海灯节	hǎi dēng jié	1
 海底捞	hǎi dǐ lāo	1
 海斗	hǎi dòu	1
 海尔	hǎi ěr	1
 海港	hǎi gǎng	1
 海关	hǎi guān	1
+海河牛奶	hǎi hé niú nǎi	1
+海河乳品智慧工厂	hǎi hé rǔ pǐn zhì huì gōng chǎng	1
 海军	hǎi jūn	1
 海军陆战队	hǎi jūn lù zhàn duì	1
 海口	hǎi kǒu	1
@@ -2131,15 +2065,13 @@ sort: by_weight
 海绵宝宝	hǎi mián bǎo bǎo	1
 海沫	hǎi mò	1
 海南	hǎi nán	1
-海南槟榔产区	hǎi nán bīng láng chǎn qū	1
-海南槟榔价格指数	hǎi nán bīng láng jià gé zhǐ shù	1
 海南自贸港	hǎi nán zì mào gǎng	1
+海能达通信	hǎi néng dá tōng xìn	1
 海宁	hǎi níng	1
 海牛	hǎi niú	1
 海鸥	hǎi ōu	1
 孩神	hái shén	1
 海事	hǎi shì	1
-海泰科股票	hǎi tài kē gǔ piào	1
 海豚	hǎi tún	1
 海王星	hǎi wáng xīng	1
 海峡	hǎi xiá	1
@@ -2158,22 +2090,23 @@ sort: by_weight
 寒冰	hán bīng	1
 寒潮	hán cháo	1
 邯郸	hán dān	1
+含氟牙膏	hán fú yá gāo	1
 涵哥	hán gē	1
 韩国	hán guó	1
-韩国球队浦项铁人	hán guó qiú duì pǔ xiang tiě rén	1
+韩国警方	hán guó jǐng fāng	1
 韩国人	hán guó rén	1
+韩国首尔法院	hán guó shǒu ěr fǎ yuàn	1
 韩国最高法院	hán guó zuì gāo fǎ yuàn	1
 寒寒	hán hán	1
 韩红	hán hóng	1
 韩华	hán huá	1
 罕见	hǎn jiàn	1
-罕见病儿童蓝妮妮	hǎn jiàn bìng ér tóng lán nī nī	1
 含金量	hán jīn liàng	1
 汉爵	hàn jué	1
 悍狼	hàn láng	1
 韩立	hán lì	1
 韩粱	hán liáng	1
-汉灵帝	hàn líng dì	1
+韩林	hán lín	1
 汉密尔顿	hàn mì ěr dùn	1
 汉斯季默	hàn sī jì mò	1
 寒王	hán wáng	1
@@ -2193,6 +2126,7 @@ sort: by_weight
 航天员	háng tiān yuán	1
 航展	háng zhǎn	1
 杭州	háng zhōu	1
+杭州交警	háng zhōu jiāo jǐng	1
 豪车	háo chē	1
 好大的雾	hǎo dà de wù	1
 好单	hǎo dān	1
@@ -2215,6 +2149,7 @@ sort: by_weight
 好米	hǎo mǐ	1
 好年轻	hǎo nián qīng	1
 好奇	hǎo qí	1
+好签	hǎo qiān	1
 好声音	hǎo shēng yīn	1
 好事多磨	hǎo shì duō mó	1
 好糖	hǎo táng	1
@@ -2231,10 +2166,9 @@ sort: by_weight
 好运连连	hǎo yùn lián lián	1
 豪宅	háo zhái	1
 河北	hé běi	1
-河北动物医院	hé běi dòng wù yī yuàn	1
-河北金融监管局	hé běi jīn róng jiān guǎn jú	1
-河北石家庄动物园	hé běi shí jiā zhuāng dòng wù yuán	1
+盒币	hé bì	1
 鹤壁	hè bì	1
+喝不上了	hē bù shàng le	1
 合唱团	hé chàng tuán	1
 河池	hé chí	1
 合池铁路	hé chí tiě lù	1
@@ -2244,7 +2178,7 @@ sort: by_weight
 合肥	hé féi	1
 鹤岗	hè gǎng	1
 合格率	hé gé lǜ	1
-何广沛	hé guǎng pèi	1
+和光	hé guāng	1
 贺贺	hè hè	1
 喝喝喝	hē hē hē	1
 荷甲	hé jiǎ	1
@@ -2256,15 +2190,12 @@ sort: by_weight
 荷兰	hé lán	1
 贺兰	hè lán	1
 何梁何利奖	hé liáng hé lì jiǎng	1
-何梁何利奖学金	hé liáng hé lì jiǎng xué jīn	1
 河洛	hé luò	1
 盒马	hé mǎ	1
 和鸣	hé míng	1
 禾木	hé mù	1
-何沐妮	hé mù nī	1
 河南	hé nán	1
 河南话	hé nán huà	1
-何平	hé píng	1
 和平精英	hé píng jīng yīng	1
 何秋亊	hé qiū shì	1
 核实	hé shí	1
@@ -2290,13 +2221,11 @@ sort: by_weight
 黑寡妇	hēi guǎ fù	1
 黑海	hēi hǎi	1
 黑盒	hēi hé	1
-黑河润电项目	hēi hé rùn diàn xiang mù	1
 黑猴	hēi hóu	1
 黑键	hēi jiàn	1
 黑科技	hēi kē jì	1
 黑莲花	hēi lián huā	1
 黑龙江	hēi lóng jiāng	1
-黑龙江大庆市中院	hēi lóng jiāng dà qìng shì zhōng yuàn	1
 黑龙江省博物馆	hēi lóng jiāng shěng bó wù guǎn	1
 黑马	hēi mǎ	1
 黑幕	hēi mù	1
@@ -2307,6 +2236,7 @@ sort: by_weight
 黑伤	hēi shāng	1
 黑哨	hēi shào	1
 黑神话	hēi shén huà	1
+黑市	hēi shì	1
 黑天鹅	hēi tiān é	1
 黑兔	hēi tù	1
 黑王	hēi wáng	1
@@ -2325,7 +2255,6 @@ sort: by_weight
 横梁	héng liáng	1
 恒铭	héng míng	1
 横琴	héng qín	1
-恒瑞核药	héng ruì hé yào	1
 衡山	héng shān	1
 衡水	héng shuǐ	1
 衡阳	héng yáng	1
@@ -2337,24 +2266,21 @@ sort: by_weight
 红方	hóng fāng	1
 红房子	hóng fáng zǐ	1
 红光	hóng guāng	1
-宏光指数	hóng guāng zhǐ shù	1
 红果	hóng guǒ	1
 红果短剧	hóng guǒ duǎn jù	1
 红果历史短剧	hóng guǒ lì shǐ duǎn jù	1
 红果ai短剧	hóng guǒ duǎn jù	1
 红海	hóng hǎi	1
-鸿海信息系统	hóng hǎi xìn xī xì tǒng	1
 红河	hóng hé	1
 红花	hóng huā	1
 红军	hóng jūn	1
 虹口区市场监管局	hóng kǒu qū shì chǎng jiān guǎn jú	1
 红领巾	hóng lǐng jīn	1
+轰隆隆	hōng lóng lóng	1
 红楼梦	hóng lóu mèng	1
-虹猫	hóng māo	1
 鸿蒙	hóng méng	1
-鸿蒙生态团队	hóng méng shēng tài tuán duì	1
+鸿蒙星光盛典	hóng méng xīng guāng shèng diǎn	1
 鸿蒙智行	hóng méng zhì xíng	1
-鸿蒙iot	hóng méng 	1
 红米	hóng mǐ	1
 轰鸣	hōng míng	1
 红魔	hóng mó	1
@@ -2368,7 +2294,7 @@ sort: by_weight
 红毯	hóng tǎn	1
 红头	hóng tóu	1
 红线	hóng xiàn	1
-洪尧	hóng yáo	1
+红秀	hóng xiù	1
 红砖	hóng zhuān	1
 后辈	hòu bèi	1
 后防	hòu fáng	1
@@ -2377,9 +2303,6 @@ sort: by_weight
 后会友期	hòu huì yǒu qī	1
 后会有期	hòu huì yǒu qī	1
 候考室	hòu kǎo shì	1
-后量子安全防护	hòu liàng zǐ ān quán fáng hù	1
-后量子加密倡议	hòu liàng zǐ jiā mì chàng yì	1
-后量子迁移窗口	hòu liàng zǐ qiān yí chuāng kǒu	1
 侯明昊	hóu míng hào	1
 后排	hòu pái	1
 后期	hòu qī	1
@@ -2392,6 +2315,8 @@ sort: by_weight
 湖北	hú běi	1
 湖北恩施法院	hú běi ēn shī fǎ yuàn	1
 湖北省	hú běi shěng	1
+湖北武昌鱼	hú běi wǔ chāng yú	1
+湖北中南民族大学	hú běi zhōng nán mín zú dà xué	1
 湖滨	hú bīn	1
 胡兵	hú bīng	1
 胡迪	hú dí	1
@@ -2402,7 +2327,6 @@ sort: by_weight
 胡海泉	hú hǎi quán	1
 狐狐	hú hú	1
 户籍	hù jí	1
-胡金秋	hú jīn qiū	1
 虎鲸	hǔ jīng	1
 胡军	hú jūn	1
 狐狸套	hú lí tào	1
@@ -2412,13 +2336,13 @@ sort: by_weight
 虎门	hǔ mén	1
 胡明轩	hú míng xuān	1
 湖南	hú nán	1
+湖南衡阳法院	hú nán héng yáng fǎ yuàn	1
 湖南省	hú nán shěng	1
-湖南省委常委会	hú nán shěng wěi cháng wěi huì	1
+湖南省委统战部	hú nán shěng wěi tǒng zhàn bù	1
+湖南省委政法委	hú nán shěng wěi zhèng fǎ wěi	1
 虎破王	hǔ pò wáng	1
 虎扑	hǔ pū	1
 湖人	hú rén	1
-胡塞	hú sāi	1
-胡塞武装	hú sāi wǔ zhuāng	1
 护身符	hù shēn fú	1
 护师	hù shī	1
 互通版	hù tōng bǎn	1
@@ -2429,8 +2353,6 @@ sort: by_weight
 虎牙	hǔ yá	1
 护照	hù zhào	1
 湖州	hú zhōu	1
-湖州市长	hú zhōu shì cháng	1
-华奥泰	huá ào tài	1
 滑板车	huá bǎn chē	1
 滑板鞋	huá bǎn xié	1
 华北	huá běi	1
@@ -2448,12 +2370,9 @@ sort: by_weight
 华发	huá fā	1
 华法林	huá fǎ lín	1
 花房	huā fáng	1
-花坊币	huā fāng bì	1
 华妃	huá fēi	1
 化工	huà gōng	1
 化工厂	huà gōng chǎng	1
-化工大爆发	huà gōng dà bào fā	1
-化工与计算机板块	huà gōng yǔ jì suàn jī bǎn kuài	1
 化工原料板块	huà gōng yuán liào bǎn kuài	1
 花海	huā hǎi	1
 花滑	huā huá	1
@@ -2472,11 +2391,11 @@ sort: by_weight
 花少	huā shǎo	1
 花神	huā shén	1
 华胜	huá shèng	1
+花叔	huā shū	1
 花坛	huā tán	1
 华为	huá wéi	1
-华为鸿蒙生态	huá wéi hóng méng shēng tài	1
-华为鸿蒙系统	huá wéi hóng méng xì tǒng	1
 华为链	huá wéi liàn	1
+华闻传媒	huá wén chuán méi	1
 华西	huá xī	1
 花溪	huā xī	1
 划线	huá xiàn	1
@@ -2485,7 +2404,6 @@ sort: by_weight
 画心	huà xīn	1
 化学	huà xué	1
 滑雪场	huá xuě chǎng	1
-花宴	huā yàn	1
 华裔	huá yì	1
 花亦山	huā yì shān	1
 花缘	huā yuán	1
@@ -2528,7 +2446,6 @@ sort: by_weight
 黄河	huáng hé	1
 黄鹤楼	huáng hè lóu	1
 黄鸡	huáng jī	1
-皇家社会	huáng jiā shè huì	1
 黄金	huáng jīn	1
 黄静	huáng jìng	1
 黄景瑜	huáng jǐng yú	1
@@ -2536,6 +2453,7 @@ sort: by_weight
 黄龄	huáng líng	1
 皇马	huáng mǎ	1
 黄明昊	huáng míng hào	1
+黄明伟	huáng míng wěi	1
 黄牛	huáng niú	1
 黄牌	huáng pái	1
 黄陂	huáng pí	1
@@ -2546,7 +2464,6 @@ sort: by_weight
 黄石	huáng shí	1
 黄鼠狼	huáng shǔ láng	1
 黄婷	huáng tíng	1
-皇庭产控所	huáng tíng chǎn kòng suǒ	1
 黄婷婷	huáng tíng tíng	1
 黄伟	huáng wěi	1
 黄晓明	huáng xiǎo míng	1
@@ -2555,9 +2472,8 @@ sort: by_weight
 黄星	huáng xīng	1
 黄轩	huáng xuān	1
 黄岩	huáng yán	1
-黄友政	huáng yǒu zhèng	1
 黄猿	huáng yuán	1
-黄乐夫妇	huáng yuè fū fù	1
+黄乐	huáng yuè	1
 黄忠	huáng zhōng	1
 黄种人	huáng zhǒng rén	1
 皇子	huáng zǐ	1
@@ -2593,7 +2509,6 @@ sort: by_weight
 汇总	huì zǒng	1
 混池	hún chí	1
 混的入	hún de rù	1
-混果汁	hún guǒ zhī	1
 婚假	hūn jiǎ	1
 婚检	hūn jiǎn	1
 婚戒	hūn jiè	1
@@ -2619,8 +2534,6 @@ sort: by_weight
 霍尔特	huò ěr tè	1
 火锅店	huǒ guō diàn	1
 火候	huǒ hòu	1
-霍华德巴菲特	huò huá dé bā fēi tè	1
-霍华德g巴菲特	huò huá dé bā fēi tè	1
 火箭	huǒ jiàn	1
 霍建华	huò jiàn huá	1
 祸津神	huò jīn shén	1
@@ -2643,6 +2556,7 @@ sort: by_weight
 活珠子	huó zhū zǐ	1
 吉安	jí ān	1
 击败	jī bài	1
+挤爆	jǐ bào	1
 吉比特	jí bǐ tè	1
 畸变	jī biàn	1
 几波	jǐ bō	1
@@ -2666,8 +2580,6 @@ sort: by_weight
 疾风劲草	jí fēng jīng cǎo	1
 疾风劲草开播	jí fēng jīng cǎo kāi bō	1
 基辅	jī fǔ	1
-基辅德使馆	jī fǔ dé shǐ guǎn	1
-基辅老城	jī fǔ lǎo chéng	1
 济公	jì gōng	1
 机构	jī gòu	1
 机关	jī guān	1
@@ -2694,6 +2606,7 @@ sort: by_weight
 饥困荒野	jī kùn huāng yě	1
 吉利	jí lì	1
 吉林	jí lín	1
+吉林男篮	jí lín nán lán	1
 吉林省	jí lín shěng	1
 吉林市	jí lín shì	1
 吉隆坡	jí lóng pō	1
@@ -2706,14 +2619,13 @@ sort: by_weight
 技能书	jì néng shū	1
 基尼奇	jī ní qí	1
 纪念币	jì niàn bì	1
+纪念册	jì niàn cè	1
 纪念日	jì niàn rì	1
 济宁	jì níng	1
 奇偶	jī ǒu	1
 疾跑	jí pǎo	1
 机器狼	jī qì láng	1
 机器人	jī qì rén	1
-机器人伦理国标	jī qì rén lún lǐ guó biāo	1
-机器人强制性国标	jī qì rén qiáng zhì xìng guó biāo	1
 击球	jī qiú	1
 计入	jì rù	1
 吉赛尔	jí sài ěr	1
@@ -2740,10 +2652,8 @@ sort: by_weight
 集邮	jí yóu	1
 极禹	jí yǔ	1
 鲫鱼	jì yú	1
-济煜医药科技	jì yù yī yào kē jì	1
 济源	jì yuán	1
 记者	jì zhě	1
-季忠明	jì zhōng míng	1
 济州岛	jì zhōu dǎo	1
 嘉宾	jiā bīn	1
 夹饼	jiá bing	1
@@ -2752,6 +2662,7 @@ sort: by_weight
 加仓	jiā cāng	1
 假唱	jiǎ chàng	1
 加尔	jiā ěr	1
+加福德	jiā fú dé	1
 贾哥	jiǎ gē	1
 加更	jiā gèng	1
 架构	jià gòu	1
@@ -2759,21 +2670,20 @@ sort: by_weight
 嘉豪	jiā háo	1
 佳佳	jiā jiā	1
 嫁金钗	jià jīn chāi	1
+甲亢哥	jiǎ kàng gē	1
 甲壳虫	jiǎ ké chóng	1
 加里奥	jiā lǐ ào	1
 贾玲	jiǎ líng	1
 伽罗	jiā luó	1
 加码	jiā mǎ	1
-加密安全技术	jiā mì ān quán jì shù	1
-加密安全警报	jiā mì ān quán jǐng bào	1
 加密货币	jiā mì huò bì	1
-加密论恐慌	jiā mì lùn kǒng huāng	1
 加冕	jiā miǎn	1
 佳木斯	jiā mù sī	1
 加拿大	jiā ná dà	1
 贾乃亮	jiǎ nǎi liàng	1
 佳琪	jiā qí	1
 嘉祺	jiā qí	1
+嘉庆	jiā qìng	1
 家人们	jiā rén men	1
 加绒裤	jiā róng kù	1
 假赛	jiǎ sài	1
@@ -2781,7 +2691,6 @@ sort: by_weight
 加时	jiā shí	1
 假条	jiǎ tiáo	1
 嘉文	jiā wén	1
-贾文涛	jiǎ wén tāo	1
 加息	jiā xī	1
 加戏	jiā xì	1
 嘉祥	jiā xiáng	1
@@ -2803,7 +2712,6 @@ sort: by_weight
 健次	jiàn cì	1
 间谍	jiān dié	1
 鉴定	jiàn dìng	1
-建发房产	jiàn fā fáng chǎn	1
 减肥针	jiǎn féi zhēn	1
 剑姬	jiàn jī	1
 剪辑师	jiǎn jí shī	1
@@ -2811,9 +2719,9 @@ sort: by_weight
 健健康康	jiàn jiàn kāng kāng	1
 健将	jiàn jiāng	1
 尖叫之夜	jiān jiào zhī yè	1
-尖叫之夜直播盛典	jiān jiào zhī yè zhí bō shèng diǎn	1
+尖叫之夜红毯	jiān jiào zhī yè hóng tǎn	1
+尖叫之夜内场	jiān jiào zhī yè nèi chǎng	1
 健康	jiàn kāng	1
-健康广东	jiàn kāng guǎng dōng	1
 健康系统	jiàn kāng xì tǒng	1
 监考	jiān kǎo	1
 剑来	jiàn lái	1
@@ -2833,7 +2741,6 @@ sort: by_weight
 剪映	jiǎn yìng	1
 剪纸	jiǎn zhǐ	1
 简中	jiǎn zhōng	1
-降半旗	jiàng bàn qí	1
 奖杯	jiǎng bēi	1
 姜饼人	jiāng bing rén	1
 江都	jiāng dū	1
@@ -2849,25 +2756,25 @@ sort: by_weight
 江门	jiāng mén	1
 江南	jiāng nán	1
 奖牌	jiǎng pái	1
+江秋	jiāng qiū	1
 僵尸	jiāng shī	1
 讲述者	jiǎng shù zhě	1
 江苏	jiāng sū	1
 江苏队	jiāng sū duì	1
+江苏国泰国际集团	jiāng sū guó tài guó jì jí tuán	1
+江苏南通	jiāng sū nán tōng	1
 江苏省	jiāng sū shěng	1
 江苏省考	jiāng sū shěng kǎo	1
-江苏省人大代表	jiāng sū shěng rén dà dài biǎo	1
 讲台	jiǎng tái	1
-将太郎	jiāng tài láng	1
 蒋万安	jiǎng wàn ān	1
+姜伟泽	jiāng wěi zé	1
 降温	jiàng wēn	1
 江西	jiāng xī	1
 降息	jiàng xī	1
-江西九江加油站	jiāng xī jiǔ jiāng jiā yóu zhàn	1
 江西省	jiāng xī shěng	1
-江西修水杭口加油站	jiāng xī xiū shuǐ háng kǒu jiā yóu zhàn	1
-江西宜丰	jiāng xī yí fēng	1
 奖项	jiǎng xiang	1
 蒋欣	jiǎng xīn	1
+将星	jiāng xīng	1
 江阴	jiāng yīn	1
 蒋芸	jiǎng yún	1
 江浙沪	jiāng zhè hù	1
@@ -2915,9 +2822,8 @@ sort: by_weight
 皆大欢喜	jiē dà huān xǐ	1
 借读	jiè dú	1
 解放军	jiě fàng jūn	1
-解放军东部战区	jiě fàng jūn dōng bù zhàn qū	1
 接轨	jiē guǐ	1
-节后逆回购操作	jié hòu nì huí gòu cāo zuò	1
+结核病检测试剂盒	jié hé bìng jiǎn cè shì jì hé	1
 结婚照	jié hūn zhào	1
 接机	jiē jī	1
 解解	jiě jiě	1
@@ -2938,6 +2844,7 @@ sort: by_weight
 洁柔	jié róu	1
 杰森	jié sēn	1
 碣石	jié shí	1
+街市	jiē shì	1
 杰士邦	jié shì bāng	1
 节水设施	jié shuǐ shè shī	1
 解说	jiě shuō	1
@@ -2955,7 +2862,6 @@ sort: by_weight
 解约	jiě yuē	1
 节奏	jié zòu	1
 金币	jīn bì	1
-金仓钼业	jīn cāng mù yè	1
 金钗	jīn chāi	1
 金蝉	jīn chán	1
 金铲铲	jīn chǎn chǎn	1
@@ -2963,12 +2869,11 @@ sort: by_weight
 进场	jìn chǎng	1
 金晨	jīn chén	1
 晋城	jìn chéng	1
-金橙子科技	jīn chéng zǐ kē jì	1
+晋城市沁水县	jìn chéng shì qìn shuǐ xiàn	1
 金道勋	jīn dào xūn	1
 金店	jīn diàn	1
 金冬天	jīn dōng tiān	1
 金额	jīn é	1
-金风科技股份	jīn fēng kē jì gǔ fèn	1
 金刚狼	jīn gāng láng	1
 金哥	jīn gē	1
 金谷	jīn gǔ	1
@@ -2978,11 +2883,11 @@ sort: by_weight
 金华	jīn huá	1
 金花	jīn huā	1
 金黄	jīn huáng	1
+金徽酒股份	jīn huī jiǔ gǔ fèn	1
 晋级	jìn jí	1
 金价	jīn jià	1
 金箭	jīn jiàn	1
 金建希	jīn jiàn xī	1
-金健植物油公司	jīn jiàn zhí wù yóu gōng sī	1
 津津	jīn jīn	1
 进决赛	jìn jué sài	1
 进考场了	jìn kǎo chǎng le	1
@@ -2992,7 +2897,6 @@ sort: by_weight
 金马	jīn mǎ	1
 金门	jīn mén	1
 进面	jìn miàn	1
-进面分	jìn miàn fēn	1
 筋膜	jīn mó	1
 金磨坊	jīn mó fāng	1
 金牛化工	jīn niú huà gōng	1
@@ -3008,11 +2912,11 @@ sort: by_weight
 金融	jīn róng	1
 金洒	jīn sǎ	1
 锦瑟	jǐn sè	1
-金沙江畔	jīn shā jiāng pàn	1
 金身	jīn shēn	1
 金狮大赏	jīn shī dà shǎng	1
 金手镯	jīn shǒu zhuó	1
 金水	jīn shuǐ	1
+金泰亨	jīn tài hēng	1
 金太阳	jīn tài yáng	1
 金螳螂	jīn táng láng	1
 今天是太阳雨	jīn tiān shì tài yáng yǔ	1
@@ -3026,7 +2930,6 @@ sort: by_weight
 近卫	jìn wèi	1
 金项链	jīn xiang liàn	1
 尽孝	jìn xiào	1
-金新农	jīn xīn nóng	1
 金星	jīn xīng	1
 金银岛	jīn yín dǎo	1
 金鹰	jīn yīng	1
@@ -3045,6 +2948,7 @@ sort: by_weight
 警报	jǐng bào	1
 井柏然	jǐng bó rán	1
 精彩	jīng cǎi	1
+精测	jīng cè	1
 警车	jǐng chē	1
 精粹	jīng cuì	1
 景德镇	jǐng dé zhèn	1
@@ -3052,6 +2956,7 @@ sort: by_weight
 京东	jīng dōng	1
 精度	jīng dù	1
 警方	jǐng fāng	1
+鲸鸿动能	jīng hóng dòng néng	1
 经济	jīng jì	1
 镜匠	jìng jiàng	1
 京介	jīng jiè	1
@@ -3070,28 +2975,28 @@ sort: by_weight
 晶石	jīng shí	1
 景甜	jǐng tián	1
 静物	jìng wù	1
+靖西	jìng xī	1
 惊险	jīng xiǎn	1
 镜像	jìng xiàng	1
 静香	jìng xiāng	1
+婧祎	jìng yī	1
 静音车厢	jìng yīn chē xiāng	1
 景喻	jǐng yù	1
 鲸鱼	jīng yú	1
 鲸鱼娘	jīng yú niáng	1
 景元	jǐng yuán	1
 荆州	jīng zhōu	1
-荆州市沙市区人民法院	jīng zhōu shì shā shì qū rén mín fǎ yuàn	1
 竞逐	jìng zhú	1
 囧次元	jiǒng cì yuán	1
 久安	jiǔ ān	1
 纠纷	jiū fēn	1
-九号安全出行	jiǔ hào ān quán chū xíng	1
-九号电动车	jiǔ hào diàn dòng chē	1
 酒红色	jiǔ hóng sè	1
 究极	jiū jí	1
 九九	jiǔ jiǔ	1
 九科	jiǔ kē	1
 久酷	jiǔ kù	1
 久留美	jiǔ liú měi	1
+九龙电力	jiǔ lóng diàn lì	1
 九龙坡	jiǔ lóng pō	1
 九门	jiǔ mén	1
 九年级	jiǔ nián jí	1
@@ -3126,11 +3031,9 @@ sort: by_weight
 局面	jú miàn	1
 巨魔	jù mó	1
 巨幕	jù mù	1
-具身智能	jù shēn zhì néng	1
 剧诗	jù shī	1
 局势	jú shì	1
 巨石	jù shí	1
-巨石生物制药	jù shí shēng wù zhì yào	1
 莒县	jǔ xiàn	1
 剧宣	jù xuān	1
 巨阳	jù yáng	1
@@ -3155,8 +3058,8 @@ sort: by_weight
 绝杀	jué shā	1
 爵士	jué shì	1
 爵士乐	jué shì yuè	1
-绝味食品控股	jué wèi shí pǐn kòng gǔ	1
 觉醒	jué xǐng	1
+军八	jūn bā	1
 钧达	jūn dá	1
 军队	jūn duì	1
 军费	jūn fèi	1
@@ -3191,6 +3094,7 @@ sort: by_weight
 卡缪	kǎ miù	1
 卡尼	kǎ ní	1
 卡牌	kǎ pái	1
+卡屏	kǎ píng	1
 卡戎	kǎ róng	1
 卡莎	kǎ shā	1
 卡斯尔	kǎ sī ěr	1
@@ -3201,7 +3105,6 @@ sort: by_weight
 卡姿兰	kǎ zī lán	1
 开场	kāi chǎng	1
 开抽	kāi chōu	1
-凯德投资中国	kǎi dé tóu zī zhōng guó	1
 凯迪拉克	kǎi dí lā kè	1
 开端	kāi duān	1
 凯恩	kǎi ēn	1
@@ -3226,20 +3129,21 @@ sort: by_weight
 开赛	kāi sài	1
 开塞露	kāi sāi lù	1
 凯瑟琳	kǎi sè lín	1
-开蛇	kāi shé	1
 凯斯勒	kǎi sī lè	1
 开庭	kāi tíng	1
 开团	kāi tuán	1
 开拓	kāi tuò	1
 开拓者	kāi tuò zhě	1
 凯文	kǎi wén	1
+铠侠公司	kǎi xiá gōng sī	1
 铠侠计划	kǎi xiá jì huá	1
 开香槟	kāi xiāng bīn	1
 开心果	kāi xīn guǒ	1
-开云集团	kāi yún jí tuán	1
 看红果	kàn hóng guǒ	1
+看前瞻	kàn qián zhān	1
 阚清子	kàn qīng zǐ	1
 阚清子机场	kàn qīng zǐ jī chǎng	1
+坎瑞亚	kǎn ruì yà	1
 看守所	kàn shǒu suǒ	1
 看数据	kàn shù jù	1
 勘探	kān tàn	1
@@ -3252,12 +3156,12 @@ sort: by_weight
 康康	kāng kāng	1
 伉俪	kàng lì	1
 抗量子加密算法	kàng liàng zǐ jiā mì suàn fǎ	1
-抗量子密码股	kàng liàng zǐ mì mǎ gǔ	1
 抗美援朝	kàng měi yuán cháo	1
 抗日	kàng rì	1
 康神	kāng shén	1
 康神开播了	kāng shén kāi bō le	1
 康师傅	kāng shī fù	1
+康陶	kāng táo	1
 康熙	kāng xī	1
 抗压	kàng yā	1
 抗战	kàng zhàn	1
@@ -3285,6 +3189,7 @@ sort: by_weight
 蝌蚪	kē dǒu	1
 科二	kē èr	1
 克尔白	kè ěr bái	1
+柯尔特	kē ěr tè	1
 客观	kè guān	1
 客观题	kè guān tí	1
 客户端	kè hù duān	1
@@ -3300,6 +3205,7 @@ sort: by_weight
 克莱尔	kè lái ěr	1
 克来机电	kè lái jī diàn	1
 克莱门莎	kè lái mén shā	1
+克莱汤普森	kè lái tāng pǔ sēn	1
 柯蓝	kē lán	1
 克里米亚大桥	kè lǐ mǐ yà dà qiáo	1
 克里斯	kè lǐ sī	1
@@ -3313,9 +3219,9 @@ sort: by_weight
 科三	kē sān	1
 科室	kē shì	1
 刻世命	kè shì mìng	1
+恪守宪法初心	kè shǒu xiàn fǎ chū xīn	1
 可颂猫	kě sòng māo	1
 课文	kè wén	1
-可协同机器狼	kě xié tóng jī qì láng	1
 科研	kē yán	1
 科一	kē yī	1
 可悠然	kě yōu rán	1
@@ -3335,7 +3241,6 @@ sort: by_weight
 恐婚	kǒng hūn	1
 空间站	kōng jiān zhàn	1
 空军	kōng jūn	1
-空壳类icp	kōng ké lèi 	1
 空空儿	kōng kōng ér	1
 孔明	kǒng míng	1
 空气能	kōng qì néng	1
@@ -3345,8 +3250,6 @@ sort: by_weight
 空弦	kōng xián	1
 孔子	kǒng zǐ	1
 空子	kōng zǐ	1
-口袋徕卡技术	kǒu dài lái kǎ jì shù	1
-口袋徕卡影像系统	kǒu dài lái kǎ yǐng xiàng xì tǒng	1
 口令码	kǒu lìng mǎ	1
 库车	kù chē	1
 库底	kù dǐ	1
@@ -3358,6 +3261,7 @@ sort: by_weight
 库里	kù lǐ	1
 库洛	kù luò	1
 库洛米	kù luò mǐ	1
+库洛游戏	kù luò you xì	1
 库尼亚	kù ní yà	1
 跨代	kuà dài	1
 跨境	kuà jìng	1
@@ -3375,6 +3279,7 @@ sort: by_weight
 旷课	kuàng kè	1
 狂妄	kuáng wàng	1
 匡威	kuāng wēi	1
+匡云龙	kuāng yún lóng	1
 邝兆雷	kuàng zhào léi	1
 亏麻	kuī má	1
 亏麻了	kuī má le	1
@@ -3386,7 +3291,9 @@ sort: by_weight
 昆山	kūn shān	1
 昆图斯	kūn tú sī	1
 扩大	kuò dà	1
+扩容	kuò róng	1
 阔直板	kuò zhí bǎn	1
+辣堡	là bǎo	1
 拉爆了	lā bào le	1
 拉扯	lā chě	1
 拉菲	lā fēi	1
@@ -3398,12 +3305,12 @@ sort: by_weight
 拉姆	lā mǔ	1
 拉普兰德	lā pǔ lán dé	1
 拉齐奥	lā qí ào	1
+拉瑞安	lā ruì ān	1
 拉萨	lā sà	1
 拉塞尔	lā sāi ěr	1
 拉升	lā shēng	1
 拉特	lā tè	1
 拉特兰	lā tè lán	1
-拉文	lā wén	1
 腊鸭	là yā	1
 拉椅子	lā yǐ zǐ	1
 拉直线	lā zhí xiàn	1
@@ -3424,9 +3331,9 @@ sort: by_weight
 莱西奥	lái xī ào	1
 来战	lái zhàn	1
 蓝桉	lán ān	1
-蓝白碗	lán bái wǎn	1
 篮板	lán bǎn	1
 兰博	lán bó	1
+兰博基尼	lán bó jī ní	1
 蓝盾	lán dùn	1
 蓝光	lán guāng	1
 兰考	lán kǎo	1
@@ -3442,11 +3349,8 @@ sort: by_weight
 烂肉	làn ròu	1
 蓝色星原	lán sè xīng yuán	1
 蓝山	lán shān	1
-蓝塘里壤峰	lán táng lǐ rǎng fēng	1
-蓝塘里壤峰北坡	lán táng lǐ rǎng fēng běi pō	1
 蓝天立	lán tiān lì	1
 岚图	lán tú	1
-岚图梦想家	lán tú mèng xiǎng jiā	1
 兰溪	lán xī	1
 蓝溪镇	lán xī zhèn	1
 兰香	lán xiāng	1
@@ -3466,13 +3370,13 @@ sort: by_weight
 朗朗	lǎng lǎng	1
 狼母	láng mǔ	1
 狼人杀	láng rén shā	1
+浪莎	làng shā	1
 狼影	láng yǐng	1
 阆中	láng zhōng	1
 狼尊	láng zūn	1
 老霸道了	lǎo bà dào le	1
 老板娘	lǎo bǎn niáng	1
 老戴	lǎo dài	1
-劳动所得	láo dòng suǒ dé	1
 老凤祥	lǎo fèng xiáng	1
 老夫子	lǎo fū zǐ	1
 老干爹	lǎo gàn diē	1
@@ -3494,11 +3398,9 @@ sort: by_weight
 老龙	lǎo lóng	1
 老卢	lǎo lú	1
 老美	lǎo měi	1
-老庙黄金	lǎo miào huáng jīn	1
 老墨	lǎo mò	1
 老穆	lǎo mù	1
 老尼	lǎo ní	1
-老年侦探团	lǎo nián zhēn tàn tuán	1
 老牛	lǎo niú	1
 老千	lǎo qiān	1
 老钱	lǎo qián	1
@@ -3511,6 +3413,7 @@ sort: by_weight
 老特	lǎo tè	1
 老天师	lǎo tiān shī	1
 老挝	lǎo wō	1
+老仙	lǎo xiān	1
 老先生	lǎo xiān shēng	1
 老乡杯	lǎo xiāng bēi	1
 老乡别走	lǎo xiāng bié zǒu	1
@@ -3519,18 +3422,16 @@ sort: by_weight
 老詹	lǎo zhān	1
 老张	lǎo zhāng	1
 乐不乐	lè bù lè	1
-勒布伦	lè bù lún	1
 乐东	lè dōng	1
 乐读	lè dú	1
 乐高	lè gāo	1
 乐扣	lè kòu	1
 乐乐茶	lè lè chá	1
 乐山	lè shān	1
-勒沃库森	lè wò kù sēn	1
 乐享科技	lè xiǎng kē jì	1
+雷阿伦	léi ā lún	1
 累冲	lèi chōng	1
 泪滴	lèi dī	1
-雷恩	léi ēn	1
 类魂	lèi hún	1
 雷军	léi jūn	1
 雷龙	léi lóng	1
@@ -3543,24 +3444,25 @@ sort: by_weight
 镭射票	léi shè piào	1
 镭射眼	léi shè yǎn	1
 雷神	léi shén	1
-镭神智能	léi shén zhì néng	1
+雷声	léi shēng	1
 雷霆	léi tíng	1
 雷伊	léi yī	1
+雷阵雨	léi zhèn yǔ	1
 雷州	léi zhōu	1
 雷子	léi zǐ	1
 雷总	léi zǒng	1
 棱彩	léng cǎi	1
-棱彩球	léng cǎi qiú	1
 冷的很	lěng de hěn	1
-冷的要死	lěng de yào sǐ	1
 棱镜	léng jìng	1
 棱镜球	léng jìng qiú	1
 冷空气	lěng kōng qì	1
+冷空调	lěng kōng tiáo	1
 冷笑话	lěng xiào huà	1
 立案	lì àn	1
 里昂	lǐ áng	1
 里奥	lǐ ào	1
 黎巴嫩	lí bā nèn	1
+黎巴嫩男篮	lí bā nèn nán lán	1
 李白	lǐ bái	1
 李斌	lǐ bīn	1
 李博文	lǐ bó wén	1
@@ -3581,6 +3483,7 @@ sort: by_weight
 利好	lì hǎo	1
 李昊	lǐ hào	1
 李浩然	lǐ hào rán	1
+李昊忆	lǐ hào yì	1
 李浩宇	lǐ hào yǔ	1
 李河民	lǐ hé mín	1
 李弘权	lǐ hóng quán	1
@@ -3589,6 +3492,7 @@ sort: by_weight
 狸花猫	lí huā māo	1
 例会	lì huì	1
 理记	lǐ jì	1
+黎珈	lí jiā	1
 李嘉诚	lǐ jiā chéng	1
 李佳琦	lǐ jiā qí	1
 李嘉欣	lǐ jiā xīn	1
@@ -3597,6 +3501,7 @@ sort: by_weight
 李健	lǐ jiàn	1
 立减金	lì jiǎn jīn	1
 丽江	lì jiāng	1
+立交	lì jiāo	1
 历届	lì jiè	1
 礼金	lǐ jīn	1
 李金奎	lǐ jīn kuí	1
@@ -3620,7 +3525,6 @@ sort: by_weight
 厉娜	lì nà	1
 李娜	lǐ nà	1
 礼拿	lǐ ná	1
-厉娜新歌战报	lì nà xīn gē zhàn bào	1
 莉奈娅	lì nài yà	1
 李宁	lǐ níng	1
 梨诺	lí nuò	1
@@ -3679,7 +3583,6 @@ sort: by_weight
 离子	lí zǐ	1
 黎姿	lí zī	1
 利兹联	lì zī lián	1
-栗子味	lì zǐ wèi	1
 李子园	lǐ zǐ yuán	1
 连城	lián chéng	1
 莲渡	lián dù	1
@@ -3693,6 +3596,7 @@ sort: by_weight
 莲花古城	lián huā gǔ chéng	1
 莲花楼	lián huā lóu	1
 廉江	lián jiāng	1
+廉洁从业细则	lián jié cóng yè xì zé	1
 炼金	liàn jīn	1
 连金	lián jīn	1
 联考加油	lián kǎo jiā yóu	1
@@ -3710,11 +3614,11 @@ sort: by_weight
 恋与制作人	liàn yǔ zhì zuò rén	1
 连云港	lián yún gǎng	1
 恋综	liàn zōng	1
-两办	liǎng bàn	1
 量产	liàng chǎn	1
 梁朝伟	liáng cháo wěi	1
 良方	liáng fāng	1
 亮光	liàng guāng	1
+两国方案	liǎng guó fāng àn	1
 凉哈皮	liáng hā pí	1
 量级	liàng jí	1
 亮剑	liàng jiàn	1
@@ -3732,19 +3636,15 @@ sort: by_weight
 梁咏琪	liáng yǒng qí	1
 凉州	liáng zhōu	1
 量子	liàng zǐ	1
-量子暗号迁移清单	liàng zǐ àn hào qiān yí qīng dān	1
-量子后密码学	liàng zǐ hòu mì mǎ xué	1
 量子计算	liàng zǐ jì suàn	1
-量子级威胁	liàng zǐ jí wēi xié	1
-量子加密板块	liàng zǐ jiā mì bǎn kuài	1
+量子加密概念股	liàng zǐ jiā mì gài niàn gǔ	1
 量子科技	liàng zǐ kē jì	1
-量子密码股	liàng zǐ mì mǎ gǔ	1
-量子与网安板块	liàng zǐ yǔ wǎng ān bǎn kuài	1
 聊城	liáo chéng	1
-廖记棒棒鸡公司	liào jì bàng bàng jī gōng sī	1
-廖记投资平台	liào jì tóu zī píng tái	1
+廖记食品	liào jì shí pǐn	1
 辽阔	liáo kuò	1
 辽宁	liáo níng	1
+辽宁队	liáo níng duì	1
+辽宁振兴银行	liáo níng zhèn xìng yín háng	1
 獠犬	liáo quǎn	1
 廖三宁	liào sān níng	1
 辽阳	liáo yáng	1
@@ -3772,6 +3672,7 @@ sort: by_weight
 琳奈	lín nài	1
 临平	lín píng	1
 临清	lín qīng	1
+淋湿	lín shī	1
 林诗栋	lín shī dòng	1
 林树	lín shù	1
 磷酸酯	lín suān zhǐ	1
@@ -3783,6 +3684,7 @@ sort: by_weight
 林一	lín yī	1
 林忆莲	lín yì lián	1
 林宥嘉	lín yòu jiā	1
+林允	lín yǔn	1
 林芝	lín zhī	1
 林州	lín zhōu	1
 林子祥	lín zǐ xiáng	1
@@ -3807,20 +3709,20 @@ sort: by_weight
 零食有鸣	líng shí yǒu míng	1
 陵水	líng shuǐ	1
 领土	lǐng tǔ	1
-灵武储能	líng wǔ chǔ néng	1
-灵武储能项目	líng wǔ chǔ néng xiang mù	1
 零下	líng xià	1
 领先	lǐng xiān	1
 凌肖	líng xiāo	1
 领袖	lǐng xiù	1
 铃彦姬	líng yàn jī	1
 另一个妈妈	lìng yī gè mā mā	1
+聆音	líng yīn	1
 灵玉	líng yù	1
+零元面馆	líng yuán miàn guǎn	1
 灵知	líng zhī	1
 刘邦	liú bāng	1
 刘畅	liú chàng	1
 流程	liú chéng	1
-刘冲穿搭热议	liú chōng chuān dā rè yì	1
+刘冲	liú chōng	1
 刘大锤	liú dà chuí	1
 刘丹	liú dān	1
 刘德华	liú dé huá	1
@@ -3830,7 +3732,6 @@ sort: by_weight
 刘浩存	liú hào cún	1
 六合彩	liù hé cǎi	1
 柳河岚	liǔ hé lán	1
-柳河岚澄清	liǔ hé lán chéng qīng	1
 刘欢	liú huān	1
 刘辉	liú huī	1
 刘杰	liú jié	1
@@ -3862,6 +3763,7 @@ sort: by_weight
 流星雨	liú xīng yǔ	1
 刘秀	liú xiù	1
 刘旭东	liú xù dōng	1
+刘雅瑟	liú yǎ sè	1
 柳岩	liǔ yán	1
 刘洋	liú yáng	1
 浏阳	liú yáng	1
@@ -3872,14 +3774,13 @@ sort: by_weight
 刘颖	liú yǐng	1
 刘宇	liú yǔ	1
 刘宇宁	liú yǔ níng	1
+刘悦	liú yuè	1
 柳智敏	liǔ zhì mǐn	1
 柳州	liǔ zhōu	1
 柳宗元	liǔ zōng yuán	1
 流走了	liú zǒu le	1
-龙版	lóng bǎn	1
 龙餐馆	lóng cān guǎn	1
 龙丹	lóng dān	1
-垄断法	lǒng duàn fǎ	1
 龙飞	lóng fēi	1
 龙浩天	lóng hào tiān	1
 龙魂	lóng hún	1
@@ -3914,16 +3815,15 @@ sort: by_weight
 露露	lù lù	1
 橹穆	lǔ mù	1
 禄劝	lù quàn	1
-卢森堡	lú sēn bǎo	1
+卢荣景	lú róng jǐng	1
 炉石传说	lú shí chuán shuō	1
 露思	lù sī	1
-卢伟冰	lú wěi bīng	1
 卢锡安	lú xī ān	1
 路西法	lù xī fǎ	1
 露西亚	lù xī yà	1
 露西娅	lù xī yà	1
 卢亚娜	lú yà nà	1
-镥氧奥曲肽注射液	lǔ yǎng ào qǔ tài zhù shè yè	1
+陆毅	lù yì	1
 路易十六	lù yì shí liù	1
 露营灯	lù yíng dēng	1
 鲁豫	lǔ yù	1
@@ -3931,8 +3831,8 @@ sort: by_weight
 路障	lù zhàng	1
 泸州	lú zhōu	1
 鹭卓	lù zhuó	1
+乱射	luàn shè	1
 伦敦	lún dūn	1
-伦敦图书馆	lún dūn tú shū guǎn	1
 伦敦现货黄金	lún dūn xiàn huò huáng jīn	1
 轮子妈	lún zǐ mā	1
 罗伯特	luó bó tè	1
@@ -3961,7 +3861,6 @@ sort: by_weight
 落幕	luò mù	1
 罗平	luó píng	1
 洛茜	luò qiàn	1
-裸枪	luǒ qiāng	1
 洛杉矶	luò shān jī	1
 落实	luò shí	1
 罗斯	luó sī	1
@@ -3976,10 +3875,9 @@ sort: by_weight
 罗云熙	luó yún xī	1
 洛竹	luò zhú	1
 吕布	lǚ bù	1
+滤材	lǜ cái	1
 吕德华	lǚ dé huá	1
 吕洞宾	lǚ dòng bīn	1
-氯化钙	lǜ huà gài	1
-氯化钙注射液	lǜ huà gài zhù shè yè	1
 绿巨人	lǜ jù rén	1
 吕梁	lǚ liáng	1
 绿龙	lǜ lóng	1
@@ -3992,9 +3890,9 @@ sort: by_weight
 律所	lǜ suǒ	1
 旅行青蛙	lǚ xíng qīng wā	1
 旅行青蛙国服	lǚ xíng qīng wā guó fú	1
+旅行青蛙中国之旅	lǚ xíng qīng wā zhōng guó zhī lǚ	1
 旅行青蛙ip	lǚ xíng qīng wā 	1
 旅行团	lǚ xíng tuán	1
-旅谣	lǚ yáo	1
 马鞍山	mǎ ān shān	1
 马伯庸	mǎ bó yōng	1
 马刺	mǎ cì	1
@@ -4010,9 +3908,9 @@ sort: by_weight
 马化腾	mǎ huà téng	1
 马嘉祺	mǎ jiā qí	1
 马竞	mǎ jìng	1
-马竞西甲	mǎ jìng xī jiǎ	1
 马卡择	mǎ kǎ zé	1
 马克威廉姆斯	mǎ kè wēi lián mǔ sī	1
+马克西	mǎ kè xī	1
 马奎	mǎ kuí	1
 马奎斯	mǎ kuí sī	1
 玛拉妮	mǎ lā nī	1
@@ -4024,6 +3922,7 @@ sort: by_weight
 马良	mǎ liáng	1
 马琳	mǎ lín	1
 马龙	mǎ lóng	1
+马伦	mǎ lún	1
 妈妈	mā mā	1
 马面裙	mǎ miàn qún	1
 码票	mǎ piào	1
@@ -4032,22 +3931,21 @@ sort: by_weight
 玛莎拉蒂	mǎ shā lā dì	1
 麻绳	má shéng	1
 马师	mǎ shī	1
+马思纯	mǎ sī chún	1
 马斯克	mǎ sī kè	1
 马思唯	mǎ sī wéi	1
+马腾	mǎ téng	1
 马天宇	mǎ tiān yǔ	1
-马天宇商务	mǎ tiān yǔ shāng wù	1
+马廷强	mǎ tíng qiáng	1
 码头	mǎ tóu	1
 马头	mǎ tóu	1
 马王	mǎ wáng	1
-马雅舒	mǎ yǎ shū	1
 马燕	mǎ yàn	1
 马原	mǎ yuán	1
-马月	mǎ yuè	1
 马云	mǎ yún	1
 马自达	mǎ zì dá	1
 妈祖	mā zǔ	1
 迈阿密	mài ā mì	1
-麦丹	mài dān	1
 麦迪	mài dí	1
 买断式逆回购	mǎi duàn shì nì huí gòu	1
 卖飞了	mài fēi le	1
@@ -4056,6 +3954,7 @@ sort: by_weight
 迈凯伦跑车	mài kǎi lún pǎo chē	1
 麦克阿瑟	mài kè ā sè	1
 迈克尔	mài kè ěr	1
+麦琳	mài lín	1
 卖票	mài piào	1
 麦穗	mài suì	1
 麦小登	mài xiǎo dēng	1
@@ -4067,7 +3966,6 @@ sort: by_weight
 满格电	mǎn gé diàn	1
 曼谷	màn gǔ	1
 满进	mǎn jìn	1
-蛮啾	mán jiū	1
 曼联	màn lián	1
 满人	mǎn rén	1
 漫蛙	màn wā	1
@@ -4085,48 +3983,46 @@ sort: by_weight
 茅厕	máo cè	1
 猫雷	māo léi	1
 猫猫头	māo māo tóu	1
+毛毛细雨	máo máo xì yǔ	1
+毛毛雨	máo máo yǔ	1
 茂名	mào míng	1
 牦牛肉	máo niú ròu	1
 猫人	māo rén	1
 猫山王	māo shān wáng	1
 茅台	máo tái	1
-毛伟明	máo wěi míng	1
 茂县	mào xiàn	1
 毛选	máo xuǎn	1
 猫眼	māo yǎn	1
-美安局	měi ān jú	1
-美安全局	měi ān quán jú	1
 美宝	měi bǎo	1
 梅奔	méi bēn	1
+美鼻夹	měi bí jiá	1
 梅毒	méi dú	1
 美队	měi duì	1
 梅尔	méi ěr	1
+美防长	měi fáng cháng	1
 美股	měi gǔ	1
 没关系	méi guān xì	1
 玫瑰园	méi guī yuán	1
-玫瑰战争	méi guī zhàn zhēng	1
 美国	měi guó	1
 美国安局	měi guó ān jú	1
-美国安全部门	měi guó ān quán bù mén	1
 美国安全机构	měi guó ān quán jī gòu	1
 美国安全局	měi guó ān quán jú	1
 美国参议院	měi guó cān yì yuàn	1
 美国档案馆	měi guó dàng àn guǎn	1
+美国非农就业数据	měi guó fēi nóng jiù yè shù jù	1
 美国国安机构	měi guó guó ān jī gòu	1
+美国国安局	měi guó guó ān jú	1
 美国国会	měi guó guó huì	1
-美国国家安全机构	měi guó guó jiā ān quán jī gòu	1
 美国国家安全局	měi guó guó jiā ān quán jú	1
 美国国家安全系统	měi guó guó jiā ān quán xì tǒng	1
-美国华盛顿特区	měi guó huá shèng dùn tè qū	1
-美国太空领域	měi guó tài kōng lǐng yù	1
-美国挑战者企业	měi guó tiāo zhàn zhě qǐ yè	1
-美国adp	měi guó 	1
+美国探月器	měi guó tàn yuè qì	1
 美国nsa	měi guó 	1
-美航管局	měi háng guǎn jú	1
-美航局	měi háng jú	1
 美军	měi jūn	1
+美军无人艇	měi jūn wú rén tǐng	1
 美乐蒂	měi lè dì	1
+美丽中国行	měi lì zhōng guó xíng	1
 美联储	měi lián chǔ	1
+美菱	měi líng	1
 美满	měi mǎn	1
 美琪	měi qí	1
 美区	měi qū	1
@@ -4134,34 +4030,38 @@ sort: by_weight
 眉山	méi shān	1
 美声	měi shēng	1
 美术课	měi shù kè	1
+湄潭	méi tán	1
 煤炭	méi tàn	1
 媒体	méi tǐ	1
-每天一节体育课	měi tiān yī jié tǐ yù kè	1
 没涂完	méi tú wán	1
 美图秀秀	měi tú xiù xiù	1
 美团	měi tuán	1
 梅西	méi xī	1
+梅县区检察院	méi xiàn qū jiǎn chá yuàn	1
 梅姨	méi yí	1
 美因茨	měi yīn cí	1
 魅影	mèi yǐng	1
 魅影神捕	mèi yǐng shén bǔ	1
 煤油	méi yóu	1
 美元	měi yuán	1
-美指	měi zhǐ	1
-美中俄三国外交部	měi zhōng é sān guó wài jiāo bù	1
+美战机	měi zhàn jī	1
 梅州	méi zhōu	1
 美洲	měi zhōu	1
 美佐治亚州	měi zuǒ zhì yà zhōu	1
 门将	mén jiāng	1
 门尼	mén ní	1
+门徒	mén tú	1
 门兴	mén xìng	1
 蒙城	méng chéng	1
+孟川	mèng chuān	1
+孟德	mèng dé	1
 蒙的	méng de	1
 蒙多	méng duō	1
 蒙古	méng gǔ	1
 蒙古包	méng gǔ bāo	1
 蒙古上单	méng gǔ shàng dān	1
 梦核	mèng hé	1
+孟获	mèng huò	1
 梦火	mèng huǒ	1
 孟加拉	mèng jiā lā	1
 梦见月	mèng jiàn yuè	1
@@ -4196,16 +4096,15 @@ sort: by_weight
 米姐	mǐ jiě	1
 密卷	mì juǎn	1
 米卡	mǐ kǎ	1
-密客	mì kè	1
 米垃圾	mǐ lā jī	1
 米兰	mǐ lán	1
 米勒	mǐ lè	1
 米利欧	mǐ lì ōu	1
 密令	mì lìng	1
 密码学	mì mǎ xué	1
+密码与安全领域	mì mǎ yǔ ān quán lǐng yù	1
 秘密基地	mì mì jī dì	1
 密谋	mì móu	1
-米纳卜小学	mǐ nà bǔ xiǎo xué	1
 米糯米	mǐ nuò mǐ	1
 米莎	mǐ shā	1
 蜜糖	mì táng	1
@@ -4229,7 +4128,7 @@ sort: by_weight
 棉拖鞋	mián tuō xié	1
 棉鞋	mián xié	1
 绵阳	mián yáng	1
-喵梵思	miāo fàn sī	1
+妙才	miào cái	1
 秒跟	miǎo gēn	1
 秒没	miǎo méi	1
 苗苗	miáo miáo	1
@@ -4243,6 +4142,7 @@ sort: by_weight
 民法典	mín fǎ diǎn	1
 民航	mín háng	1
 闽侯	mǐn hóu	1
+闽江	mǐn jiāng	1
 民进党	mín jìn dǎng	1
 民警	mín jǐng	1
 闽南	mǐn nán	1
@@ -4270,7 +4170,6 @@ sort: by_weight
 名人堂	míng rén táng	1
 明日方舟	míng rì fāng zhōu	1
 明日之后	míng rì zhī hòu	1
-冥蛇	míng shé	1
 名宿	míng sù	1
 明天周五	míng tiān zhōu wǔ	1
 明天周一	míng tiān zhōu yī	1
@@ -4288,6 +4187,7 @@ sort: by_weight
 摩动核	mó dòng hé	1
 摩尔	mó ěr	1
 墨尔本	mò ěr běn	1
+莫尔德	mò ěr dé	1
 默尔索	mò ěr suǒ	1
 魔法觉醒	mó fǎ jué xǐng	1
 魔法秘境	mó fǎ mì jìng	1
@@ -4302,6 +4202,7 @@ sort: by_weight
 魔戒	mó jiè	1
 默剧	mò jù	1
 魔抗	mó kàng	1
+摩拉克斯	mó lā kè sī	1
 莫兰特	mò lán tè	1
 茉莉奶白	mò lì nǎi bái	1
 茉莉雨	mò lì yǔ	1
@@ -4321,11 +4222,9 @@ sort: by_weight
 莫思雨	mò sī yǔ	1
 茉酸奶	mò suān nǎi	1
 摩天轮	mó tiān lún	1
-磨王塞尔比	mó wáng sāi ěr bǐ	1
 魔王羽	mó wáng yǔ	1
 莫文蔚	mò wén wèi	1
 墨西哥	mò xī gē	1
-墨西哥基地	mò xī gē jī dì	1
 墨香	mò xiāng	1
 模型机	mó xíng jī	1
 摸鱼	mō yú	1
@@ -4365,17 +4264,16 @@ sort: by_weight
 纳西妲	nà xī dá	1
 拿下	ná xià	1
 拿下拿下	ná xià ná xià	1
+纳贤	nà xián	1
 那艺娜	nà yì nà	1
 那一年夏天	nà yī nián xià tiān	1
 那英	nà yīng	1
 娜扎	nà zhā	1
 纳指	nà zhǐ	1
-娜ai融图	nà róng tú	1
 奶茶	nǎi chá	1
 奶豆	nǎi dòu	1
 耐火	nài huǒ	1
 耐克	nài kè	1
-耐量子暗号	nài liàng zǐ àn hào	1
 奶麻薯	nǎi má shǔ	1
 耐受	nài shòu	1
 奶蛙	nǎi wā	1
@@ -4385,7 +4283,6 @@ sort: by_weight
 南大光电	nán dà guāng diàn	1
 南丹	nán dān	1
 男单	nán dān	1
-南方暖湿气流	nán fāng nuǎn shī qì liú	1
 南非	nán fēi	1
 南海	nán hǎi	1
 男孩	nán hái	1
@@ -4408,13 +4305,12 @@ sort: by_weight
 南天门计划	nán tiān mén jì huá	1
 南通	nán tōng	1
 男童	nán tóng	1
+南通江山农药化工	nán tōng jiāng shān nóng yào huà gōng	1
 男团	nán tuán	1
 南下	nán xià	1
 男演员	nán yǎn yuán	1
 南阳	nán yáng	1
 男子	nán zǐ	1
-男子四百米自由泳	nán zǐ sì bǎi mǐ zì yóu yǒng	1
-男子仰泳决赛	nán zǐ yǎng yǒng jué sài	1
 男足	nán zú	1
 脑部	nǎo bù	1
 脑机接口	nǎo jī jiē kǒu	1
@@ -4426,30 +4322,27 @@ sort: by_weight
 内录	nèi lù	1
 内马尔	nèi mǎ ěr	1
 内蒙古	nèi méng gǔ	1
-内蒙古君正	nèi méng gǔ jūn zhèng	1
+内幕交易	nèi mù jiāo yì	1
 内屏	nèi píng	1
 内塔尼亚胡	nèi tǎ ní yà hú	1
 内网	nèi wǎng	1
 内务	nèi wù	1
 内战	nèi zhàn	1
-内直外曲屏	nèi zhí wài qǔ píng	1
+能喝上	néng hē shàng	1
 能见度	néng jiàn dù	1
 能赢	néng yíng	1
 能源	néng yuán	1
 逆版本	nì bǎn běn	1
 尼泊尔	ní bó ěr	1
-尼泊尔国家减灾局	ní bó ěr guó jiā jiǎn zāi jú	1
-尼泊尔洪灾管理局	ní bó ěr hóng zāi guǎn lǐ jú	1
-尼泊尔泥石流	ní bó ěr ní shí liú	1
+你好星期六	nǐ hǎo xīng qī liù	1
 霓虹	ní hóng	1
 妮姬	nī jī	1
-尼康新款便携相机	ní kāng xīn kuǎn biàn xié xiāng jī	1
+尼可	ní kě	1
 尼克斯	ní kè sī	1
 妮蔻	nī kòu	1
 泥面人	ní miàn rén	1
 逆水寒	nì shuǐ hán	1
 妮维雅	nī wéi yǎ	1
-妮夏	nī xià	1
 你怎么看	nǐ zěn me kàn	1
 逆战	nì zhàn	1
 逆转	nì zhuǎn	1
@@ -4464,7 +4357,6 @@ sort: by_weight
 鸟巢	niǎo cháo	1
 鸟蛋	niǎo dàn	1
 鸟火	niǎo huǒ	1
-鸟类集群盘旋属	niǎo lèi jí qún pán xuán shǔ	1
 袅袅	niǎo niǎo	1
 鸟套	niǎo tào	1
 鸟窝	niǎo wō	1
@@ -4473,6 +4365,7 @@ sort: by_weight
 孽蜥	niè xī	1
 宁波	níng bō	1
 宁波银行	níng bō yín háng	1
+宁波云湖遗址群	níng bō yún hú yí zhǐ qún	1
 宁德	níng dé	1
 宁德时代	níng dé shí dài	1
 宁芙	níng fú	1
@@ -4484,7 +4377,6 @@ sort: by_weight
 牛回速归	niú huí sù guī	1
 牛姐	niú jiě	1
 纽卡	niǔ kǎ	1
-纽卡斯尔	niǔ kǎ sī ěr	1
 牛坤	niú kūn	1
 牛来	niú lái	1
 牛魔	niú mó	1
@@ -4499,6 +4391,7 @@ sort: by_weight
 浓厚	nóng hòu	1
 浓眉	nóng méi	1
 农心	nóng xīn	1
+浓烟	nóng yān	1
 农庄	nóng zhuāng	1
 努比亚	nǔ bǐ yà	1
 怒气	nù qì	1
@@ -4536,7 +4429,6 @@ sort: by_weight
 女仔	nǚ zǎi	1
 女主播	nǚ zhǔ bō	1
 女子	nǚ zǐ	1
-女子百米蛙泳	nǚ zǐ bǎi mǐ wā yǒng	1
 女足	nǚ zú	1
 欧巴	ōu bā	1
 欧冠	ōu guàn	1
@@ -4549,11 +4441,13 @@ sort: by_weight
 欧美	ōu měi	1
 欧盟	ōu méng	1
 欧米伽	ōu mǐ gā	1
+偶然回来的一天	ǒu rán huí lái de yī tiān	1
 欧若拉	ōu ruò lā	1
 欧舒丹	ōu shū dān	1
 欧文	ōu wén	1
 欧阳娜娜	ōu yáng nà nà	1
 欧洲	ōu zhōu	1
+欧洲天然气	ōu zhōu tiān rán qì	1
 帕尔	pà ěr	1
 帕金森	pà jīn sēn	1
 帕克	pà kè	1
@@ -4563,6 +4457,7 @@ sort: by_weight
 帕萨特	pà sà tè	1
 派大星	pài dà xīng	1
 排队	pái duì	1
+排进去	pái jìn qù	1
 派克	pài kè	1
 排列五	pái liè wǔ	1
 牌牌琦	pái pái qí	1
@@ -4572,6 +4467,7 @@ sort: by_weight
 判罚	pàn fá	1
 盘锦	pán jǐn	1
 盘龙	pán lóng	1
+盘龙棍	pán lóng gùn	1
 盘龙区	pán lóng qū	1
 叛忍	pàn rěn	1
 潘森	pān sēn	1
@@ -4581,7 +4477,6 @@ sort: by_weight
 判推	pàn tuī	1
 潘玮柏	pān wěi bó	1
 番禺	pān yú	1
-潘展乐	pān zhǎn lè	1
 攀枝花	pān zhī huā	1
 潘子	pān zǐ	1
 胖丁	pàng dīng	1
@@ -4621,13 +4516,14 @@ sort: by_weight
 琵琶行	pí pá xíng	1
 疲软	pí ruǎn	1
 辟谣	pì yáo	1
-骗我一辈子	piàn wǒ yī bèi zǐ	1
 漂泊	piāo bó	1
 飘带	piāo dài	1
 票房	piào fáng	1
 漂浮	piāo fú	1
 票价	piào jià	1
 漂亮饭	piāo liàng fàn	1
+漂南	piāo nán	1
+瓢泼大雨	piáo pō dà yǔ	1
 票数	piào shù	1
 票务	piào wù	1
 票星球	piào xīng qiú	1
@@ -4636,15 +4532,16 @@ sort: by_weight
 拼好饭	pīn hǎo fàn	1
 拼色	pīn sè	1
 品胜	pǐn shèng	1
+品势	pǐn shì	1
 拼贴	pīn tiē	1
 拼团	pīn tuán	1
-品渥联合体	pǐn wò lián hé tǐ	1
 平安	píng ān	1
 平安顺遂	píng ān shùn suì	1
 平安喜乐	píng ān xǐ lè	1
 平顶山	píng dǐng shān	1
 平负	píng fù	1
 苹果	píng guǒ	1
+苹果糖	píng guǒ táng	1
 苹果duo	píng guǒ 	1
 苹果ios	píng guǒ 	1
 平湖	píng hú	1
@@ -4652,9 +4549,11 @@ sort: by_weight
 萍姐	píng jiě	1
 平凉	píng liáng	1
 乒乓球	pīng pāng qiú	1
+乒乓球四强	pīng pāng qiú sì qiáng	1
 平平	píng píng	1
 评审	píng shěn	1
 平时分	píng shí fēn	1
+平台券	píng tái quàn	1
 平潭	píng tán	1
 平头哥	píng tóu gē	1
 萍乡	píng xiāng	1
@@ -4669,19 +4568,20 @@ sort: by_weight
 珀莱雅	pò lái yǎ	1
 破轮	pò lún	1
 破面	pò miàn	1
-破世界纪录	pò shì jiè jì lù	1
 破亿	pò yì	1
 破绽	pò zhàn	1
 普跌	pǔ diē	1
 浦东	pǔ dōng	1
 普法网	pǔ fǎ wǎng	1
+浦和	pǔ hé	1
+浦和红钻	pǔ hé hóng zuàn	1
 普吉岛	pǔ jí dǎo	1
-蒲江农业机器人赛	pú jiāng nóng yè jī qì rén sài	1
 蒲江邀请赛	pú jiāng yāo qǐng sài	1
 普京	pǔ jīng	1
 普卡	pǔ kǎ	1
 普拉多	pǔ lā duō	1
 噗灵	pū líng	1
+濮耐高温材料	pú nài gāo wēn cái liào	1
 普普	pǔ pǔ	1
 菩萨	pú sà	1
 朴时宇	pǔ shí yǔ	1
@@ -4697,14 +4597,15 @@ sort: by_weight
 奇兵	qí bīng	1
 奇波	qí bō	1
 奇才	qí cái	1
+弃车	qì chē	1
 汽车人	qì chē rén	1
-启辰汽车	qǐ chén qì chē	1
 起初	qǐ chū	1
 启动器	qǐ dòng qì	1
 齐尔克泽	qí ěr kè zé	1
 起风	qǐ fēng	1
 起风了	qǐ fēng le	1
 气罐	qì guàn	1
+七国	qī guó	1
 奇幻	qí huàn	1
 期货	qī huò	1
 奇迹	qí jì	1
@@ -4713,14 +4614,12 @@ sort: by_weight
 器件	qì jiàn	1
 綦江	qí jiāng	1
 起来重睡	qǐ lái chóng shuì	1
-契灵	qì líng	1
 七龙珠	qī lóng zhū	1
 奇洛李维斯	qí luò lǐ wéi sī	1
 奇美拉	qí měi lā	1
 奇妙日	qí miào rì	1
 奇妙夜	qí miào yè	1
 启明星	qǐ míng xīng	1
-启明星辰股份	qǐ míng xīng chén gǔ fèn	1
 棋盘	qí pán	1
 旗袍	qí páo	1
 七匹狼	qī pǐ láng	1
@@ -4730,6 +4629,8 @@ sort: by_weight
 期权	qī quán	1
 七日世界	qī rì shì jiè	1
 奇瑞	qí ruì	1
+奇瑞控股集团	qí ruì kòng gǔ jí tuán	1
+奇瑞icar	qí ruì 	1
 启示	qǐ shì	1
 骑士	qí shì	1
 棋手	qí shǒu	1
@@ -4751,6 +4652,7 @@ sort: by_weight
 奇想星	qí xiǎng xīng	1
 七星	qī xīng	1
 七星彩	qī xīng cǎi	1
+齐星铁塔科技	qí xīng tiě tǎ kē jì	1
 起亚	qǐ yà	1
 琪亚娜	qí yà nà	1
 企业	qǐ yè	1
@@ -4772,23 +4674,29 @@ sort: by_weight
 钎九	qiān jiǔ	1
 千珏	qiān jué	1
 千里	qiān lǐ	1
+黔灵山	qián líng shān	1
 潜龙	qián lóng	1
 前期	qián qī	1
 千山	qiān shān	1
 前四	qián sì	1
 千问	qiān wèn	1
 签文	qiān wén	1
+千问大模型	qiān wèn dà mó xíng	1
+千问模型	qiān wèn mó xíng	1
 千玺	qiān xǐ	1
 千咲	qiān xiào	1
 千星	qiān xīng	1
+千星奇域	qiān xīng qí yù	1
 前沿	qián yán	1
 千言万语	qiān yán wàn yǔ	1
 前腰	qián yāo	1
 千与千寻	qiān yǔ qiān xún	1
 前瞻	qián zhān	1
+前瞻直播	qián zhān zhí bō	1
 牵制	qiān zhì	1
 强拆	qiáng chāi	1
 强队	qiáng duì	1
+强对流	qiáng duì liú	1
 强国	qiáng guó	1
 枪击	qiāng jī	1
 枪机	qiāng jī	1
@@ -4796,6 +4704,7 @@ sort: by_weight
 强普	qiáng pǔ	1
 强势	qiáng shì	1
 蔷薇	qiáng wēi	1
+强制性新国标	qiáng zhì xìng xīn guó biāo	1
 强自	qiáng zì	1
 翘板	qiào bǎn	1
 乔迁	qiáo qiān	1
@@ -4807,17 +4716,12 @@ sort: by_weight
 茄汁	qié zhī	1
 秦安	qín ān	1
 秦彻	qín chè	1
-秦代甲胄工艺	qín dài jiǎ zhòu gōng yì	1
 秦皇岛	qín huáng dǎo	1
 勤俭持家	qín jiǎn chí jiā	1
 琴酒	qín jiǔ	1
 秦岭	qín lǐng	1
-秦陵墓	qín líng mù	1
 琴女	qín nǚ	1
 亲戚家	qīn qī jiā	1
-秦始皇陵	qín shǐ huáng líng	1
-秦始皇陵博物院	qín shǐ huáng líng bó wù yuàn	1
-秦始皇陵遗址	qín shǐ huáng líng yí zhǐ	1
 钦州	qīn zhōu	1
 清白	qīng bái	1
 青白江	qīng bái jiāng	1
@@ -4838,6 +4742,7 @@ sort: by_weight
 清华	qīng huá	1
 清华北大	qīng huá běi dà	1
 清华大学	qīng huá dà xué	1
+请记得我	qǐng jì dé wǒ	1
 请假条	qǐng jiǎ tiáo	1
 请柬	qǐng jiǎn	1
 晴姐	qíng jiě	1
@@ -4847,15 +4752,16 @@ sort: by_weight
 晴朗	qíng lǎng	1
 清迈	qīng mài	1
 青沫观音	qīng mò guān yīn	1
+氢能燃料电池汽车	qīng néng rán liào diàn chí qì chē	1
 青鸟	qīng niǎo	1
 清凝	qīng níng	1
-清气满乾坤	qīng qì mǎn qián kūn	1
 晴晴	qíng qíng	1
 清清	qīng qīng	1
 轻轻	qīng qīng	1
 清泉	qīng quán	1
+氢燃料电动汽车	qīng rán liào diàn dòng qì chē	1
+青人	qīng rén	1
 清融	qīng róng	1
-青山纸业	qīng shān zhǐ yè	1
 青蛇	qīng shé	1
 庆生	qìng shēng	1
 清算	qīng suàn	1
@@ -4868,6 +4774,8 @@ sort: by_weight
 青玄	qīng xuán	1
 庆阳	qìng yáng	1
 青鱼	qīng yú	1
+庆余年	qìng yú nián	1
+庆余年第二季	qìng yú nián dì èr jì	1
 清远	qīng yuǎn	1
 清者自清	qīng zhě zì qīng	1
 清镇	qīng zhèn	1
@@ -4894,7 +4802,6 @@ sort: by_weight
 驱动盘	qū dòng pán	1
 曲阜	qǔ fù	1
 曲靖	qǔ jìng	1
-曲靖市文旅局	qǔ jìng shì wén lǚ jú	1
 曲靖卫健部门	qǔ jìng wèi jiàn bù mén	1
 区块	qū kuài	1
 去你的岛	qù nǐ de dǎo	1
@@ -4912,9 +4819,6 @@ sort: by_weight
 全额	quán é	1
 全副武装	quán fù wǔ zhuāng	1
 全国	quán guó	1
-全国交通安全日	quán guó jiāo tōng ān quán rì	1
-全国质量协会	quán guó zhì liàng xié huì	1
-全国助扶万家行动	quán guó zhù fú wàn jiā xíng dòng	1
 全红	quán hóng	1
 全家	quán jiā	1
 全家人	quán jiā rén	1
@@ -4924,9 +4828,6 @@ sort: by_weight
 全女	quán nǚ	1
 全切	quán qiē	1
 全球	quán qiú	1
-全球密码安全	quán qiú mì mǎ ān quán	1
-全球网文大赛	quán qiú wǎng wén dà sài	1
-全球最长航线	quán qiú zuì cháng háng xiàn	1
 券商	quàn shāng	1
 全省	quán shěng	1
 全胜	quán shèng	1
@@ -4944,6 +4845,7 @@ sort: by_weight
 权志龙	quán zhì lóng	1
 权重	quán zhòng	1
 泉州	quán zhōu	1
+泉州市	quán zhōu shì	1
 全筑	quán zhù	1
 雀巢	què cháo	1
 缺货	quē huò	1
@@ -4961,6 +4863,7 @@ sort: by_weight
 染祥	rǎn xiáng	1
 燃心	rán xīn	1
 绕后	rào hòu	1
+绕梁	rào liáng	1
 热巴	rè bā	1
 热刺	rè cì	1
 热度	rè dù	1
@@ -4972,12 +4875,13 @@ sort: by_weight
 人保	rén bǎo	1
 仁川	rén chuān	1
 人大	rén dà	1
+仁德	rén dé	1
 忍冬	rěn dōng	1
 忍法帖	rěn fǎ tiē	1
+任菲	rèn fēi	1
 人工费	rén gōng fèi	1
+人工降雨	rén gōng jiàng yǔ	1
 人工智能	rén gōng zhì néng	1
-人工智能城市治理	rén gōng zhì néng chéng shì zhì lǐ	1
-人工智能应用指南	rén gōng zhì néng yìng yòng zhǐ nán	1
 仁怀	rén huái	1
 任嘉伦	rèn jiā lún	1
 人教版	rén jiào bǎn	1
@@ -4991,7 +4895,6 @@ sort: by_weight
 人气	rén qì	1
 人山人海	rén shān rén hǎi	1
 人社	rén shè	1
-人社部	rén shè bù	1
 人社局	rén shè jú	1
 人生四格	rén shēng sì gé	1
 任素汐	rèn sù xī	1
@@ -5000,18 +4903,11 @@ sort: by_weight
 人为	rén wéi	1
 任贤齐	rèn xián qí	1
 韧性	rèn xìng	1
-人形机器人	rén xíng jī qì rén	1
-人形机器人航展	rén xíng jī qì rén háng zhǎn	1
-人形作战机器人	rén xíng zuò zhàn jī qì rén	1
 忍者	rěn zhě	1
 任正非	rèn zhèng fēi	1
 人质	rén zhì	1
 日报	rì bào	1
 日本	rì běn	1
-日本滨冈核电站	rì běn bīn gāng hé diàn zhàn	1
-日本防卫省	rì běn fáng wèi shěng	1
-日本国会众议院	rì běn guó huì zhòng yì yuàn	1
-日本右翼	rì běn yòu yì	1
 日产	rì chǎn	1
 日方	rì fāng	1
 日韩	rì hán	1
@@ -5021,7 +4917,6 @@ sort: by_weight
 日落海	rì luò hǎi	1
 日区	rì qū	1
 日元	rì yuán	1
-日月明计划	rì yuè míng jì huá	1
 日照	rì zhào	1
 蓉城	róng chéng	1
 荣光	róng guāng	1
@@ -5030,9 +4925,11 @@ sort: by_weight
 荣联科技	róng lián kē jì	1
 融洽	róng qià	1
 融融	róng róng	1
+荣盛房地产	róng shèng fáng dì chǎn	1
 榕树	róng shù	1
 荣耀	róng yào	1
 荣耀典藏	róng yào diǎn cáng	1
+荣耀手机	róng yào shǒu jī	1
 荣耀水晶	róng yào shuǐ jīng	1
 荣誉	róng yù	1
 容祖儿	róng zǔ ér	1
@@ -5051,7 +4948,6 @@ sort: by_weight
 入殓师	rù liàn shī	1
 入秋	rù qiū	1
 入戏	rù xì	1
-乳腺彩超	rǔ xiàn cǎi chāo	1
 如愿	rú yuàn	1
 如鸢	rú yuān	1
 如愿以偿	rú yuàn yǐ cháng	1
@@ -5064,6 +4960,7 @@ sort: by_weight
 瑞德	ruì dé	1
 瑞典	ruì diǎn	1
 瑞典男乒	ruì diǎn nán pīng	1
+瑞典政府	ruì diǎn zhèng fǔ	1
 睿哥	ruì gē	1
 瑞金	ruì jīn	1
 瑞丽	ruì lì	1
@@ -5095,10 +4992,7 @@ sort: by_weight
 塞恩	sāi ēn	1
 塞尔比	sāi ěr bǐ	1
 塞尔达	sāi ěr dá	1
-塞尔塔	sāi ěr tǎ	1
 塞尔维亚	sāi ěr wéi yà	1
-塞尔维亚国家队	sāi ěr wéi yà guó jiā duì	1
-赛峰公司	sài fēng gōng sī	1
 赛季球	sài jì qiú	1
 赛迦	sài jiā	1
 塞拉斯	sāi lā sī	1
@@ -5123,6 +5017,7 @@ sort: by_weight
 三环	sān huán	1
 三剑客	sān jiàn kè	1
 三江	sān jiāng	1
+三降	sān jiàng	1
 三角洲	sān jiǎo zhōu	1
 三阶段	sān jiē duàn	1
 三丽鸥	sān lì ōu	1
@@ -5130,7 +5025,6 @@ sort: by_weight
 三明	sān míng	1
 三跑	sān pǎo	1
 三跑了	sān pǎo le	1
-三球	sān qiú	1
 三人行	sān rén xíng	1
 三生三世	sān shēng sān shì	1
 三式	sān shì	1
@@ -5140,7 +5034,6 @@ sort: by_weight
 三相	sān xiāng	1
 三星	sān xīng	1
 三星堆	sān xīng duī	1
-三型陆航直升机	sān xíng lù háng zhí shēng jī	1
 三星sdi	sān xīng 	1
 三亚	sān yà	1
 三叶	sān yè	1
@@ -5148,9 +5041,9 @@ sort: by_weight
 三折叠	sān zhé dié	1
 三只松鼠	sān zhī sōng shǔ	1
 桑德兰	sāng dé lán	1
+桑多涅	sāng duō niè	1
 桑启	sāng qǐ	1
 桑托斯	sāng tuō sī	1
-桑园围	sāng yuán wéi	1
 扫福瑞	sǎo fú ruì	1
 扫雪	sǎo xuě	1
 扫帚	sǎo zhou	1
@@ -5162,6 +5055,7 @@ sort: by_weight
 沙尔克	shā ěr kè	1
 沙皇	shā huáng	1
 莎拉	shā lā	1
+莎拉波娃	shā lā bō wá	1
 杀戮尖塔	shā lù jiān tǎ	1
 杀气	shā qì	1
 杀青	shā qīng	1
@@ -5169,13 +5063,13 @@ sort: by_weight
 莎莎	shā shā	1
 杀生丸	shā shēng wán	1
 沙特	shā tè	1
+沙特海军	shā tè hǎi jūn	1
 沙特外交大臣	shā tè wài jiāo dà chén	1
 莎头	shā tóu	1
 沙威玛	shā wēi mǎ	1
 沙溢	shā yì	1
 沙一汀	shā yī tīng	1
 沙鹰	shā yīng	1
-鲨鱼回游	shā yú huí you	1
 鲨鱼夹	shā yú jiá	1
 杀猪刀	shā zhū dāo	1
 晒单	shài dān	1
@@ -5184,13 +5078,10 @@ sort: by_weight
 山川	shān chuān	1
 闪迪	shǎn dí	1
 山东	shān dōng	1
-山东巨盾	shān dōng jù dùn	1
 山东聊城法院	shān dōng liáo chéng fǎ yuàn	1
-山东女篮	shān dōng nǚ lán	1
 山东省	shān dōng shěng	1
 山东省考	shān dōng shěng kǎo	1
 山东有研艾斯	shān dōng yǒu yán ài sī	1
-山东有研资产	shān dōng yǒu yán zī chǎn	1
 山海关	shān hǎi guān	1
 珊瑚	shān hú	1
 闪灵	shǎn líng	1
@@ -5198,15 +5089,13 @@ sort: by_weight
 闪暖	shǎn nuǎn	1
 山坡	shān pō	1
 山山	shān shān	1
-杉杉来了	shān shān lái le	1
 闪身步	shǎn shēn bù	1
 汕头	shàn tóu	1
+闪退	shǎn tuì	1
 汕尾	shàn wěi	1
 山西	shān xī	1
 陕西	shǎn xī	1
-山西伯霖检测公司	shān xī bó lín jiǎn cè gōng sī	1
 山西省	shān xī shěng	1
-陕西张恒家	shǎn xī zhāng héng jiā	1
 单县	shàn xiàn	1
 闪现	shǎn xiàn	1
 闪耀暖暖	shǎn yào nuǎn nuǎn	1
@@ -5223,14 +5112,8 @@ sort: by_weight
 尚公主	shàng gōng zhǔ	1
 上海	shàng hǎi	1
 伤害	shāng hài	1
-上海板换机械公司	shàng hǎi bǎn huàn jī xiè gōng sī	1
 上海地铁	shàng hǎi dì tiě	1
-上海虹口区市监局	shàng hǎi hóng kǒu qū shì jiān jú	1
-上海黄金交易所	shàng hǎi huáng jīn jiāo yì suǒ	1
-上海三生万智	shàng hǎi sān shēng wàn zhì	1
 上海市	shàng hǎi shì	1
-上海体育生态网	shàng hǎi tǐ yù shēng tài wǎng	1
-上海智算中心项目	shàng hǎi zhì suàn zhōng xīn xiang mù	1
 商户	shāng hù	1
 上会	shàng huì	1
 商家	shāng jiā	1
@@ -5243,7 +5126,6 @@ sort: by_weight
 尚气	shàng qì	1
 商丘	shāng qiū	1
 汤汤	shāng shāng	1
-尚泰集团	shàng tài jí tuán	1
 尚雯婕	shàng wén jié	1
 商务局	shāng wù jú	1
 上下学	shàng xià xué	1
@@ -5251,7 +5133,6 @@ sort: by_weight
 商业	shāng yè	1
 商业航天	shāng yè háng tiān	1
 上一场	shàng yī chǎng	1
-赏月	shǎng yuè	1
 上证	shàng zhèng	1
 上周末	shàng zhōu mò	1
 上周三	shàng zhōu sān	1
@@ -5262,6 +5143,7 @@ sort: by_weight
 韶关	sháo guān	1
 邵利铎	shào lì duó	1
 少年团	shǎo nián tuán	1
+少偶	shǎo ǒu	1
 少少甜	shǎo shǎo tián	1
 绍宋	shào sòng	1
 少熙	shǎo xī	1
@@ -5288,10 +5170,14 @@ sort: by_weight
 神罚	shén fá	1
 身份牌	shēn fèn pái	1
 神龟	shén guī	1
+沈海高速	shěn hǎi gāo sù	1
+沈海高速公路	shěn hǎi gāo sù gōng lù	1
+沈海隧道	shěn hǎi suì dào	1
 审核	shěn hé	1
 神户	shén hù	1
 申花	shēn huā	1
 审计	shěn jì	1
+神界	shén jiè	1
 申京	shēn jīng	1
 深空当铺	shēn kōng dāng pū	1
 神里绫华	shén lǐ líng huá	1
@@ -5323,30 +5209,27 @@ sort: by_weight
 深渊无间	shēn yuān wú jiān	1
 沈月	shěn yuè	1
 深圳	shēn zhèn	1
-深圳创新链	shēn zhèn chuàng xīn liàn	1
-深圳湾测技术公司	shēn zhèn wān cè jì shù gōng sī	1
+深圳光韵达	shēn zhèn guāng yùn dá	1
+深圳翰宇药业	shēn zhèn hàn yǔ yào yè	1
+神之心	shén zhī xīn	1
 神中神	shén zhōng shén	1
 神州	shén zhōu	1
 神舟	shén zhōu	1
 神舟二十三号	shén zhōu èr shí sān hào	1
 神舟二十三号任务	shén zhōu èr shí sān hào rèn wù	1
 神装	shén zhuāng	1
-盛邦安全大模型	shèng bāng ān quán dà mó xíng	1
 生财	shēng cái	1
 牲畜	shēng chù	1
 圣诞树	shèng dàn shù	1
-盛德鑫泰可转债	shèng dé xīn tài kě zhuǎn zhài	1
 盛典	shèng diǎn	1
 胜负	shèng fù	1
 升国旗	shēng guó qí	1
 声骸	shēng hái	1
-生活方式相关癌症	shēng huó fāng shì xiāng guān ái zhèng	1
 生活顺利	shēng huó shùn lì	1
-生活型癌症	shēng huó xíng ái zhèng	1
 盛剑	shèng jiàn	1
 省考	shěng kǎo	1
-盛乐	shèng lè	1
 生米	shēng mǐ	1
+生命树	shēng mìng shù	1
 生命线	shēng mìng xiàn	1
 圣牌	shèng pái	1
 升旗	shēng qí	1
@@ -5362,12 +5245,10 @@ sort: by_weight
 盛世	shèng shì	1
 生死局	shēng sǐ jú	1
 昇腾	shēng téng	1
-昇腾推理系统	shēng téng tuī lǐ xì tǒng	1
 省委	shěng wěi	1
 省委书记	shěng wěi shū jì	1
 省委统战部	shěng wěi tǒng zhàn bù	1
 生涯	shēng yá	1
-生益电子	shēng yì diàn zǐ	1
 省长	shěng zhǎng	1
 胜者	shèng zhě	1
 生周	shēng zhōu	1
@@ -5376,9 +5257,11 @@ sort: by_weight
 市场监管总局	shì chǎng jiān guǎn zǒng jú	1
 石川	shí chuān	1
 时代	shí dài	1
+时代峰峻	shí dài fēng jùn	1
 时代少年团	shí dài shǎo nián tuán	1
 史低	shǐ dī	1
 史蒂芬	shǐ dì fēn	1
+石墩子	shí dūn zǐ	1
 十二月的奇迹	shí èr yuè de qí jì	1
 时隔	shí gé	1
 十个勤天	shí gè qín tiān	1
@@ -5395,15 +5278,16 @@ sort: by_weight
 世界杯	shì jiè bēi	1
 世界第一	shì jiè dì yī	1
 世界冠军	shì jiè guàn jūn	1
+世界和平	shì jiè hé píng	1
 世界计划	shì jiè jì huá	1
 世界末日	shì jiè mò rì	1
 世界日出时	shì jiè rì chū shí	1
 世界赛	shì jiè sài	1
 世界线	shì jiè xiàn	1
-世界泳联锦标赛	shì jiè yǒng lián jǐn biāo sài	1
 诗经	shī jīng	1
 势均力敌	shì jūn lì dí	1
 石凯	shí kǎi	1
+诗刊	shī kān	1
 屎壳郎	shǐ ké láng	1
 实况足球	shí kuàng zú qiú	1
 史莱克	shǐ lái kè	1
@@ -5415,12 +5299,8 @@ sort: by_weight
 史密斯	shǐ mì sī	1
 市民	shì mín	1
 使命召唤	shǐ mìng zhào huàn	1
-史彭元	shǐ péng yuán	1
 视频号	shì pín hào	1
 士气	shì qì	1
-石渠云豹	shí qú yún bào	1
-石渠云豹红外	shí qú yún bào hóng wài	1
-石渠云豹影像	shí qú yún bào yǐng xiàng	1
 十全	shí quán	1
 十全十美	shí quán shí měi	1
 十日终焉	shí rì zhōng yān	1
@@ -5457,10 +5337,9 @@ sort: by_weight
 石岩	shí yán	1
 实验报告	shí yàn bào gào	1
 事宜	shì yí	1
-十一号试验器	shí yī hào shì yàn qì	1
-食用蘑菇	shí yòng mó gū	1
 使用者	shǐ yòng zhě	1
 时宇	shí yǔ	1
+石宇奇	shí yǔ qí	1
 世预赛	shì yù sài	1
 逝者	shì zhě	1
 市政	shì zhèng	1
@@ -5481,6 +5360,8 @@ sort: by_weight
 首场	shǒu chǎng	1
 手抄报	shǒu chāo bào	1
 首尔	shǒu ěr	1
+首尔法院	shǒu ěr fǎ yuàn	1
+首尔高等法院	shǒu ěr gāo děng fǎ yuàn	1
 收费站	shōu fèi zhàn	1
 收割	shōu gē	1
 首购	shǒu gòu	1
@@ -5492,7 +5373,6 @@ sort: by_weight
 售价	shòu jià	1
 寿来	shòu lái	1
 受力	shòu lì	1
-首列中老铁路	shǒu liè zhōng lǎo tiě lù	1
 收盘	shōu pán	1
 手捧繁星	shǒu pěng fán xīng	1
 首批	shǒu pī	1
@@ -5513,6 +5393,7 @@ sort: by_weight
 兽医	shòu yī	1
 手印	shǒu yìn	1
 首映	shǒu yìng	1
+手游旅行青蛙	shǒu you lǚ xíng qīng wā	1
 寿终正寝	shòu zhōng zhèng qǐn	1
 数额	shù é	1
 淑芬	shū fēn	1
@@ -5546,13 +5427,13 @@ sort: by_weight
 数学作业	shù xué zuò yè	1
 沭阳	shù yáng	1
 鼠疫	shǔ yì	1
+书源	shū yuán	1
 淑元	shū yuán	1
 数值怪	shù zhí guài	1
 数字货币	shù zì huò bì	1
 赎罪	shú zuì	1
 刷播	shuā bō	1
 刷屏	shuā píng	1
-刷砖	shuā zhuān	1
 帅呆了	shuài dāi le	1
 双城	shuāng chéng	1
 双程	shuāng chéng	1
@@ -5562,17 +5443,17 @@ sort: by_weight
 双帝之战	shuāng dì zhī zhàn	1
 双高	shuāng gāo	1
 双高胎	shuāng gāo tāi	1
+双管	shuāng guǎn	1
 双汇	shuāng huì	1
+双架	shuāng jià	1
 霜降	shuāng jiàng	1
 爽看	shuǎng kàn	1
 双可	shuāng kě	1
 双强	shuāng qiáng	1
-爽全	shuǎng quán	1
 双人包	shuāng rén bāo	1
 双人成行	shuāng rén chéng xíng	1
 双人卡	shuāng rén kǎ	1
 双色球	shuāng sè qiú	1
-双生测试	shuāng shēng cè shì	1
 双十二	shuāng shí èr	1
 双十一	shuāng shí yī	1
 爽玩	shuǎng wán	1
@@ -5595,12 +5476,15 @@ sort: by_weight
 水鸟	shuǐ niǎo	1
 水深	shuǐ shēn	1
 税收	shuì shōu	1
+水卫士	shuǐ wèi shì	1
 税务	shuì wù	1
 税务局	shuì wù jú	1
 谁稀罕	shuí xī hǎn	1
 水蛭	shuǐ zhì	1
 顺德	shùn dé	1
 顺丰	shùn fēng	1
+顺丰速运	shùn fēng sù yùn	1
+顺丰速运集团	shùn fēng sù yùn jí tuán	1
 顺丰物流	shùn fēng wù liú	1
 顺灏	shùn hào	1
 顺利	shùn lì	1
@@ -5609,6 +5493,7 @@ sort: by_weight
 顺顺利利	shùn shùn lì lì	1
 顺遂	shùn suì	1
 顺心	shùn xīn	1
+舜元地产	shùn yuán dì chǎn	1
 顺走	shùn zǒu	1
 硕士	shuò shì	1
 朔州	shuò zhōu	1
@@ -5616,18 +5501,13 @@ sort: by_weight
 斯巴达	sī bā dá	1
 四川	sì chuān	1
 四川长虹	sì chuān cháng hóng	1
-四川都江堰市	sì chuān dū jiāng yàn shì	1
-四川甘孜云豹影像	sì chuān gān zī yún bào yǐng xiàng	1
-四川甘孜州林草局	sì chuān gān zī zhōu lín cǎo jú	1
+四川旅博会	sì chuān lǚ bó huì	1
 四川省	sì chuān shěng	1
 四川省考	sì chuān shěng kǎo	1
-四川省人民政府	sì chuān shěng rén mín zhèng fǔ	1
-四川省卫健委	sì chuān shěng wèi jiàn wěi	1
-四川石渠云豹影像	sì chuān shí qú yún bào yǐng xiàng	1
-四川卫健委	sì chuān wèi jiàn wěi	1
 四词条	sì cí tiáo	1
 斯大林	sī dà lín	1
 四大银行	sì dà yín háng	1
+斯蒂芬汤普森	sī dì fēn tāng pǔ sēn	1
 四渡	sì dù	1
 死二	sǐ èr	1
 司法	sī fǎ	1
@@ -5636,6 +5516,7 @@ sort: by_weight
 死缓	sǐ huǎn	1
 四季青	sì jì qīng	1
 思金神	sī jīn shén	1
+斯凯奇	sī kǎi qí	1
 丝柯克	sī kē kè	1
 司空	sī kōng	1
 司空震	sī kōng zhèn	1
@@ -5646,7 +5527,7 @@ sort: by_weight
 斯诺克英锦赛	sī nuò kè yīng jǐn sài	1
 四强	sì qiáng	1
 四驱车	sì qū chē	1
-四曲屏手机	sì qǔ píng shǒu jī	1
+思瑞浦	sī ruì pǔ	1
 四杀	sì shā	1
 四圣	sì shèng	1
 私生	sī shēng	1
@@ -5670,6 +5551,7 @@ sort: by_weight
 宋茜	sòng qiàn	1
 松山湖	sōng shān hú	1
 宋威龙	sòng wēi lóng	1
+送宪法进社区	sòng xiàn fǎ jìn shè qū	1
 宋亚东	sòng yà dōng	1
 宋亚轩	sòng yà xuān	1
 宋雨琦	sòng yǔ qí	1
@@ -5693,12 +5575,14 @@ sort: by_weight
 速通	sù tōng	1
 苏新皓	sū xīn hào	1
 苏醒	sū xǐng	1
+苏阳	sū yáng	1
+苏翊鸣	sū yì míng	1
 宿友	sù yǒu	1
+苏越	sū yuè	1
 苏州	sū zhōu	1
-苏州鼎芯光电	sū zhōu dǐng xīn guāng diàn	1
-苏州鼎芯光电科技	sū zhōu dǐng xīn guāng diàn kē jì	1
 宿醉	sù zuì	1
 酸胀	suān zhàng	1
+隧道	suì dào	1
 绥化	suí huà	1
 睢宁	suī níng	1
 遂宁	suì níng	1
@@ -5713,8 +5597,8 @@ sort: by_weight
 随州	suí zhōu	1
 孙膑	sūn bìn	1
 孙策	sūn cè	1
+孙继强	sūn jì qiáng	1
 孙坚	sūn jiān	1
-孙坚云	sūn jiān yún	1
 孙俪	sūn lì	1
 孙楠	sūn nán	1
 孙女	sūn nǚ	1
@@ -5727,9 +5611,11 @@ sort: by_weight
 孙悦	sūn yuè	1
 孙中山	sūn zhōng shān	1
 索博	suǒ bó	1
+锁单	suǒ dān	1
 索道	suǒ dào	1
 缩放	suō fàng	1
 梭哈哥	suō hā gē	1
+索杰恩	suǒ jié ēn	1
 缩量	suō liàng	1
 所罗门	suǒ luó mén	1
 锁暝	suǒ míng	1
@@ -5749,6 +5635,7 @@ sort: by_weight
 塔诗汀	tǎ shī tīng	1
 塔斯汀	tǎ sī tīng	1
 塔下	tǎ xià	1
+他一定很爱你	tā yī dìng hěn ài nǐ	1
 塔赞	tǎ zàn	1
 塔子	tǎ zǐ	1
 塔子姐	tǎ zǐ jiě	1
@@ -5758,17 +5645,16 @@ sort: by_weight
 太辰光	tài chén guāng	1
 太初	tài chū	1
 太刀	tài dāo	1
-泰恩康公司	tài ēn kāng gōng sī	1
-泰恩康控股	tài ēn kāng kòng gǔ	1
 太妃	tài fēi	1
 台风	tái fēng	1
 太古	tài gǔ	1
 泰国	tài guó	1
+泰国代表团	tài guó dài biǎo tuán	1
+泰国警方	tài guó jǐng fāng	1
 太湖	tài hú	1
 太华	tài huá	1
 太火爆	tài huǒ bào	1
 台积电	tái jī diàn	1
-太空电子战	tài kōng diàn zǐ zhàn	1
 泰勒	tài lè	1
 泰勒斯威夫特	tài lè sī wēi fū tè	1
 泰勒斯威特	tài lè sī wēi tè	1
@@ -5785,11 +5671,8 @@ sort: by_weight
 泰森	tài sēn	1
 台山	tái shān	1
 泰山	tài shān	1
-泰山府	tài shān fǔ	1
-泰山啤酒	tài shān pí jiǔ	1
 泰坦	tài tǎn	1
 台湾	tái wān	1
-台湾五月天乐队	tái wān wǔ yuè tiān yuè duì	1
 泰妍	tài yán	1
 太阳	tài yáng	1
 太阳号	tài yáng hào	1
@@ -5825,8 +5708,10 @@ sort: by_weight
 糖霜	táng shuāng	1
 唐唐	táng táng	1
 汤唯	tāng wéi	1
+唐舞麟	táng wǔ lín	1
 溏心蛋	táng xīn dàn	1
 唐嫣	táng yān	1
+唐嫣新剧	táng yān xīn jù	1
 淘宝	táo bǎo	1
 淘宝闪购	táo bǎo shǎn gòu	1
 滔博	tāo bó	1
@@ -5844,27 +5729,21 @@ sort: by_weight
 陶喆	táo zhé	1
 特别的人	tè bié de rén	1
 特步	tè bù	1
-特大号	tè dà hào	1
-特大型斑岩型钼矿	tè dà xíng bān yán xíng mù kuàng	1
-特大型钼多金属矿	tè dà xíng mù duō jīn shǔ kuàng	1
 特朗普	tè lǎng pǔ	1
 特朗普政府	tè lǎng pǔ zhèng fǔ	1
 特例	tè lì	1
 特斯拉	tè sī lā	1
+特斯拉中国	tè sī lā zhōng guó	1
+特斯拉fsd车型	tè sī lā chē xíng	1
 特斯拉fsd系统	tè sī lā xì tǒng	1
 特效药	tè xiào yào	1
-特种材料集团	tè zhǒng cái liào jí tuán	1
-特种化工新材料	tè zhǒng huà gōng xīn cái liào	1
-特种化纤厂	tè zhǒng huà xiān chǎng	1
+腾冲科学大奖	téng chōng kē xué dà jiǎng	1
+腾冲青年科学家奖	téng chōng qīng nián kē xué jiā jiǎng	1
 腾势	téng shì	1
 滕王阁	téng wáng gé	1
 藤县	téng xiàn	1
 腾讯	téng xùn	1
-腾讯混元	téng xùn hún yuán	1
-腾讯绿泡泡	téng xùn lǜ pào pào	1
-腾讯魔方工作室	téng xùn mó fāng gōng zuò shì	1
 腾讯视频	téng xùn shì pín	1
-腾讯星光大赏	téng xùn xīng guāng dà shǎng	1
 藤原	téng yuán	1
 滕州	téng zhōu	1
 替补	tì bǔ	1
@@ -5872,7 +5751,6 @@ sort: by_weight
 体操	tǐ cāo	1
 梯队	tī duì	1
 提丰	tí fēng	1
-提弗洛斯	tí fú luò sī	1
 体感	tǐ gǎn	1
 提纲	tí gāng	1
 剃光头	tì guāng tóu	1
@@ -5882,6 +5760,7 @@ sort: by_weight
 提名	tí míng	1
 提纳里	tí nà lǐ	1
 提欧	tí ōu	1
+提欧奥特曼	tí ōu ào tè màn	1
 提前金	tí qián jīn	1
 体坛	tǐ tán	1
 缇缇	tí tí	1
@@ -5889,7 +5768,6 @@ sort: by_weight
 体验服	tǐ yàn fú	1
 体育部	tǐ yù bù	1
 体育课	tǐ yù kè	1
-体育市场监管总局	tǐ yù shì chǎng jiān guǎn zǒng jú	1
 体育用品博览会	tǐ yù yòng pǐn bó lǎn huì	1
 体育中心	tǐ yù zhōng xīn	1
 替子	tì zǐ	1
@@ -5902,19 +5780,12 @@ sort: by_weight
 天宫	tiān gōng	1
 天官赐福	tiān guān cì fú	1
 天河城	tiān hé chéng	1
-天辉国际	tiān huī guó jì	1
 天玑	tiān jī	1
 天际线	tiān jì xiàn	1
 田嘉瑞	tián jiā ruì	1
 天降	tiān jiàng	1
 天界	tiān jiè	1
 天津	tiān jīn	1
-天津古文化街	tiān jīn gǔ wén huà jiē	1
-天津利顺德大饭店	tiān jīn lì shùn dé dà fàn diàn	1
-天津麻花	tiān jīn má huā	1
-天津乳品公司	tiān jīn rǔ pǐn gōng sī	1
-天津特产麻花	tiān jīn tè chǎn má huā	1
-天津通信管理局	tiān jīn tōng xìn guǎn lǐ jú	1
 田径	tián jìng	1
 田柾国	tián jiù guó	1
 天空岛	tiān kōng dǎo	1
@@ -5926,17 +5797,17 @@ sort: by_weight
 天猫	tiān māo	1
 天美	tiān měi	1
 天幕	tiān mù	1
-天目山药业	tiān mù shān yào yè	1
 天目药业	tiān mù yào yè	1
 天南	tiān nán	1
 甜品店	tián pǐn diàn	1
 天气	tiān qì	1
 天气预报	tiān qì yù bào	1
-天衢星通	tiān qú xīng tōng	1
 天人	tiān rén	1
 天神	tiān shén	1
+天使之翼	tiān shǐ zhī yì	1
 天水	tiān shuǐ	1
 添添	tiān tiān	1
+添望	tiān wàng	1
 天文台	tiān wén tái	1
 田曦薇	tián xī wēi	1
 田栩宁	tián xǔ níng	1
@@ -5956,10 +5827,10 @@ sort: by_weight
 调香师	tiáo xiāng shī	1
 调休	tiáo xiū	1
 挑战杯	tiāo zhàn bēi	1
+挑战卡	tiāo zhàn kǎ	1
 挑战赛	tiāo zhàn sài	1
 铁浮屠	tiě fú tú	1
 贴脸开大	tiē liǎn kāi dà	1
-铁路客运价格新规	tiě lù kè yùn jià gé xīn guī	1
 铁门	tiě mén	1
 铁骑	tiě qí	1
 铁人	tiě rén	1
@@ -5975,7 +5846,6 @@ sort: by_weight
 听雨	tīng yǔ	1
 停运	tíng yùn	1
 厅长	tīng zhǎng	1
-听障无障碍服务	tīng zhàng wú zhàng ài fú wù	1
 听证会	tīng zhèng huì	1
 通报	tōng bào	1
 铜币	tóng bì	1
@@ -6008,6 +5878,7 @@ sort: by_weight
 头条	tóu tiáo	1
 偷偷藏不住	tōu tōu cáng bù zhù	1
 投影仪	tóu yǐng yí	1
+投掷	tóu zhì	1
 图册	tú cè	1
 土豆兄弟	tǔ dòu xiōng dì	1
 徒儿	tú ér	1
@@ -6020,7 +5891,7 @@ sort: by_weight
 突如其来	tū rú qí lái	1
 途锐	tú ruì	1
 涂色	tú sè	1
-兔狲	tù sūn	1
+图斯克	tú sī kè	1
 土特产	tǔ tè chǎn	1
 兔腿	tù tuǐ	1
 图推	tú tuī	1
@@ -6074,11 +5945,9 @@ sort: by_weight
 外滩	wài tān	1
 外网	wài wǎng	1
 外务	wài wù	1
-外星人访问论	wài xīng rén fǎng wèn lùn	1
 外宣	wài xuān	1
 外援	wài yuán	1
 外战	wài zhàn	1
-晚安青羊尖叫之夜	wǎn ān qīng yáng jiān jiào zhī yè	1
 万博	wàn bó	1
 万达	wàn dá	1
 万达茂	wàn dá mào	1
@@ -6109,6 +5978,7 @@ sort: by_weight
 万斯	wàn sī	1
 万岁	wàn suì	1
 晚晚	wǎn wǎn	1
+万物灵live	wàn wù líng 	1
 惋惜	wǎn xī	1
 万项	wàn xiang	1
 万象城	wàn xiàng chéng	1
@@ -6181,12 +6051,14 @@ sort: by_weight
 汪苏泷	wāng sū lóng	1
 王涛	wáng tāo	1
 王天辰	wáng tiān chén	1
+王甜心	wáng tián xīn	1
 王霆	wáng tíng	1
 汪汪队	wāng wāng duì	1
 王伟	wáng wěi	1
 王威	wáng wēi	1
 王维	wáng wéi	1
 妄想天使	wàng xiǎng tiān shǐ	1
+王小刚	wáng xiǎo gāng	1
 王欣	wáng xīn	1
 王心凌	wáng xīn líng	1
 王旭	wáng xù	1
@@ -6199,20 +6071,20 @@ sort: by_weight
 网易	wǎng yì	1
 王一博	wáng yī bó	1
 王以太	wáng yǐ tài	1
+网易游戏	wǎng yì you xì	1
 网易云音乐	wǎng yì yún yīn yuè	1
 网银	wǎng yín	1
 王勇	wáng yǒng	1
 王玉雯	wáng yù wén	1
 王源	wáng yuán	1
+王媛媛	wáng yuán yuán	1
 望月	wàng yuè	1
 王越	wáng yuè	1
 望仔	wàng zǎi	1
 旺仔牛奶	wàng zǎi niú nǎi	1
 网站	wǎng zhàn	1
 王昭君	wáng zhāo jūn	1
-王哲林	wáng zhé lín	1
 王者荣耀	wáng zhě róng yào	1
-王者荣耀世界	wáng zhě róng yào shì jiè	1
 王铮亮	wáng zhēng liàng	1
 王子璇	wáng zǐ xuán	1
 王子轩	wáng zǐ xuān	1
@@ -6221,10 +6093,8 @@ sort: by_weight
 微博国际文化交流之夜	wēi bó guó jì wén huà jiāo liú zhī yè	1
 微博之夜	wēi bó zhī yè	1
 魏晨	wèi chén	1
-魏晨大侦探	wèi chén dà zhēn tàn	1
 伟大	wěi dà	1
 伟大的长征	wěi dà de cháng zhēng	1
-伟大的中医	wěi dà de zhōng yī	1
 魏大勋	wèi dà xūn	1
 韦德	wéi dé	1
 微电影	wēi diàn yǐng	1
@@ -6232,9 +6102,7 @@ sort: by_weight
 维多利亚的秘密	wéi duō lì yà de mì mì	1
 维尔茨	wéi ěr cí	1
 潍坊	wéi fāng	1
-维港育马配售	wéi gǎng yù mǎ pèi shòu	1
 微光	wēi guāng	1
-违规微短剧	wéi guī wēi duǎn jù	1
 威海	wēi hǎi	1
 违纪	wéi jì	1
 微积分	wēi jī fēn	1
@@ -6245,15 +6113,17 @@ sort: by_weight
 卫健委	wèi jiàn wěi	1
 伟杰	wěi jié	1
 薇姐	wēi jiě	1
+维金斯	wéi jīn sī	1
+维京	wéi jīng	1
 危局	wēi jú	1
 维克多	wéi kè duō	1
 维克托	wéi kè tuō	1
 卫裤	wèi kù	1
 维拉	wéi lā	1
 蔚来	wèi lái	1
-未来往事	wèi lái wǎng shì	1
 蔚蓝档案	wèi lán dàng àn	1
 微粒贷	wēi lì dài	1
+围猎	wéi liè	1
 卫龙	wèi lóng	1
 韦鲁斯	wéi lǔ sī	1
 维密	wéi mì	1
@@ -6269,21 +6139,18 @@ sort: by_weight
 威少	wēi shǎo	1
 威神	wēi shén	1
 维什戴尔	wéi shén dài ěr	1
-卫生健康发展规划	wèi shēng jiàn kāng fā zhǎn guī huá	1
 卫视	wèi shì	1
 卫戍	wèi shù	1
 卫戍协议	wèi shù xié yì	1
 薇斯纳	wēi sī nà	1
 维斯塔潘	wéi sī tǎ pān	1
-薇塔	wēi tǎ	1
 薇薇安	wēi wēi ān	1
 维吾尔族	wéi wú ěr zú	1
 魏无羡	wèi wú xiàn	1
+魏无涯	wèi wú yá	1
 微信	wēi xìn	1
 微信适配液态玻璃	wēi xìn shì pèi yè tài bō lí	1
-微信适配ui	wēi xìn shì pèi 	1
 微信新版	wēi xìn xīn bǎn	1
-微信新版sdk	wēi xìn xīn bǎn 	1
 维新宇航	wéi xīn yǔ háng	1
 微信支付	wēi xìn zhī fù	1
 卫星	wèi xīng	1
@@ -6311,16 +6178,19 @@ sort: by_weight
 文俊	wén jùn	1
 文库	wén kù	1
 稳了	wěn le	1
+温妮莎	wēn nī shā	1
 文强	wén qiáng	1
 温莎	wēn shā	1
+稳市	wěn shì	1
 文投	wén tóu	1
 文轩	wén xuān	1
 稳赢	wěn yíng	1
+文远	wén yuǎn	1
 文职	wén zhí	1
 温州	wēn zhōu	1
+温州博物馆	wēn zhōu bó wù guǎn	1
 稳住	wěn zhù	1
 翁法罗斯	wēng fǎ luó sī	1
-我乘着风飞过来	wǒ chéng zhe fēng fēi guò lái	1
 我大作文	wǒ dà zuò wén	1
 我的舅舅	wǒ de jiù jiù	1
 我的身后是祖国	wǒ de shēn hòu shì zǔ guó	1
@@ -6331,17 +6201,13 @@ sort: by_weight
 我国	wǒ guó	1
 蜗居	wō jū	1
 沃伦	wò lún	1
-沃伦巴菲特	wò lún bā fēi tè	1
 我没错	wǒ méi cuò	1
 我们	wǒ men	1
 我们来了	wǒ men lái le	1
 沃雅妮莎	wò yǎ nī shā	1
 我在	wǒ zài	1
 我真没招了	wǒ zhēn méi zhāo le	1
-无边框屏幕	wú biān kuàng píng mù	1
 乌巢	wū cháo	1
-乌称	wū chēng	1
-乌称德驻乌大使馆	wū chēng dé zhù wū dà shǐ guǎn	1
 五抽	wǔ chōu	1
 武大	wǔ dà	1
 雾大	wù dà	1
@@ -6363,13 +6229,9 @@ sort: by_weight
 武功山	wǔ gōng shān	1
 乌龟	wū guī	1
 五哈	wǔ hā	1
-五哈第六季	wǔ hā dì liù jì	1
-五哈第三季	wǔ hā dì sān jì	1
 乌海	wū hǎi	1
 武汉	wǔ hàn	1
-武汉白沙洲大桥	wǔ hàn bái shā zhōu dà qiáo	1
 武汉大学	wǔ hàn dà xué	1
-武汉天源储能	wǔ hàn tiān yuán chǔ néng	1
 芜湖	wú hú	1
 物华弥新	wù huá mí xīn	1
 无尽冬日	wú jìn dōng rì	1
@@ -6386,10 +6248,9 @@ sort: by_weight
 乌兰察布	wū lán chá bù	1
 吴磊	wú lěi	1
 物理	wù lǐ	1
-武亮	wǔ liàng	1
 五粮液	wǔ liáng yè	1
-五粮液股份	wǔ liáng yè gǔ fèn	1
 五菱	wǔ líng	1
+五菱缤果pro	wǔ líng bīn guǒ 	1
 伍六七	wǔ liù qī	1
 乌龙镇	wū lóng zhèn	1
 乌鲁木齐	wū lǔ mù qí	1
@@ -6404,8 +6265,6 @@ sort: by_weight
 无期迷途	wú qī mí tú	1
 五仁	wǔ rén	1
 无人机	wú rén jī	1
-无人艇系统	wú rén tǐng xì tǒng	1
-无人作战装备	wú rén zuò zhàn zhuāng bèi	1
 乌萨奇	wū sà qí	1
 乌萨斯	wū sà sī	1
 雾山五行	wù shān wǔ xíng	1
@@ -6414,7 +6273,6 @@ sort: by_weight
 无声骑士	wú shēng qí shì	1
 巫师	wū shī	1
 舞室	wǔ shì	1
-乌使馆	wū shǐ guǎn	1
 吴世勋	wú shì xūn	1
 无双	wú shuāng	1
 钨丝	wū sī	1
@@ -6422,6 +6280,7 @@ sort: by_weight
 舞台	wǔ tái	1
 无题	wú tí	1
 梧桐树	wú tóng shù	1
+呜哇嘡	wū wā tāng	1
 勿忘	wù wàng	1
 无畏	wú wèi	1
 武威	wǔ wēi	1
@@ -6430,28 +6289,29 @@ sort: by_weight
 五五开	wǔ wǔ kāi	1
 巫溪	wū xī	1
 无锡	wú xī	1
-无锡化工装备	wú xī huà gōng zhuāng bèi	1
 无限暖暖	wú xiàn nuǎn nuǎn	1
+吴小龙	wú xiǎo lóng	1
 雾行千山	wù xíng qiān shān	1
 无袖	wú xiù	1
-无需静音车厢	wú xū jìng yīn chē xiāng	1
 污血	wū xuè	1
 无言	wú yán	1
 吴彦祖	wú yàn zǔ	1
 巫妖	wū yāo	1
 物业	wù yè	1
 五一	wǔ yī	1
-武邑	wǔ yì	1
 五一广场	wǔ yī guǎng chǎng	1
 武夷山	wǔ yí shān	1
+五一视界	wǔ yī shì jiè	1
 吴宜泽	wú yí zé	1
 无印良品	wú yìn liáng pǐn	1
 乌有	wū yǒu	1
+吴玉祥	wú yù xiáng	1
 无语子	wú yǔ zǐ	1
 婺源	wù yuán	1
 五岳	wǔ yuè	1
 五月花	wǔ yuè huā	1
 五月天	wǔ yuè tiān	1
+无障碍屏	wú zhàng ài píng	1
 吴哲晗	wú zhé hán	1
 乌镇	wū zhèn	1
 五指山	wǔ zhǐ shān	1
@@ -6465,14 +6325,11 @@ sort: by_weight
 无作业日	wú zuò yè rì	1
 西安	xī ān	1
 西班牙	xī bān yá	1
-西班牙杯	xī bān yá bēi	1
 西班牙人	xī bān yá rén	1
 喜报	xǐ bào	1
-西部材料	xī bù cái liào	1
 西部计划	xī bù jì huá	1
 喜茶	xǐ chá	1
 西昌	xī chāng	1
-西多夫	xī duō fū	1
 希尔顿	xī ěr dùn	1
 西湖	xī hú	1
 西湖区	xī hú qū	1
@@ -6503,7 +6360,6 @@ sort: by_weight
 希沃	xī wò	1
 西西亚	xī xī yà	1
 西亚	xī yà	1
-西亚卡姆	xī yà kǎ mǔ	1
 喜羊羊	xǐ yáng yáng	1
 西柚	xī yòu	1
 西游记	xī you jì	1
@@ -6511,7 +6367,6 @@ sort: by_weight
 西苑	xī yuàn	1
 戏乐	xì yuè	1
 西藏	xī zàng	1
-曦智科技	xī zhì kē jì	1
 玺子哥	xǐ zǐ gē	1
 夏安	xià ān	1
 下半	xià bàn	1
@@ -6521,6 +6376,7 @@ sort: by_weight
 遐蝶	xiá dié	1
 侠兜	xiá dōu	1
 下高速	xià gāo sù	1
+厦工机械	xià gōng jī xiè	1
 峡谷	xiá gǔ	1
 厦航	xià háng	1
 夏禾	xià hé	1
@@ -6539,6 +6395,7 @@ sort: by_weight
 下小雨了	xià xiǎo yǔ le	1
 夏彦	xià yàn	1
 下野	xià yě	1
+夏夜晚风	xià yè wǎn fēng	1
 下一个是谁	xià yī gè shì shuí	1
 下一局	xià yī jú	1
 侠隐	xiá yǐn	1
@@ -6580,15 +6437,18 @@ sort: by_weight
 县医院	xiàn yī yuàn	1
 仙游	xiān you	1
 闲鱼	xián yú	1
+闲鱼平台	xián yú píng tái	1
 现在就出发	xiàn zài jiù chū fā	1
 现在就出发第四季	xiàn zài jiù chū fā dì sì jì	1
 香槟	xiāng bīn	1
 湘超	xiāng chāo	1
 香港	xiāng gǎng	1
+香港迪士尼	xiāng gǎng dí shì ní	1
+香港法院	xiāng gǎng fǎ yuàn	1
+香港高等法院	xiāng gǎng gāo děng fǎ yuàn	1
 香港证券市场	xiāng gǎng zhèng quàn shì chǎng	1
 香格里拉	xiāng gé lǐ lā	1
 香骨鸡	xiāng gǔ jī	1
-向后量子密码标准	xiàng hòu liàng zǐ mì mǎ biāo zhǔn	1
 香蕉夹	xiāng jiāo jiá	1
 香蕉姐	xiāng jiāo jiě	1
 巷口	xiàng kǒu	1
@@ -6617,6 +6477,7 @@ sort: by_weight
 襄阳	xiāng yáng	1
 向鱼	xiàng yú	1
 小安	xiǎo ān	1
+小霸王	xiǎo bà wáng	1
 小包菜	xiǎo bāo cài	1
 小保底	xiǎo bǎo dǐ	1
 消保委	xiao bǎo wěi	1
@@ -6628,7 +6489,6 @@ sort: by_weight
 小城之春	xiǎo chéng zhī chūn	1
 小城自有良方	xiǎo chéng zì yǒu liáng fāng	1
 小纯	xiǎo chún	1
-小纯修炼日记	xiǎo chún xiū liàn rì jì	1
 小翠	xiǎo cuì	1
 小豆	xiǎo dòu	1
 小度	xiǎo dù	1
@@ -6640,6 +6500,7 @@ sort: by_weight
 小房	xiǎo fáng	1
 小芳	xiǎo fāng	1
 消防	xiao fáng	1
+消防工作规划	xiao fáng gōng zuò guī huá	1
 小肥	xiǎo féi	1
 小菲	xiǎo fēi	1
 消费劵	xiao fèi juàn	1
@@ -6725,6 +6586,7 @@ sort: by_weight
 小时榜	xiǎo shí bǎng	1
 小说家	xiǎo shuō jiā	1
 小锁	xiǎo suǒ	1
+笑探太平镇	xiào tàn tài píng zhèn	1
 小汤	xiǎo tāng	1
 小特	xiǎo tè	1
 小天	xiǎo tiān	1
@@ -6752,7 +6614,6 @@ sort: by_weight
 小杨哥	xiǎo yáng gē	1
 小瑶	xiǎo yáo	1
 小药	xiǎo yào	1
-逍遥胡辣汤	xiāo yáo hú là tāng	1
 小叶子	xiǎo yè zǐ	1
 孝义	xiào yì	1
 校医	xiào yī	1
@@ -6767,6 +6628,7 @@ sort: by_weight
 小鱼	xiǎo yú	1
 小源	xiǎo yuán	1
 小缘	xiǎo yuán	1
+啸月	xiào yuè	1
 小月	xiǎo yuè	1
 校运会	xiào yùn huì	1
 小泽	xiǎo zé	1
@@ -6780,15 +6642,16 @@ sort: by_weight
 小朱	xiǎo zhū	1
 小猪佩奇	xiǎo zhū pèi qí	1
 小紫	xiǎo zǐ	1
+小邹	xiǎo zōu	1
 小组	xiǎo zǔ	1
 小组赛	xiǎo zǔ sài	1
 小组长	xiǎo zǔ zhǎng	1
 携程	xié chéng	1
 协防	xié fáng	1
+谢菲联	xiè fēi lián	1
 协会	xié huì	1
 谢拉格	xiè lā gé	1
 谢娜	xiè nà	1
-谢鹏飞	xiè péng fēi	1
 蟹钳	xiè qián	1
 谢却山	xiè què shān	1
 泄题	xiè tí	1
@@ -6798,14 +6661,12 @@ sort: by_weight
 写序	xiě xù	1
 鞋业	xié yè	1
 协议	xié yì	1
-协战	xié zhàn	1
 写真集	xiě zhēn jí	1
-楔子	xiē zǐ	1
 蝎子	xiē zǐ	1
 新安	xīn ān	1
-新版境外安全指南	xīn bǎn jìng wài ān quán zhǐ nán	1
+新奥聚变装置	xīn ào jù biàn zhuāng zhì	1
+新版红楼梦	xīn bǎn hóng lóu mèng	1
 新版微信	xīn bǎn wēi xìn	1
-新标准版影像	xīn biāo zhǔn bǎn yǐng xiàng	1
 新车	xīn chē	1
 新代言	xīn dài yán	1
 辛德拉	xīn dé lā	1
@@ -6817,9 +6678,7 @@ sort: by_weight
 新高	xīn gāo	1
 新歌	xīn gē	1
 新格伦火箭	xīn gé lún huǒ jiàn	1
-新宫村地块	xīn gōng cūn dì kuài	1
 新国标	xīn guó biāo	1
-新国立法学院	xīn guó lì fǎ xué yuàn	1
 新和鸣	xīn hé míng	1
 心话	xīn huà	1
 新化	xīn huà	1
@@ -6828,21 +6687,18 @@ sort: by_weight
 新华社	xīn huá shè	1
 心患	xīn huàn	1
 新加坡	xīn jiā pō	1
-新加坡队	xīn jiā pō duì	1
 新疆	xīn jiāng	1
-新疆乌鲁木齐法院	xīn jiāng wū lǔ mù qí fǎ yuàn	1
-新疆选手常冰玉	xīn jiāng xuǎn shǒu cháng bīng yù	1
+新疆广汇队	xīn jiāng guǎng huì duì	1
+新疆男篮	xīn jiāng nán lán	1
+新疆中泰集团	xīn jiāng zhōng tài jí tuán	1
 新津	xīn jīn	1
 歆静	xīn jìng	1
 心惊胆战	xīn jīng dǎn zhàn	1
-新剧等风热吻你	xīn jù děng fēng rè wěn nǐ	1
 新剧情	xīn jù qíng	1
 新角色	xīn jué sè	1
 辛克莱	xīn kè lái	1
 新裤子	xīn kù zǐ	1
-新款大众cc车型	xīn kuǎn dà zhòng chē xíng	1
 新郎	xīn láng	1
-新里程	xīn lǐ chéng	1
 心理健康	xīn lǐ jiàn kāng	1
 心理课	xīn lǐ kè	1
 心连心	xīn lián xīn	1
@@ -6850,10 +6706,8 @@ sort: by_weight
 新媒体	xīn méi tǐ	1
 新密	xīn mì	1
 心迷宫之三重罪	xīn mí gōng zhī sān zhòng zuì	1
-新密码安全威胁	xīn mì mǎ ān quán wēi xié	1
 心魔	xīn mó	1
 新模式	xīn mó shì	1
-新年礼盒	xīn nián lǐ hé	1
 新娘	xīn niáng	1
 新皮肤	xīn pí fū	1
 心情愉悦	xīn qíng yú yuè	1
@@ -6863,30 +6717,22 @@ sort: by_weight
 新三国	xīn sān guó	1
 新神	xīn shén	1
 新神已至	xīn shén yǐ zhì	1
+新生	xīn shēng	1
 心兽	xīn shòu	1
 新手池	xīn shǒu chí	1
 信维	xìn wéi	1
 新未来	xīn wèi lái	1
 新闻联播	xīn wén lián bō	1
+新武学	xīn wǔ xué	1
 新西兰	xīn xī lán	1
 新希望	xīn xī wàng	1
 新乡	xīn xiāng	1
+新乡封丘	xīn xiāng fēng qiū	1
 心想事成	xīn xiǎng shì chéng	1
 新星	xīn xīng	1
-新型安全锂电池	xīn xíng ān quán lǐ diàn chí	1
-新型导弹	xīn xíng dǎo dàn	1
-新型机器狼	xīn xíng jī qì láng	1
-新型举国体制	xīn xíng jǔ guó tǐ zhì	1
-新型太空武器	xīn xíng tài kōng wǔ qì	1
 新型武器	xīn xíng wǔ qì	1
-新型无人兵种	xīn xíng wú rén bīng zhǒng	1
-新型无人艇	xīn xíng wú rén tǐng	1
-新型rsv抗体	xīn xíng kàng tǐ	1
 薪血	xīn xuè	1
-心血管前沿	xīn xuè guǎn qián yán	1
 信阳	xìn yáng	1
-新央企化工	xīn yāng qǐ huà gōng	1
-新央企中国特化	xīn yāng qǐ zhōng guó tè huà	1
 信宜	xìn yí	1
 心意	xīn yì	1
 新沂	xīn yí	1
@@ -6898,7 +6744,6 @@ sort: by_weight
 辛尤里	xīn yóu lǐ	1
 新月	xīn yuè	1
 心月狐	xīn yuè hú	1
-新增静音车厢	xīn zēng jìng yīn chē xiāng	1
 心之钢	xīn zhī gāng	1
 忻州	xīn zhōu	1
 新周	xīn zhōu	1
@@ -6916,10 +6761,10 @@ sort: by_weight
 星光卡	xīng guāng kǎ	1
 星轨	xīng guǐ	1
 星河湾	xīng hé wān	1
+星河万里	xīng hé wàn lǐ	1
 猩红	xīng hóng	1
 兴化	xìng huà	1
 幸会	xìng huì	1
-星辉帮扶	xīng huī bāng fú	1
 星魂	xīng hún	1
 星舰	xīng jiàn	1
 星姐	xīng jiě	1
@@ -6963,6 +6808,7 @@ sort: by_weight
 行政	xíng zhèng	1
 行政法	xíng zhèng fǎ	1
 行政执法	xíng zhèng zhí fǎ	1
+星之海	xīng zhī hǎi	1
 雄安	xióng ān	1
 熊出没	xióng chū mò	1
 熊大	xióng dà	1
@@ -6971,21 +6817,21 @@ sort: by_weight
 匈牙利	xiōng yá lì	1
 兄长	xiōng zhǎng	1
 熊掌	xióng zhǎng	1
-休眠比特币地址	xiū mián bǐ tè bì dì zhǐ	1
-休盘	xiū pán	1
+秀彬	xiù bīn	1
+修可芙	xiū kě fú	1
 秀山	xiù shān	1
 修水	xiū shuǐ	1
+休闲游戏	xiū xián you xì	1
+徐必成	xú bì chéng	1
 许昌	xǔ chāng	1
 徐东	xú dōng	1
 徐朵	xú duǒ	1
-徐朵成	xú duǒ chéng	1
-徐帆	xú fān	1
 许飞	xǔ fēi	1
 许哥	xǔ gē	1
 虚构	xū gòu	1
+许冠群	xǔ guàn qún	1
 序号	xù hào	1
 徐和谊	xú hé yì	1
-许宏宇导演	xǔ hóng yǔ dǎo yǎn	1
 虚幻武器	xū huàn wǔ qì	1
 许家印	xǔ jiā yìn	1
 徐佳莹	xú jiā yíng	1
@@ -6995,7 +6841,8 @@ sort: by_weight
 徐来	xú lái	1
 叙利亚	xù lì yà	1
 叙利亚海军	xù lì yà hǎi jūn	1
-叙利亚海军司令	xù lì yà hǎi jūn sī lìng	1
+叙利亚议会	xù lì yà yì huì	1
+叙利亚政府	xù lì yà zhèng fǔ	1
 徐良	xú liáng	1
 序列	xù liè	1
 序列号	xù liè hào	1
@@ -7006,11 +6853,11 @@ sort: by_weight
 许晴	xǔ qíng	1
 旭日	xù rì	1
 徐若晗	xú ruò hán	1
+许劭	xǔ shào	1
 虚狩	xū shòu	1
 徐庶	xú shù	1
 许嵩	xǔ sōng	1
 徐鑫	xú xīn	1
-许鑫蓁	xǔ xīn zhēn	1
 徐徐	xú xú	1
 旭旭宝宝	xù xù bǎo bǎo	1
 许延	xǔ yán	1
@@ -7021,9 +6868,7 @@ sort: by_weight
 虚照	xū zhào	1
 徐州	xú zhōu	1
 叙州区	xù zhōu qū	1
-徐州市妇幼保健院	xú zhōu shì fù yòu bǎo jiàn yuàn	1
 炫彩蛋	xuàn cǎi dàn	1
-炫彩球	xuàn cǎi qiú	1
 宣城	xuān chéng	1
 选出	xuǎn chū	1
 宣传部	xuān chuán bù	1
@@ -7032,12 +6877,12 @@ sort: by_weight
 选调生	xuǎn diào shēng	1
 宣汉	xuān hàn	1
 炫技	xuàn jì	1
+玄机	xuán jī	1
 旋极信息	xuán jí xìn xī	1
 宣讲	xuān jiǎng	1
 选科	xuǎn kē	1
 选民证	xuǎn mín zhèng	1
 悬念	xuán niàn	1
-选票	xuǎn piào	1
 轩染	xuān rǎn	1
 选人	xuǎn rén	1
 炫神	xuàn shén	1
@@ -7064,7 +6909,6 @@ sort: by_weight
 雪女	xuě nǚ	1
 学前篇	xué qián piān	1
 雪球	xuě qiú	1
-雪人先生	xuě rén xiān shēng	1
 血色	xuè sè	1
 血色全传	xuè sè quán zhuàn	1
 血色森林	xuè sè sēn lín	1
@@ -7079,7 +6923,6 @@ sort: by_weight
 血型	xuè xíng	1
 血性	xuè xìng	1
 学业	xué yè	1
-血液透析浓缩物	xuè yè tòu xī nóng suō wù	1
 血影	xuè yǐng	1
 雪御前	xuě yù qián	1
 学院	xué yuàn	1
@@ -7099,7 +6942,9 @@ sort: by_weight
 雅迪	yǎ dí	1
 雅典	yǎ diǎn	1
 亚飞	yà fēi	1
+牙膏行业	yá gāo háng yè	1
 亚冠	yà guàn	1
+亚国联	yà guó lián	1
 亚恒	yà héng	1
 雅化	yǎ huà	1
 雅加达	yǎ jiā dá	1
@@ -7139,9 +6984,6 @@ sort: by_weight
 研二	yán èr	1
 严浩翔	yán hào xiáng	1
 烟花	yān huā	1
-延华智能	yán huá zhì néng	1
-延华智能集团	yán huá zhì néng jí tuán	1
-延华智能科技	yán huá zhì néng kē jì	1
 宴会节	yàn huì jié	1
 宴会厅	yàn huì tīng	1
 烟火气	yān huǒ qì	1
@@ -7162,7 +7004,6 @@ sort: by_weight
 演员郭晓婷	yǎn yuán guō xiǎo tíng	1
 演员杨超越	yǎn yuán yáng chāo yuè	1
 燕云十六声	yàn yún shí liù shēng	1
-晏治国	yàn zhì guó	1
 彦祖	yàn zǔ	1
 样本	yàng běn	1
 杨博文	yáng bó wén	1
@@ -7172,14 +7013,9 @@ sort: by_weight
 羊村	yáng cūn	1
 杨迪	yáng dí	1
 杨帆	yáng fān	1
-阳光精机控股	yáng guāng jīng jī kòng gǔ	1
-杨瀚森	yáng hàn sēn	1
 央行	yāng háng	1
-央行imf	yāng háng 	1
 阳江	yáng jiāng	1
 杨杰	yáng jié	1
-央捷科斯	yāng jié kē sī	1
-杨瑾华	yáng jǐn huá	1
 杨静	yáng jìng	1
 杨凯	yáng kǎi	1
 杨坤	yáng kūn	1
@@ -7204,9 +7040,9 @@ sort: by_weight
 阳阳	yáng yáng	1
 杨毅	yáng yì	1
 羊仔	yáng zǎi	1
-杨振源	yáng zhèn yuán	1
 扬州	yáng zhōu	1
 杨紫	yáng zǐ	1
+杨紫琼	yáng zǐ qióng	1
 摇摆	yáo bǎi	1
 药厂	yào chǎng	1
 姚琛	yáo chēn	1
@@ -7229,23 +7065,24 @@ sort: by_weight
 要涨停	yào zhǎng tíng	1
 夜坝	yè bà	1
 野榜	yě bǎng	1
-叶帮锐副市长	yè bāng ruì fù shì zhǎng	1
 野辅	yě fǔ	1
 叶寒冰	yè hán bīng	1
 野核	yě hé	1
 野火	yě huǒ	1
 冶金	yě jīn	1
+叶金磊	yè jīn lěi	1
+叶金攀	yè jīn pān	1
 耶拉	yē lā	1
 夜兰	yè lán	1
 叶罗丽	yè luó lì	1
 叶洛亚	yè luò yà	1
 夜幕之下	yè mù zhī xià	1
 夜排	yè pái	1
+叶森	yè sēn	1
 夜市	yè shì	1
 叶师傅	yè shī fù	1
 野树莓	yě shù méi	1
 野桃	yě táo	1
-液体猫	yè tǐ māo	1
 叶问	yè wèn	1
 叶文杰	yè wén jié	1
 叶文洁	yè wén jié	1
@@ -7264,13 +7101,11 @@ sort: by_weight
 宜春	yí chūn	1
 依存	yī cún	1
 意大利	yì dà lì	1
-意大利杯	yì dà lì bēi	1
-意大利杯赛	yì dà lì bēi sài	1
-乙代	yǐ dài	1
-一代传奇	yī dài chuán qí	1
+意大利费尔莫省	yì dà lì fèi ěr mò shěng	1
 一代人	yī dài rén	1
 一等奖	yī děng jiǎng	1
 异动	yì dòng	1
+一饭封神	yī fàn fēng shén	1
 乙方	yǐ fāng	1
 伊芙琳	yī fú lín	1
 乙肝	yǐ gān	1
@@ -7303,6 +7138,7 @@ sort: by_weight
 伊拉克	yī lā kè	1
 伊兰龙	yī lán lóng	1
 伊朗	yī lǎng	1
+伊朗格什姆岛	yī lǎng gé shén mǔ dǎo	1
 伊朗海军	yī lǎng hǎi jūn	1
 伊朗军方	yī lǎng jūn fāng	1
 伊雷龙	yī léi lóng	1
@@ -7314,7 +7150,6 @@ sort: by_weight
 一路顺风	yī lù shùn fēng	1
 一路走好	yī lù zǒu hǎo	1
 移民	yí mín	1
-移民阿斯特丽德	yí mín ā sī tè lì dé	1
 伊莫	yī mò	1
 伊能静	yī néng jìng	1
 一年一度	yī nián yī dù	1
@@ -7322,6 +7157,7 @@ sort: by_weight
 易怒	yì nù	1
 一诺	yī nuò	1
 遗器	yí qì	1
+一汽大众汽车	yī qì dà zhòng qì chē	1
 一切如你所见	yī qiē rú nǐ suǒ jiàn	1
 一球	yī qiú	1
 一拳超人	yī quán chāo rén	1
@@ -7342,12 +7178,12 @@ sort: by_weight
 艺术家	yì shù jiā	1
 艺术节	yì shù jié	1
 艺术品	yì shù pǐn	1
+以太坊	yǐ tài fāng	1
 伊藤	yī téng	1
 议题	yì tí	1
 一突	yī tū	1
 意图	yì tú	1
 义乌	yì wū	1
-义乌市委书记	yì wū shì wěi shū jì	1
 易县	yì xiàn	1
 一线队	yī xiàn duì	1
 异想天开	yì xiǎng tiān kāi	1
@@ -7365,16 +7201,16 @@ sort: by_weight
 易中天	yì zhōng tiān	1
 宜州	yí zhōu	1
 遗嘱	yí zhǔ	1
-遗嘱信托基金	yí zhǔ xìn tuō jī jīn	1
 医专	yī zhuān	1
 一字板	yī zì bǎn	1
+银川公安	yín chuān gōng ān	1
+银川市中院	yín chuān shì zhōng yuàn	1
 印度	yìn dù	1
 印度央行	yìn dù yāng háng	1
 银行	yín háng	1
-银河星脑大模型	yín hé xīng nǎo dà mó xíng	1
+银行大额存单	yín háng dà é cún dān	1
 银灰	yín huī	1
 银基	yín jī	1
-因精	yīn jīng	1
 尹净汉	yǐn jìng hàn	1
 银狼	yín láng	1
 银龙	yín lóng	1
@@ -7404,16 +7240,15 @@ sort: by_weight
 寅子	yín zǐ	1
 殷紫萍	yīn zǐ píng	1
 英超	yīng chāo	1
+英超豪门	yīng chāo háo mén	1
 影城	yǐng chéng	1
-英德使馆	yīng dé shǐ guǎn	1
-英德驻乌使馆	yīng dé zhù wū shǐ guǎn	1
 英法	yīng fǎ	1
-英法驻俄大使	yīng fǎ zhù é dà shǐ	1
 英歌	yīng gē	1
 英格兰	yīng gé lán	1
 英冠	yīng guàn	1
 英国	yīng guó	1
 影后	yǐng hòu	1
+应急管理部	yìng jí guǎn lǐ bù	1
 赢家	yíng jiā	1
 硬件	yìng jiàn	1
 鹰角	yīng jiǎo	1
@@ -7431,6 +7266,7 @@ sort: by_weight
 英伟达	yīng wěi dá	1
 英雄	yīng xióng	1
 英雄池	yīng xióng chí	1
+英雄联盟职业联赛	yīng xióng lián méng zhí yè lián sài	1
 英雄杀	yīng xióng shā	1
 营业图	yíng yè tú	1
 营业执照	yíng yè zhí zhào	1
@@ -7441,7 +7277,7 @@ sort: by_weight
 英足总	yīng zú zǒng	1
 佣兵	yōng bīng	1
 勇闯恐龙岛	yǒng chuǎng kǒng lóng dǎo	1
-永鼎科技	yǒng dǐng kē jì	1
+永存	yǒng cún	1
 永恩	yǒng ēn	1
 用户名	yòng hù míng	1
 永辉	yǒng huī	1
@@ -7467,7 +7303,6 @@ sort: by_weight
 邮件	yóu jiàn	1
 有惊无险	yǒu jīng wú xiǎn	1
 优酷	yōu kù	1
-优酷新剧	yōu kù xīn jù	1
 优菈	yōu lā	1
 游历	you lì	1
 游龙	you lóng	1
@@ -7495,7 +7330,6 @@ sort: by_weight
 友谊赛	yǒu yì sài	1
 有一手	yǒu yī shǒu	1
 幽影	yōu yǐng	1
-游泳世界纪录	you yǒng shì jiè jì lù	1
 幽幽	yōu yōu	1
 又又又	yòu yòu yòu	1
 邮政	yóu zhèng	1
@@ -7505,6 +7339,7 @@ sort: by_weight
 预报	yù bào	1
 预测	yù cè	1
 余承东	yú chéng dōng	1
+玉池	yù chí	1
 玉簟秋	yù diàn qiū	1
 于东来	yú dōng lái	1
 余额宝	yú é bǎo	1
@@ -7515,6 +7350,7 @@ sort: by_weight
 雨果	yǔ guǒ	1
 宇航员	yǔ háng yuán	1
 余红	yú hóng	1
+余红胜	yú hóng shèng	1
 玉环	yù huán	1
 余晖	yú huī	1
 余嘉豪	yú jiā háo	1
@@ -7545,8 +7381,6 @@ sort: by_weight
 宇树	yǔ shù	1
 宇树科技	yǔ shù kē jì	1
 虞书欣	yú shū xīn	1
-余思明	yú sī míng	1
-羽素	yǔ sù	1
 雨婷	yǔ tíng	1
 雨桐	yǔ tóng	1
 玉兔	yù tù	1
@@ -7559,24 +7393,24 @@ sort: by_weight
 预下载	yù xià zǎi	1
 预下载了	yù xià zǎi le	1
 雨仙	yǔ xiān	1
+虞小灯	yú xiǎo dēng	1
 喻言	yù yán	1
 欲言难止	yù yán nán zhǐ	1
 于洋	yú yáng	1
 余姚	yú yáo	1
-余依婷	yú yī tíng	1
+语音包	yǔ yīn bāo	1
 语语	yǔ yǔ	1
 余宇涵	yú yǔ hán	1
 预兆	yù zhào	1
 愚者	yú zhě	1
-于正	yú zhèng	1
 宇智波	yǔ zhì bō	1
 宇智波鼬	yǔ zhì bō yòu	1
 遇知音	yù zhī yīn	1
 余总	yú zǒng	1
-余祖俊	yú zǔ jùn	1
 远程弹道导弹	yuǎn chéng dàn dào dǎo dàn	1
 源初之结	yuán chū zhī jié	1
 园丁	yuán dīng	1
+远东地区	yuǎn dōng dì qū	1
 园费	yuán fèi	1
 原告	yuán gào	1
 源哥	yuán gē	1
@@ -7588,9 +7422,11 @@ sort: by_weight
 袁记云饺	yuán jì yún jiǎo	1
 原件	yuán jiàn	1
 远见	yuǎn jiàn	1
+原力	yuán lì	1
 愿礼	yuàn lǐ	1
 圆梦	yuán mèng	1
 源梦	yuán mèng	1
+元让	yuán ràng	1
 原神	yuán shén	1
 院士	yuàn shì	1
 元坦	yuán tǎn	1
@@ -7599,7 +7435,6 @@ sort: by_weight
 圆心	yuán xīn	1
 原形	yuán xíng	1
 原形毕露	yuán xíng bì lù	1
-远行商人	yuǎn xíng shāng rén	1
 袁一琦	yuán yī qí	1
 元英	yuán yīng	1
 愿与愁	yuàn yǔ chóu	1
@@ -7653,9 +7488,11 @@ sort: by_weight
 云间	yún jiān	1
 运来	yùn lái	1
 云岭茉莉	yún lǐng mò lì	1
+云露	yún lù	1
 韵母	yùn mǔ	1
 云南	yún nán	1
 云南白药	yún nán bái yào	1
+云南煤业	yún nán méi yè	1
 云南省委政法委	yún nán shěng wěi zhèng fǎ wěi	1
 云南卫健部门	yún nán wèi jiàn bù mén	1
 云旗	yún qí	1
@@ -7674,7 +7511,6 @@ sort: by_weight
 再出发	zài chū fā	1
 再婚皇后	zài hūn huáng hòu	1
 再就业	zài jiù yè	1
-再旅	zài lǚ	1
 在那河畔青草青	zài nà hé pàn qīng cǎo qīng	1
 载人	zǎi rén	1
 载物	zǎi wù	1
@@ -7700,17 +7536,14 @@ sort: by_weight
 泽连斯基	zé lián sī jī	1
 泽泽	zé zé	1
 增程	zēng chéng	1
-增能	zēng néng	1
 曾沛慈	zēng pèi cí	1
 综评	zèng píng	1
 增值税	zēng zhí shuì	1
 吒宝	zhā bǎo	1
-扎波罗热	zhā bō luó rè	1
 炸弹	zhà dàn	1
 炸弹猫	zhà dàn māo	1
 炸弹人	zhà dàn rén	1
 炸服	zhà fú	1
-扎哈罗娃	zhā hā luó wá	1
 炸开	zhà kāi	1
 扎克	zhā kè	1
 扎口	zhā kǒu	1
@@ -7729,7 +7562,6 @@ sort: by_weight
 战令	zhàn lìng	1
 战略	zhàn luè	1
 斩马刀	zhǎn mǎ dāo	1
-詹密	zhān mì	1
 詹姆斯	zhān mǔ sī	1
 站前	zhàn qián	1
 战区	zhàn qū	1
@@ -7771,6 +7603,7 @@ sort: by_weight
 张家口	zhāng jiā kǒu	1
 张佳乐	zhāng jiā lè	1
 张佳宁	zhāng jiā níng	1
+张佳宁工作室	zhāng jiā níng gōng zuò shì	1
 张健	zhāng jiàn	1
 张杰	zhāng jié	1
 张静	zhāng jìng	1
@@ -7798,7 +7631,6 @@ sort: by_weight
 张帅	zhāng shuài	1
 张硕	zhāng shuò	1
 张颂文	zhāng sòng wén	1
-张泰艺	zhāng tài yì	1
 涨停	zhǎng tíng	1
 掌瓦	zhǎng wǎ	1
 张万森	zhāng wàn sēn	1
@@ -7813,8 +7645,6 @@ sort: by_weight
 张雪机车队	zhāng xuě jī chē duì	1
 张学友	zhāng xué yǒu	1
 张掖	zhāng yē	1
-张掖风电项目	zhāng yē fēng diàn xiang mù	1
-张掖兔狲	zhāng yē tù sūn	1
 张译	zhāng yì	1
 张一鸣	zhāng yī míng	1
 张奕然	zhāng yì rán	1
@@ -7833,17 +7663,14 @@ sort: by_weight
 张镇麟	zhāng zhèn lín	1
 张真源	zhāng zhēn yuán	1
 张智霖	zhāng zhì lín	1
+张志远	zhāng zhì yuǎn	1
 漳州	zhāng zhōu	1
-漳州发展控股	zhāng zhōu fā zhǎn kòng gǔ	1
-漳州核电基地	zhāng zhōu hé diàn jī dì	1
-漳州核电机组	zhāng zhōu hé diàn jī zǔ	1
-漳州信产投资	zhāng zhōu xìn chǎn tóu zī	1
-漳州漳发圣城	zhāng zhōu zhāng fā shèng chéng	1
 张子墨	zhāng zǐ mò	1
 赵本山	zhào běn shān	1
 招标	zhāo biāo	1
 赵大哥	zhào dà gē	1
 招行	zhāo háng	1
+朝花夕拾	zhāo huā xī shí	1
 赵怀振	zhào huái zhèn	1
 赵怀真	zhào huái zhēn	1
 召回	zhào huí	1
@@ -7854,7 +7681,6 @@ sort: by_weight
 照料	zhào liào	1
 赵露思	zhào lù sī	1
 招募令	zhāo mù lìng	1
-赵朋	zhào péng	1
 赵鹏	zhào péng	1
 招聘会	zhāo pìn huì	1
 肇庆	zhào qìng	1
@@ -7866,7 +7692,7 @@ sort: by_weight
 赵心童	zhào xīn tóng	1
 朝阳	zhāo yáng	1
 兆易	zhào yì	1
-兆易创新股份	zhào yì chuàng xīn gǔ fèn	1
+赵奕欢	zhào yì huān	1
 赵雨凡	zhào yǔ fán	1
 赵云	zhào yún	1
 赵昭仪	zhào zhāo yí	1
@@ -7874,10 +7700,8 @@ sort: by_weight
 折光	zhé guāng	1
 折痕	zhé hén	1
 浙江	zhè jiāng	1
-浙江嘉澳环保科技	zhè jiāng jiā ào huán bǎo kē jì	1
-浙江荣泰机器人	zhè jiāng róng tài jī qì rén	1
-浙江荣泰精密	zhè jiāng róng tài jīng mì	1
 浙江省	zhè jiāng shěng	1
+浙江舟山海域	zhè jiāng zhōu shān hǎi yù	1
 哲凯	zhé kǎi	1
 这门将	zhè mén jiāng	1
 遮天	zhē tiān	1
@@ -7895,7 +7719,6 @@ sort: by_weight
 甄嬛传	zhēn huān zhuàn	1
 镇江	zhèn jiāng	1
 珍姐	zhēn jiě	1
-真理之下	zhēn lǐ zhī xià	1
 珍品	zhēn pǐn	1
 真强	zhēn qiáng	1
 阵容	zhèn róng	1
@@ -7926,7 +7749,6 @@ sort: by_weight
 政府	zhèng fǔ	1
 正佳	zhèng jiā	1
 证监会	zhèng jiān huì	1
-证监会湖北监管局	zhèng jiān huì hú běi jiān guǎn jú	1
 郑凯	zhèng kǎi	1
 郑丽文	zhèng lì wén	1
 蒸馏	zhēng liú	1
@@ -8004,7 +7826,6 @@ sort: by_weight
 志愿	zhì yuàn	1
 致远	zhì yuǎn	1
 志愿书	zhì yuàn shū	1
-支云队	zhī yún duì	1
 职责	zhí zé	1
 执照	zhí zhào	1
 支招	zhī zhāo	1
@@ -8014,13 +7835,13 @@ sort: by_weight
 纸质版	zhǐ zhì bǎn	1
 蜘蛛侠	zhī zhū xiá	1
 制作人	zhì zuò rén	1
+中澳关系	zhōng ào guān xì	1
 中办	zhōng bàn	1
 中办国办	zhōng bàn guó bàn	1
 中标	zhōng biāo	1
 众宾欢也	zhòng bīn huān yě	1
 中部	zhōng bù	1
 中餐	zhōng cān	1
-中餐申遗成功	zhōng cān shēn yí chéng gōng	1
 中场	zhōng chǎng	1
 中场休息	zhōng chǎng xiū xī	1
 中超	zhōng chāo	1
@@ -8029,50 +7850,51 @@ sort: by_weight
 中船	zhōng chuán	1
 中船特气	zhōng chuán tè qì	1
 重锤	zhòng chuí	1
+仲达	zhòng dá	1
 中单	zhōng dān	1
 中东	zhōng dōng	1
 终端	zhōng duān	1
 中俄	zhōng é	1
 中方	zhōng fāng	1
-中方回应	zhōng fāng huí yìng	1
 中锋	zhōng fēng	1
 中福袋	zhōng fú dài	1
 中古	zhōng gǔ	1
 中关村	zhōng guān cūn	1
 中国	zhōng guó	1
 中国长城	zhōng guó cháng chéng	1
+中国长江存储	zhōng guó cháng jiāng cún chǔ	1
+中国电竞	zhōng guó diàn jìng	1
+中国电网	zhōng guó diàn wǎng	1
 中国电信	zhōng guó diàn xìn	1
-中国东部战区	zhōng guó dōng bù zhàn qū	1
 中国东海	zhōng guó dōng hǎi	1
 中国队	zhōng guó duì	1
 中国队首金	zhōng guó duì shǒu jīn	1
-中国公平竞争政策	zhōng guó gōng píng jìng zhēng zhèng cè	1
-中国广电总局	zhōng guó guǎng diàn zǒng jú	1
+中国国家文物局	zhōng guó guó jiā wén wù jú	1
+中国航空工业集团	zhōng guó háng kōng gōng yè jí tuán	1
 中国航展	zhōng guó háng zhǎn	1
 中国好人	zhōng guó hǎo rén	1
+中国黄金	zhōng guó huáng jīn	1
 中国货运航空	zhōng guó huò yùn háng kōng	1
+中国基建成就	zhōng guó jī jiàn chéng jiù	1
 中国疾控中心	zhōng guó jí kòng zhōng xīn	1
 中国机器人	zhōng guó jī qì rén	1
-中国记协	zhōng guó jì xié	1
 中国交通广播	zhōng guó jiāo tōng guǎng bō	1
-中国教育规划	zhōng guó jiào yù guī huá	1
 中国空间站	zhōng guó kōng jiān zhàn	1
 中国篮协	zhōng guó lán xié	1
 中国男篮	zhōng guó nán lán	1
-中国女子游泳队	zhōng guó nǚ zǐ you yǒng duì	1
+中国女留学生	zhōng guó nǚ liú xué shēng	1
 中国式	zhōng guó shì	1
-中国体育总局	zhōng guó tǐ yù zǒng jú	1
+中国物流业	zhōng guó wù liú yè	1
 中国稀土	zhōng guó xī tǔ	1
-中国消防	zhōng guó xiao fáng	1
-中国选手张安达	zhōng guó xuǎn shǒu zhāng ān dá	1
 中国移动	zhōng guó yí dòng	1
 中国银行	zhōng guó yín háng	1
-中国游泳接力队	zhōng guó you yǒng jiē lì duì	1
-中国智慧城市	zhōng guó zhì huì chéng shì	1
+中国驻法国大使馆	zhōng guó zhù fǎ guó dà shǐ guǎn	1
+中国驻法使馆	zhōng guó zhù fǎ shǐ guǎn	1
+中国自然资源部	zhōng guó zì rán zī yuán bù	1
 中韩	zhōng hán	1
 中行	zhōng háng	1
+中航动力	zhōng háng dòng lì	1
 众合	zhòng hé	1
-中核漳州	zhōng hé zhāng zhōu	1
 中后期	zhōng hòu qī	1
 钟会	zhōng huì	1
 中级	zhōng jí	1
@@ -8083,27 +7905,22 @@ sort: by_weight
 中街	zhōng jiē	1
 终结的炽天使	zhōng jié de chì tiān shǐ	1
 中京	zhōng jīng	1
-中京电子	zhōng jīng diàn zǐ	1
 终局	zhōng jú	1
-中巨芯	zhōng jù xīn	1
 中考	zhōng kǎo	1
 中科天塔	zhōng kē tiān tǎ	1
 中科院	zhōng kē yuàn	1
-中篮协	zhōng lán xié	1
-中老泰全程铁路	zhōng lǎo tài quán chéng tiě lù	1
 钟离	zhōng lí	1
 钟离权	zhōng lí quán	1
 中路	zhōng lù	1
 中曼控股	zhōng màn kòng gǔ	1
 中美	zhōng měi	1
-中缅跨国半程马拉松	zhōng miǎn kuà guó bàn chéng mǎ lā sōng	1
 终末	zhōng mò	1
 终末地	zhōng mò dì	1
 中南民族大学	zhōng nán mín zú dà xué	1
-重器	zhòng qì	1
 中青	zhōng qīng	1
 中日	zhōng rì	1
 中山	zhōng shān	1
+中山达华智能	zhōng shān dá huá zhì néng	1
 中山陵	zhōng shān líng	1
 中山路	zhōng shān lù	1
 众神	zhòng shén	1
@@ -8115,18 +7932,19 @@ sort: by_weight
 种田游戏	zhǒng tián you xì	1
 中钨高新	zhōng wū gāo xīn	1
 钟无艳	zhōng wú yàn	1
+中戏	zhōng xì	1
 中下	zhōng xià	1
 重肖	zhòng xiāo	1
+中小基金公司	zhōng xiǎo jī jīn gōng sī	1
 中兴	zhōng xìng	1
 中学	zhōng xué	1
 中亚	zhōng yà	1
 中央	zhōng yāng	1
 中央大街	zhōng yāng dà jiē	1
-中央国资监管部门	zhōng yāng guó zī jiān guǎn bù mén	1
-中央两办	zhōng yāng liǎng bàn	1
+中央文明办	zhōng yāng wén míng bàn	1
 中野	zhōng yě	1
 钟意	zhōng yì	1
-中毅达	zhōng yì dá	1
+中雨	zhōng yǔ	1
 终章	zhōng zhāng	1
 中正	zhōng zhèng	1
 重制版	zhòng zhì bǎn	1
@@ -8137,9 +7955,10 @@ sort: by_weight
 周笔畅	zhōu bǐ chàng	1
 周传雄	zhōu chuán xióng	1
 周大福	zhōu dà fú	1
-周栋	zhōu dòng	1
 周二	zhōu èr	1
+周放	zhōu fàng	1
 周黑鸭	zhōu hēi yā	1
+周记虾铺	zhōu jì xiā pū	1
 周杰	zhōu jié	1
 周杰伦	zhōu jié lún	1
 周柯宇	zhōu kē yǔ	1
@@ -8152,6 +7971,7 @@ sort: by_weight
 周年庆	zhōu nián qìng	1
 周鹏	zhōu péng	1
 周琦	zhōu qí	1
+周启豪	zhōu qǐ háo	1
 周棋洛	zhōu qí luò	1
 周赛	zhōu sài	1
 周三	zhōu sān	1
@@ -8189,6 +8009,7 @@ sort: by_weight
 烛煌	zhú huáng	1
 烛火	zhú huǒ	1
 诸暨	zhū jì	1
+珠江河口	zhū jiāng hé kǒu	1
 猪颈肉	zhū jǐng ròu	1
 主角	zhǔ jué	1
 逐浪之文圣常	zhú làng zhī wén shèng cháng	1
@@ -8234,12 +8055,12 @@ sort: by_weight
 专硕	zhuān shuò	1
 专题	zhuān tí	1
 专项	zhuān xiang	1
-专项附加扣除	zhuān xiang fù jiā kòu chú	1
 专项扣除	zhuān xiang kòu chú	1
 专员	zhuān yuán	1
 转赠	zhuǎn zèng	1
 转折点	zhuǎn zhé diǎn	1
 转转	zhuǎn zhuǎn	1
+撞门	zhuàng mén	1
 妆前	zhuāng qián	1
 状态	zhuàng tài	1
 壮志雄心	zhuàng zhì xióng xīn	1
@@ -8247,6 +8068,7 @@ sort: by_weight
 追觅	zhuī mì	1
 准考证	zhǔn kǎo zhèng	1
 捉宠	zhuō chǒng	1
+卓尔	zhuó ěr	1
 卓哥	zhuó gē	1
 捉奸	zhuō jiān	1
 灼免	zhuó miǎn	1
@@ -8262,14 +8084,13 @@ sort: by_weight
 子弹	zǐ dàn	1
 自担	zì dān	1
 子弹横飞百老汇	zǐ dàn héng fēi bǎi lǎo huì	1
-资格复审	zī gé fù shěn	1
 自贡	zì gòng	1
 子公司	zǐ gōng sī	1
-子公司华奥泰	zǐ gōng sī huá ào tài	1
 紫狗	zǐ gǒu	1
 紫花	zǐ huā	1
 字节	zì jié	1
 字节跳动	zì jié tiào dòng	1
+自尽	zì jìn	1
 资金	zī jīn	1
 自来卷	zì lái juǎn	1
 资料	zī liào	1
@@ -8283,18 +8104,16 @@ sort: by_weight
 自强	zì qiáng	1
 自染	zì rǎn	1
 自然卷	zì rán juǎn	1
-自然垄断行业	zì rán lǒng duàn háng yè	1
 自首	zì shǒu	1
 姿态	zī tài	1
 紫薇	zǐ wēi	1
-紫微迪迩六号	zǐ wēi dí ěr liù hào	1
 紫萱	zǐ xuān	1
-自研模型混元	zì yán mó xíng hún yuán	1
 资阳	zī yáng	1
 梓渝	zǐ yú	1
 资源	zī yuán	1
 资质	zī zhì	1
 自治区	zì zhì qū	1
+自主量子纠错技术	zì zhǔ liàng zǐ jiū cuò jì shù	1
 自走棋	zì zǒu qí	1
 总攻	zǒng gōng	1
 总冠军	zǒng guàn jūn	1
@@ -8321,15 +8140,12 @@ sort: by_weight
 罪恶都市	zuì è dū shì	1
 罪犯	zuì fàn	1
 最高法	zuì gāo fǎ	1
-最高检	zuì gāo jiǎn	1
 最高人民法院	zuì gāo rén mín fǎ yuàn	1
 醉驾	zuì jià	1
 最冷	zuì lěng	1
 醉梦	zuì mèng	1
 最强	zuì qiáng	1
-最完整秦代铁甲	zuì wán zhěng qín dài tiě jiǎ	1
 最新男篮世界排名	zuì xīn nán lán shì jiè pái míng	1
-最新fiba男篮	zuì xīn nán lán	1
 最终幻想	zuì zhōng huàn xiǎng	1
 尊宝	zūn bǎo	1
 尊界	zūn jiè	1
@@ -8356,45 +8172,29 @@ sort: by_weight
 左左	zuǒ zuǒ	1
 a股	gǔ	1
 a股市场	gǔ shì chǎng	1
-ai安全	ān quán	1
 ai安全系统	ān quán xì tǒng	1
-ai短剧	duǎn jù	1
-ai风险管理办法	fēng xiǎn guǎn lǐ bàn fǎ	1
-ai风险管理框架	fēng xiǎn guǎn lǐ kuàng jià	1
 ai恐慌	kǒng huāng	1
+ai千问模型	qiān wèn mó xíng	1
 ai全民制作人	quán mín zhì zuò rén	1
-ai深海探测	shēn hǎi tàn cè	1
-ai深海探索	shēn hǎi tàn suǒ	1
-ai原生安全业务	yuán shēng ān quán yè wù	1
 ai整活放映厅	zhěng huó fàng yìng tīng	1
-b费	fèi	1
 b站	zhàn	1
+blg电竞俱乐部	diàn jìng jù lè bù	1
 c罗	luó	1
-cc猎装版	liè zhuāng bǎn	1
-cc燃油版	rán yóu bǎn	1
-cc燃油车型	rán yóu chē xíng	1
-crux数据中心	shù jù zhōng xīn	1
-f勒布伦	lè bù lún	1
-fsd新一代芯片	xīn yī dài xīn piàn	1
-gtc华盛顿峰会	huá shèng dùn fēng huì	1
-gtc华盛顿会议	huá shèng dùn huì yì	1
+cba比赛	bǐ sài	1
+cba常规赛	cháng guī sài	1
+cba赛事	sài shì	1
+cba总决赛	zǒng jué sài	1
+chicken舞	wǔ	1
+fsd中国	zhōng guó	1
 ios版微信	bǎn wēi xìn	1
-iphone配件	pèi jiàn	1
-leo贝尔维尤	bèi ěr wéi yóu	1
-live系列模型	xì liè mó xíng	1
-mega右舵版	yòu duò bǎn	1
-nba掘金队	jué jīn duì	1
-nba联盟常规赛	lián méng cháng guī sài	1
-nba骑士队	qí shì duì	1
+krx战队	zhàn duì	1
+nba半决赛	bàn jué sài	1
+nba杯	bēi	1
+nba比赛	bǐ sài	1
 pico头显	tóu xiǎn	1
-pro级影像功能	jí yǐng xiàng gōng néng	1
-pro级影像实力	jí yǐng xiàng shí lì	1
 q币	bì	1
 qq音乐	yīn yuè	1
-rpg不完全燃烧	bù wán quán rán shāo	1
-rsv抗体药物	kàng tǐ yào wù	1
-rsv抗体制剂	kàng tǐ zhì jì	1
-rsv抗体注射液	kàng tǐ zhù shè yè	1
+st清越公司	qīng yuè gōng sī	1
+st清越股票	qīng yuè gǔ piào	1
 st瑞茂	ruì mào	1
 t恤	xù	1
-theon项目	xiang mù	1
