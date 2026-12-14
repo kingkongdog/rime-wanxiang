@@ -90,6 +90,7 @@ engine:
     - punct_segmentor  #标识符号段落〔键入标点符号用〕加上 punct 这个 tag
     - fallback_segmentor  #标识其他未标识段落，必须放在最后帮助tag模式切换后回退重新处理
   translators:
+    - lua_translator@*wanxiang.user_predict*T  # 上屏后的联想候选
     - punct_translator  #配合 punct_segmentor 转换标点符号
     - script_translator  #脚本翻译器，用于拼音、粤拼等基于音节表的输入方案
     # - lua_translator@*wanxiang.user_predict*T  #靠自己养的专属预测联想处理器，不再依赖前端插件以及固定数据
@@ -412,17 +413,20 @@ super_processor:
   enable_backspace_limit: true  # 开启/关闭退格限制
   enable_seg_loop: true  # 开启/关闭分词符（'）循环
   enable_tone_fallback: true  # 启用声调回退
-  enable_predict_space: false  # 启用联想空格打断，直接上屏空格并清空联想，对齐大厂，如果用原生librime-predict这个还有用留着
+  enable_predict_space: true  # 手机联想栏按空格输入空格，设为 false 可选词；桌面空格始终选词
   kp_number_mode: auto  # 小键盘模式 (auto / compose / select)
   limit_repeated: "8,40"  #格式："最大重复声母数,最大候选字数"
 
 unicode:
   key: Control+u
 
-context_reorder:
-  db_name: context_reorder
+user_predict:
+  db_name: predict  # 自动学习与手工联想共用的用户库
+  max_candidates: 5  # 弹出预测每轮最多显示几项
+  max_predictions: 3  # 最多连续预测几轮
   enable_fallback_reorder: false
   context_timeout: 5000
+  max_context_length: 8  # 自动学习的上文最多几个汉字
   custom_classifiers:
     - 个只名位口人头匹条群批伙多
     - 张把件台部块根颗粒滴片朵面扇顶栋座所辆艘架盏支枝杆

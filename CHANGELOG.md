@@ -1,5 +1,117 @@
 # Changelog
 
+## [18.4.0](https://github.com/amzxyz/rime-wanxiang/compare/v18.3.0...v18.4.0) (2026-12-12)
+
+
+### ✨ 新特性
+
+* **predict:** 按组句词界学习长短上文 ([b665a19](https://github.com/amzxyz/rime-wanxiang/commit/b665a19c641db2cbb03a460d7cbb81d48d532aec))
+
+
+### 🐛 Bug 修复
+
+* **user_predict:** 恢复句末标点联想并在标点后断句 ([2aa44ec](https://github.com/amzxyz/rime-wanxiang/commit/2aa44ec6d0ef75615df8aa90c00853cf731aaff0))
+
+
+### 📖 文档
+
+* **user_predict:** 提供语气词标点联想附件与同步导入示例 ([3e89b8a](https://github.com/amzxyz/rime-wanxiang/commit/3e89b8ab8dd875e6eabc52b2a113f4f8bafb26cc))
+
+## [18.3.0](https://github.com/amzxyz/rime-wanxiang/compare/v18.2.4...v18.3.0) (2026-12-12)
+
+
+### ✨ 新特性
+
+* 合并预测上下文记录并减少候选调频查询 ([c3cd80e](https://github.com/amzxyz/rime-wanxiang/commit/c3cd80ef353e4ae467db6c2e1616f0b328b27048))
+* 在万象状态面板切换上下文调频与弹出预测 ([15f0d58](https://github.com/amzxyz/rime-wanxiang/commit/15f0d587ba1d4a0a6c01a670cd097c13f4d7fe9c))
+* 按前端区分联想选词并统一设备识别 ([0479145](https://github.com/amzxyz/rime-wanxiang/commit/04791458d25ba0cd1209c4a7f495916541249073))
+* 跨会话复用预测和复写滤镜的数据库状态 ([08731bf](https://github.com/amzxyz/rime-wanxiang/commit/08731bf542c38ae521b3f0a88cc8731b131ff8eb))
+
+
+### 📚 词库更新
+
+* 词库调整 ([1ad15b1](https://github.com/amzxyz/rime-wanxiang/commit/1ad15b14efbe1405f4e3105d2900b2284f628b3d))
+* 词库调整 ([6d7c8e4](https://github.com/amzxyz/rime-wanxiang/commit/6d7c8e45bcd93404a65dd856611dc0cf34eb1468))
+* 词库调整 ([aacf394](https://github.com/amzxyz/rime-wanxiang/commit/aacf394ec597ce05a66fda4a3005b16fc63b0bc2))
+
+
+### 🐛 Bug 修复
+
+* mixed update ([bb31db8](https://github.com/amzxyz/rime-wanxiang/commit/bb31db8f773294ef5afee8873cc4cabdf39654f5))
+* qwert上屏时显示出来提示用户 ([38a6b0a](https://github.com/amzxyz/rime-wanxiang/commit/38a6b0afa88b738b4be34375ec742cefceae729b))
+* 优化九键按下1时显示的preedit ([3a05b0b](https://github.com/amzxyz/rime-wanxiang/commit/3a05b0b96d5dd0ecc68384416322cfbce0afa423))
+* 兼容分号韵母的双拼非贪婪选词与辅助码转写 ([0ef5e41](https://github.com/amzxyz/rime-wanxiang/commit/0ef5e4125b4e2a3463a2e484a7453fb0a1f0652a))
+* 减少切换方案时的预测属性通知 ([4076618](https://github.com/amzxyz/rime-wanxiang/commit/4076618a6f135abce11b416c4c9ca6c9ba3b7b54))
+* 去掉默认候选序号设置在需要的时候动态候选序号可显示出来 ([c92b4ff](https://github.com/amzxyz/rime-wanxiang/commit/c92b4ff09fefe4e7f790065de1ed5901dd254203))
+* 重构手动排序为流式候选调度，避免固定窗口预取造成的性能损耗 ([df326e0](https://github.com/amzxyz/rime-wanxiang/commit/df326e0ae7941cbc6eeb7d9f8ae1cbb0fad7cb00))
+
+
+### 🤖 持续集成
+
+* 同步词库至万象主分支和 EVO 专用分支 ([790940d](https://github.com/amzxyz/rime-wanxiang/commit/790940d55a3b55264b281eb5455c775fca13a283))
+
+## [18.2.4](https://github.com/amzxyz/rime-wanxiang/compare/v18.2.3...v18.2.4) (2026-12-08)
+
+
+### 📚 词库更新
+
+* 词库调整 ([4dde702](https://github.com/amzxyz/rime-wanxiang/commit/4dde7028260cc79e5fc92731c2ae60daa73225e0))
+* 词库调整 ([8ccde3c](https://github.com/amzxyz/rime-wanxiang/commit/8ccde3c60d0c545f02b7dbb1f5e32bc806d9e720))
+* 词库调整 ([56231f2](https://github.com/amzxyz/rime-wanxiang/commit/56231f2b19f67c0e4d97a484e9a2de0f99ff6210))
+
+
+### 🐛 Bug 修复
+
+* 调整文档 ([30d0e28](https://github.com/amzxyz/rime-wanxiang/commit/30d0e28898d07cf0fcdfc9665d641508af9b32f7))
+
+
+### 📖 文档
+
+* 优化 README 首页入口并添加社区链接 ([85bd749](https://github.com/amzxyz/rime-wanxiang/commit/85bd7496fa28c301dbf41430f18a27b1a2e571a6))
+
+## [18.2.3](https://github.com/amzxyz/rime-wanxiang/compare/v18.2.2...v18.2.3) (2026-12-06)
+
+
+### 📚 词库更新
+
+* 词库调整 ([aed4f3d](https://github.com/amzxyz/rime-wanxiang/commit/aed4f3d130dc44f3111caf9cbb060b8011694afb))
+
+
+### 🔥 性能优化
+
+* **super_symbols:** 跨会话共享词表缓存并按需懒加载 ([a2d4164](https://github.com/amzxyz/rime-wanxiang/commit/a2d4164a89668447599eab43ca953ea41ada7956))
+
+
+### 🐛 Bug 修复
+
+* 添加一些OpenCC数据 ([d2b576e](https://github.com/amzxyz/rime-wanxiang/commit/d2b576ea58c2662b1972dce678eb70689fdda118))
+
+## [18.2.2](https://github.com/amzxyz/rime-wanxiang/compare/v18.2.1...v18.2.2) (2026-12-05)
+
+
+### 📚 词库更新
+
+* 词库调整 ([9f70a99](https://github.com/amzxyz/rime-wanxiang/commit/9f70a9938b625739326214e03a76db6274133726))
+* 词库调整 ([b9ddcb3](https://github.com/amzxyz/rime-wanxiang/commit/b9ddcb3edbc59fdea986d2d4bb8016cf71c3bd95))
+* 词库调整 ([635e422](https://github.com/amzxyz/rime-wanxiang/commit/635e422c0090d58c78793e056724d9269745167f))
+* 词库调整 ([9153a6e](https://github.com/amzxyz/rime-wanxiang/commit/9153a6ebdfb13fe549aa61ac8f10aacfcdb35ee5))
+* 词库调整 ([68ef3f4](https://github.com/amzxyz/rime-wanxiang/commit/68ef3f44240acff040a5689b09dbc39cfd17ba6c))
+* 词库调整 ([acf1ccd](https://github.com/amzxyz/rime-wanxiang/commit/acf1ccda4592c26d5699b57861e6fa5fc9d65464))
+* 词库调整 ([4ead0b8](https://github.com/amzxyz/rime-wanxiang/commit/4ead0b84d5ef0cd1e47c6a09e74fb8b1fee16022))
+* 词库调整 ([119c081](https://github.com/amzxyz/rime-wanxiang/commit/119c081f37d942b83ae3a8d62b57b2cfe4826a92))
+
+
+### 🐛 Bug 修复
+
+* 优化 ([c4ea32b](https://github.com/amzxyz/rime-wanxiang/commit/c4ea32b265aaf8aa1175e2e12adc23ec4e2eebc4))
+* 优化计算器 ([9d64436](https://github.com/amzxyz/rime-wanxiang/commit/9d644369e4f8757843be3e062630f27230582bfa))
+* 词库调整 ([7931868](https://github.com/amzxyz/rime-wanxiang/commit/7931868d0102d74f14007dbd0c19dfc21c077e1c))
+
+
+### 🤖 持续集成
+
+* update ([0e715b5](https://github.com/amzxyz/rime-wanxiang/commit/0e715b553a74e365bb6e0f58105ebbe053a2500c))
+
 ## [18.2.1](https://github.com/amzxyz/rime-wanxiang/compare/v18.2.0...v18.2.1) (2026-11-23)
 
 

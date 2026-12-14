@@ -741,6 +741,7 @@ sort: by_weight
 钟吾	zhōng wú	35
 忠县	zhōng xiàn	138
 钟祥	zhōng xiáng	923
+中寨	zhōng zhài	51
 周村	zhōu cūn	122
 周河	zhōu hé	1107
 周口	zhōu kǒu	163
@@ -4840,11 +4841,9 @@ sort: by_weight
 刁坊镇	diāo fāng zhèn	10
 钓峰乡	diào fēng xiāng	10
 调风镇	diào fēng zhèn	10
-调关镇	diào guān zhèn	10
 刁家乡	diāo jiā xiāng	10
 刁口乡	diāo kǒu xiāng	10
 刁翎镇	diāo líng zhèn	10
-调楼镇	diào lóu zhèn	10
 刁祁镇	diāo qí zhèn	10
 钓渭镇	diào wèi zhèn	10
 刁窝镇	diāo wō zhèn	10
@@ -18148,10 +18147,10 @@ sort: by_weight
 曲惠镇	qǔ huì zhèn	10
 去蓟县	qù jì xiàn	457
 瞿家湾	qú jiā wān	297
-曲江区	qǔ jiāng qū	176
+曲江区	qū jiāng qū	176
 衢江区	qú jiāng qū	160
-曲江县	qǔ jiāng xiàn	140
-曲江镇	qǔ jiāng zhèn	10
+曲江县	qū jiāng xiàn	140
+曲江镇	qū jiāng zhèn	10
 渠江镇	qú jiāng zhèn	10
 曲界镇	qǔ jiè zhèn	10
 曲靖市	qū jìng shì	452
@@ -19563,6 +19562,9 @@ sort: by_weight
 生驹市	shēng jū shì	110
 生康乡	shēng kāng xiāng	10
 盛康镇	shèng kāng zhèn	10
+圣科隆	shèng kē lóng	531
+圣克卢	shèng kè lú	914
+圣克洛	shèng kè luò	594
 盛乐镇	shèng lè zhèn	10
 胜利村	shèng lì cūn	331
 胜利桥	shèng lì qiáo	153
@@ -21623,7 +21625,9 @@ sort: by_weight
 田庄镇	tián zhuāng zhèn	10
 跳磴镇	tiào dèng zhèn	10
 条顿堡	tiáo dùn bǎo	287
+调关镇	tiáo guān zhèn	10
 条河镇	tiáo hé zhèn	10
+调楼镇	tiáo lóu zhèn	10
 跳马镇	tiào mǎ zhèn	10
 调压站	tiáo yā zhàn	423
 调元镇	tiáo yuán zhèn	10
@@ -22373,7 +22377,6 @@ sort: by_weight
 王家沱	wáng jiā tuó	215
 王家洼	wáng jiā wā	175
 王家湾	wáng jiā wān	324
-王家湾	wáng jiā wān	117
 王家屋	wáng jiā wū	10
 王家巷	wáng jiā xiàng	33
 王加乡	wáng jiā xiāng	10
@@ -57299,9 +57302,9 @@ sort: by_weight
 曲家寨村	qǔ jiā zhài cūn	10
 曲家庄村	qǔ jiā zhuāng cūn	10
 屈家庄村	qū jiā zhuāng cūn	10
-曲江公园	qǔ jiāng gōng yuán	248
+曲江公园	qū jiāng gōng yuán	248
 渠江街道	qú jiāng jiē dào	10
-曲江街道	qǔ jiāng jiē dào	10
+曲江街道	qū jiāng jiē dào	10
 区金檀镇	qū jīn tán zhèn	10
 去景德镇	qù jǐng dé zhèn	10
 曲靖富源	qū jìng fù yuán	10
@@ -58828,8 +58831,8 @@ sort: by_weight
 上陆陌村	shàng lù mò cūn	10
 尚伦庄村	shàng lún zhuāng cūn	10
 商洛丹凤	shāng luò dān fèng	10
-上罗伽村	shàng luó gā cūn	10
 商洛河村	shāng luò hé cūn	10
+上罗伽村	shàng luó jiā cūn	10
 商洛洛南	shāng luò luò nán	10
 商洛区县	shāng luò qū xiàn	10
 商洛山阳	shāng luò shān yáng	10
@@ -59014,7 +59017,7 @@ sort: by_weight
 稍沟塬村	shāo gōu yuán cūn	10
 韶关乐昌	sháo guān lè chāng	10
 韶关南雄	sháo guān nán xióng	10
-韶关曲江	sháo guān qǔ jiāng	10
+韶关曲江	sháo guān qū jiāng	10
 韶关仁化	sháo guān rén huà	10
 韶关乳源	sháo guān rǔ yuán	10
 韶关始兴	sháo guān shǐ xīng	10
@@ -84938,7 +84941,7 @@ sort: by_weight
 邛崃市高何镇	qióng lái shì gāo hé zhèn	24
 邛崃市牟礼镇	qióng lái shì móu lǐ zhèn	14
 穹窿山风景区	qióng lóng shān fēng jǐng qū	10
-曲江遗址公园	qǔ jiāng yí zhǐ gōng yuán	10
+曲江遗址公园	qū jiāng yí zhǐ gōng yuán	10
 曲靖市富源县	qū jìng shì fù yuán xiàn	10
 曲靖市公安局	qū jìng shì gōng ān jú	48
 曲靖市会泽县	qū jìng shì huì zé xiàn	10
@@ -85194,7 +85197,7 @@ sort: by_weight
 尚志市长寿乡	shàng zhì shì zhǎng shòu xiāng	16
 韶关市乐昌市	sháo guān shì lè chāng shì	10
 韶关市南雄市	sháo guān shì nán xióng shì	10
-韶关市曲江区	sháo guān shì qǔ jiāng qū	10
+韶关市曲江区	sháo guān shì qū jiāng qū	10
 韶关市仁化县	sháo guān shì rén huà xiàn	10
 韶关市始兴县	sháo guān shì shǐ xīng xiàn	10
 韶关市翁源县	sháo guān shì wēng yuán xiàn	10
